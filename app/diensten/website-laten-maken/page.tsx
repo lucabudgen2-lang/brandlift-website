@@ -235,8 +235,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link href="/website-kosten-calculator" className="group inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline">
                     Bereken direct wat het kost

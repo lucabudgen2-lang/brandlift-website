@@ -5,6 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { site, founder } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 function Check() {
   return (
@@ -104,7 +105,7 @@ export function Founder() {
               <Reveal delay={0.28}>
                 <div className="mt-8">
                   <Button href="#contact" variant="primary" className="group">
-                    {founder.ctaLabel}
+                    {heel(founder.ctaLabel)}
                   </Button>
                 </div>
               </Reveal>

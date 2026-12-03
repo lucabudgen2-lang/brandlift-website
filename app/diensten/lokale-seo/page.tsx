@@ -269,8 +269,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link href="/cases/hovenier-eykelenboom" className="group inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline">
                     Bekijk wat het opleverde
@@ -463,8 +463,8 @@ export default function Page() {
           <Reveal delay={0.1}>
             <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <p className="text-lg font-semibold italic text-g200">Herkenbaar? Dan dichten we die lekken.</p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -540,8 +540,8 @@ export default function Page() {
                   <span className="h-1.5 w-1.5 chamf-sm bg-blue" /> Direct met de bouwer
                 </span>
               </div>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -730,10 +730,10 @@ export default function Page() {
                 </p>
                 <div className="relative mt-auto pt-6">
                   <Link
-                    href="/contact"
+                    href="/groei-analyse"
                     className="group inline-flex items-center gap-2.5 chamf-sm bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:bg-white/90"
                   >
-                    Plan een gratis groeigesprek
+                    Vraag je gratis groei-analyse aan
                     <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
                   </Link>
                 </div>

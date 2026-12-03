@@ -71,7 +71,7 @@ export default function Page() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(calculatorSchema()) }} />
 
-      {/* ═══════════ HERO — compact, straight into the tool ═══════════ */}
+      {/* ═══════════ HERO: compact, straight into the tool ═══════════ */}
       <section className="relative overflow-hidden bg-s0 pt-10 pb-12 md:pb-14">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-30" />
         <div className="animate-glow pointer-events-none absolute -top-40 right-[-12%] h-[520px] w-[520px] rounded-full bg-blue/20 blur-[150px]" />
@@ -170,7 +170,7 @@ export default function Page() {
       <GidsenOverOnderwerp tags={["Kosten"]} />
       <CtaBlock
         h2="Liever direct een exacte prijs?"
-        body="Plan een gratis, vrijblijvend groeigesprek van 30 minuten. Je krijgt een eerlijke prijs die past bij jouw situatie - zonder salespitch."
+        body="Vraag een gratis groei-analyse aan: we bekijken je website en je Google-profiel en lopen in een half uur met je door wat er beter kan. Liever meteen over de prijs praten? Plan dan een groeigesprek."
       />
     </main>
   );

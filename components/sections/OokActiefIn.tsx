@@ -15,6 +15,9 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
    naar zichzelf linken als er later een bijkomt.
    ============================================================ */
 
+/* Den Haag staat er niet meer in: /website-laten-maken-den-haag verwijst
+   met een 301 naar de homepage (seo-ronde-2 ARCHITECTUUR besluit 1), en
+   geen interne link mag via een redirect lopen. */
 const STEDEN = [
   { city: "Rotterdam", slug: "website-laten-maken-rotterdam", regio: "Rijnmond" },
   { city: "Delft", slug: "website-laten-maken-delft", regio: "Buurstad van Den Haag" },

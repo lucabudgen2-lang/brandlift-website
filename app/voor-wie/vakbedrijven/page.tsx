@@ -328,8 +328,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link
                     href="/cases/hovenier-eykelenboom"
@@ -500,8 +500,8 @@ export default function Page() {
           <Reveal delay={0.1}>
             <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <p className="text-lg font-semibold italic text-g200">Klinkt bekend? Dan weet je waar we beginnen.</p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -747,10 +747,10 @@ export default function Page() {
                 werken we door zonder extra kosten tot het klopt.
               </p>
               <Link
-                href="/contact"
+                href="/groei-analyse"
                 className="group relative mt-7 inline-flex items-center gap-2.5 chamf-sm bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:bg-white/90"
               >
-                Plan een gratis groeigesprek
+                Vraag je gratis groei-analyse aan
                 <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
               </Link>
             </div>

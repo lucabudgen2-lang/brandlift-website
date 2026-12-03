@@ -3,12 +3,14 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { Marquee } from "@/components/ui/Marquee";
 import { LineReveal } from "@/components/ui/LineReveal";
-import { ctaBand } from "@/lib/site";
+import { ctaBand, cta } from "@/lib/site";
+import { EykelenboomCijfer } from "@/components/templates/delen/Aanbod";
+import { heel } from "@/components/templates/delen/heel";
 
-/* BL-09 · CTA-BAND — the voltage moment. Short, loud, one action. */
+/* BL-09 · CTA-BAND: the voltage moment. Short, loud, one action. */
 export function CtaBand() {
   return (
-    <section aria-label="Plan een gratis groeigesprek" className="on-light pt-4 pb-14 md:pt-6 md:pb-20">
+    <section aria-label="Gratis groei-analyse" className="on-light pt-4 pb-14 md:pt-6 md:pb-20">
       <Container>
         <Reveal>
           <div className="chamf chamf-lg relative overflow-hidden bg-blue">
@@ -35,12 +37,20 @@ export function CtaBand() {
                     href="#contact"
                     className="group inline-flex items-center gap-2.5 chamf-sm bg-paper px-7 py-4 font-semibold text-ink transition-colors duration-150 hover:bg-white"
                   >
-                    {ctaBand.cta}
+                    {heel(ctaBand.cta)}
                     <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
                   </Link>
                   <span className="text-sm text-white/75">
                     {ctaBand.microcopy}
                   </span>
+                  <EykelenboomCijfer tone="blauw" className="md:justify-end md:text-right" />
+                  <Link
+                    href={cta.secondaryContact.href}
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-white underline decoration-white/40 underline-offset-[5px] hover:decoration-white"
+                  >
+                    {cta.secondaryContact.label}
+                    <span aria-hidden className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+                  </Link>
                 </div>
               </Reveal>
             </div>

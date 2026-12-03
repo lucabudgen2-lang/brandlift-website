@@ -5,11 +5,13 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { site } from "@/lib/site";
+import { site, cta as aanbod } from "@/lib/site";
+import { EykelenboomCijfer } from "@/components/templates/delen/Aanbod";
+import { heel } from "@/components/templates/delen/heel";
 
 type Crumb = { name: string; path: string };
 
-/* Author + date byline — E-E-A-T signal, reused across content pages. */
+/* Author + date byline: E-E-A-T signal, reused across content pages. */
 export function Byline({ updated, tone = "dark" }: { updated: string; tone?: "dark" | "light" }) {
   const muted = tone === "dark" ? "text-g500" : "text-g600";
   const strong = tone === "dark" ? "text-g300" : "text-g800";
@@ -37,7 +39,7 @@ export function PageHero({
   h1,
   intro,
   updated,
-  cta = "Plan een gratis groeigesprek",
+  cta = aanbod.primary.label,
   badge,
 }: {
   crumbs: Crumb[];
@@ -76,8 +78,8 @@ export function PageHero({
           )}
           <Reveal delay={0.26}>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
-              <Button href="/contact" variant="primary" className="group">
-                {cta}
+              <Button href={aanbod.primary.href} variant="primary" className="group">
+                {heel(cta)}
               </Button>
               {updated && <Byline updated={updated} />}
             </div>
@@ -95,7 +97,7 @@ type Section = {
   link?: { label: string; href: string };
 };
 
-/* Editorial content block — the readable body of a page, light surface. */
+/* Editorial content block: the readable body of a page, light surface. */
 export function ProseSections({ sections }: { sections: readonly Section[] }) {
   return (
     <section className="on-light py-16 md:py-24">
@@ -136,7 +138,7 @@ export function ProseSections({ sections }: { sections: readonly Section[] }) {
   );
 }
 
-/* FAQ accordion — reusable, with FAQPage schema handled by the page. */
+/* FAQ accordion: reusable, with FAQPage schema handled by the page. */
 export function FaqBlock({
   faqs,
   tone = "light",
@@ -162,7 +164,7 @@ export function FaqBlock({
               light ? "text-ink" : "text-paper"
             }`}
           >
-            {heading}
+            {heel(heading)}
           </h2>
         </div>
         <div className={`border-t ${light ? "border-black/10" : "border-[var(--color-line)]"}`}>
@@ -186,7 +188,7 @@ export function FaqBlock({
                 </summary>
                 <div className="mt-3 pl-9 pr-4 md:pr-12">
                   <p className={`max-w-2xl text-base leading-relaxed ${light ? "text-g600" : "text-g300"}`}>
-                    {f.a}
+                    {heel(f.a)}
                   </p>
                   {f.link && (
                     <Link
@@ -207,11 +209,11 @@ export function FaqBlock({
   );
 }
 
-/* Closing CTA band — the blue voltage moment. */
+/* Closing CTA band: the blue voltage moment. */
 export function CtaBlock({
   h2 = "Klaar om je website meer te laten opleveren?",
-  body = "Plan een gratis, vrijblijvend groeigesprek van 30 minuten. Je weet daarna precies waar je staat.",
-  cta = "Plan een gratis groeigesprek",
+  body = "We bekijken je website en je Google-profiel, en laten je in een half uur zien waar aanvragen blijven liggen. Gratis en vrijblijvend.",
+  cta = aanbod.primary.label,
 }: {
   h2?: string;
   body?: string;
@@ -226,21 +228,28 @@ export function CtaBlock({
             <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-white/10 blur-[70px]" />
             <div className="relative mx-auto max-w-2xl">
               <h2 className="font-display text-3xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-4xl">
-                {h2}
+                {heel(h2)}
               </h2>
-              <p className="mx-auto mt-4 max-w-lg text-base leading-relaxed text-white/85 md:text-lg">{body}</p>
+              <p className="mx-auto mt-4 max-w-lg text-base leading-relaxed text-white/85 md:text-lg">{heel(body)}</p>
               <div className="mt-8 flex flex-col items-center gap-3">
                 <div className="flex flex-col items-center gap-3 sm:flex-row">
                   <Link
-                    href="/contact"
+                    href={aanbod.primary.href}
                     className="group inline-flex items-center gap-2.5 chamf-sm bg-paper px-7 py-4 font-semibold text-ink transition-colors duration-150 hover:bg-white"
                   >
-                    {cta}
+                    {heel(cta)}
                     <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
                   </Link>
                   <PhoneLink className="inline-flex items-center gap-2.5 chamf-sm border border-white/40 px-7 py-4 font-semibold text-white transition-colors duration-150 hover:bg-white/10" />
                 </div>
-                <span className="text-sm text-white/75">30 minuten. Geen salespitch.</span>
+                <EykelenboomCijfer tone="blauw" className="justify-center text-center" />
+                <Link
+                  href={aanbod.secondaryContact.href}
+                  className="group inline-flex items-center gap-1.5 text-sm font-semibold text-white underline decoration-white/40 underline-offset-[5px] hover:decoration-white"
+                >
+                  {aanbod.secondaryContact.label}
+                  <span aria-hidden className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+                </Link>
               </div>
             </div>
           </div>

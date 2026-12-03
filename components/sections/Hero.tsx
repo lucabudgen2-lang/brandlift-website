@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { HeroWand } from "@/components/sections/HeroWand";
+import { EykelenboomCijfer } from "@/components/templates/delen/Aanbod";
 import { hero, cta, reviews } from "@/lib/site";
 
 function Sterren() {
@@ -74,7 +75,10 @@ export function Hero() {
               {cta.secondary.label}
             </Button>
           </div>
-          <p className="mt-4 text-sm text-g400">{hero.ctaMicrocopy}</p>
+          {/* bewijsregel bij de hoofdknop (seo-ronde-2 besluit 7): het enige klantresultaat, uit lib/site.ts */}
+          <div className="mt-4 flex justify-center">
+            <EykelenboomCijfer className="justify-center text-center [text-shadow:0_1px_12px_rgba(0,0,0,0.8)]" />
+          </div>
         </div>
 
       </Container>

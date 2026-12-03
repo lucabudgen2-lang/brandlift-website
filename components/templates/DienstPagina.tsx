@@ -130,6 +130,7 @@ export function DienstPagina({ data }: { data: DienstData }) {
     faqs: data.faq.vragen,
     crumbs: kruimels,
     dateModified: data.bijgewerkt,
+    offer: data.schemaAanbod ? { price: data.schemaAanbod.prijs } : undefined,
   });
 
   return (

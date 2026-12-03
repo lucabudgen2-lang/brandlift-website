@@ -129,8 +129,8 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.22}>
               <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                <Button href="/contact" variant="primary" className="group">
-                  Plan een gratis groeigesprek
+                <Button href="/groei-analyse" variant="primary" className="group">
+                  Vraag je gratis groei-analyse aan
                 </Button>
                 <Link
                   href="/werkwijze"
@@ -432,8 +432,8 @@ export default function Page() {
               </div>
             </Reveal>
             <Reveal delay={0.3}>
-              <Button href="/contact" variant="primary" className="group mt-6">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group mt-6">
+                Vraag je gratis groei-analyse aan
               </Button>
             </Reveal>
           </div>

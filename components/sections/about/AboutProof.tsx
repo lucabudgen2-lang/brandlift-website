@@ -5,6 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { aboutPage, clientLogos, methode, reviews } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 /* logo's met donkere artwork die een lichte plaat nodig hebben om leesbaar te zijn */
 const whitePlate = new Set(["Corda Solar", "R. van Esch Gevelrestauratie"]);
@@ -82,7 +83,7 @@ export function AboutProof() {
                   href="/cases"
                   className="group inline-flex items-center gap-2 chamf-sm border border-[var(--color-line-strong)] px-6 py-3.5 text-sm font-semibold text-paper transition-colors duration-150 hover:border-blue hover:bg-blue"
                 >
-                  {proof.ctaLabel}
+                  {heel(proof.ctaLabel)}
                   <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                 </Link>
               </div>
@@ -152,7 +153,7 @@ export function AboutProcess() {
                 href="/werkwijze"
                 className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue hover:underline"
               >
-                {process.ctaLabel}
+                {heel(process.ctaLabel)}
                 <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
               </Link>
             </Reveal>
@@ -196,7 +197,7 @@ export function AboutAudience() {
                 href="/voor-wie"
                 className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline"
               >
-                {audience.ctaLabel}
+                {heel(audience.ctaLabel)}
                 <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
               </Link>
             </Reveal>
