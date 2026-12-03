@@ -11,7 +11,7 @@ import { reviewScore } from "@/lib/site";
 type Benefit = { icon: string; label: string };
 
 const DEFAULT_BENEFITS: Benefit[] = [
-  { icon: "calendar", label: "Founder-led sinds 2021" },
+  { icon: "calendar", label: "Teksten inbegrepen" },
   { icon: "user", label: "Direct met de bouwer" },
   { icon: "star", label: `Beoordeeld met ${reviewScore} op Google` },
   { icon: "search", label: "Lokale SEO inbegrepen" },

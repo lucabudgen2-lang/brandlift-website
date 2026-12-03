@@ -223,7 +223,7 @@ export const cities: Record<string, CityData> = {
     faqs: [
       {
         q: "Rotterdam zit vol bureaus. Waarom een bureau uit Den Haag?",
-        a: "Omdat je geen bureau om de hoek nodig hebt, maar een dat je markt begrijpt. We zitten 25 minuten van de Coolsingel, werken al sinds 2021 in Rijnmond en komen langs wanneer dat zin heeft. De rest gaat online, wat sneller werkt dan een agenda vol reistijd.",
+        a: "Omdat je geen bureau om de hoek nodig hebt, maar een dat je markt begrijpt. We zitten 25 minuten van de Coolsingel en komen langs wanneer dat zin heeft. De rest gaat online, wat sneller werkt dan een agenda vol reistijd.",
       },
       {
         q: "In mijn vak zijn er in Rotterdam tientallen concurrenten. Helpt een site dan echt?",

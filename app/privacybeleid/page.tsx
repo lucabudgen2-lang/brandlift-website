@@ -4,7 +4,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 const PATH = "/privacybeleid";
-const BIJGEWERKT = "2026-11-27";
+const BIJGEWERKT = "2026-12-03";
 
 export const metadata = buildPageMetadata({
   title: "Privacybeleid",
@@ -15,7 +15,7 @@ export const metadata = buildPageMetadata({
 
 /* Alles hieronder beschrijft wat deze site FEITELIJK doet: het
    contactformulier, de calculator, de ingesloten kaart, de WhatsApp-knop
-   en het feit dat er (nog) geen analytics op staat. Verandert daar iets
+   en de bezoekersstatistieken van Vercel Web Analytics. Verandert daar iets
    aan, dan hoort deze tekst in dezelfde commit mee te veranderen. */
 const blokken: LegalBlok[] = [
   {
@@ -120,7 +120,7 @@ const blokken: LegalBlok[] = [
     paren: [
       {
         k: "Hosting (Vercel)",
-        v: "Deze website draait bij Vercel. Zij verwerken serverlogboeken.",
+        v: "Deze website draait bij Vercel. Zij verwerken serverlogboeken en, via Vercel Web Analytics, anonieme bezoekersaantallen zonder cookies.",
       },
       {
         k: "Formulieren (Cloudflare en Resend)",
@@ -148,9 +148,9 @@ const blokken: LegalBlok[] = [
     id: "cookies",
     titel: "Cookies en meten",
     alineas: [
-      "Deze website plaatst zelf geen tracking- of marketingcookies, en er staat op dit moment geen analysesoftware op. We houden dus niet bij wie je bent of welke pagina's je bekijkt.",
+      "Deze website plaatst zelf geen tracking- of marketingcookies.",
+      "Om te zien welke pagina's bezocht worden, gebruiken we Vercel Web Analytics. Dat werkt zonder cookies: je bezoek wordt geteld op basis van een versleutelde code die na 24 uur vervalt, er wordt geen profiel van je gemaakt en we kunnen niet zien wie je bent. Wat we zien zijn totalen: hoeveel bezoeken een pagina had, waar bezoekers vandaan kwamen (bijvoorbeeld Google) en met welk type apparaat.",
       "Wat er wel kan gebeuren: de ingesloten kaart van Google kan bij het laden cookies plaatsen. Wil je dat voorkomen, dan kun je cookies van derden blokkeren in je browserinstellingen.",
-      "Gaan we later wel meten, bijvoorbeeld met bezoekersstatistieken, dan passen we dit beleid daarop aan en regelen we toestemming waar dat vereist is.",
     ],
   },
   {

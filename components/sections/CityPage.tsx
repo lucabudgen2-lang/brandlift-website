@@ -6,8 +6,9 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { Byline, FaqBlock, CtaBlock } from "@/components/page/blocks";
+import { Byline, FaqBlock } from "@/components/page/blocks";
 import { Reviews } from "@/components/sections/Reviews";
+import { FinalCta } from "@/components/sections/FinalCta";
 import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { OokActiefIn } from "@/components/sections/OokActiefIn";
@@ -662,7 +663,7 @@ export function CityPage({ city }: { city: CityData }) {
       <Reviews tone="dark" heading={city.reviewsHeading} startAt={city.reviewsStartAt ?? 0} />
       <FaqBlock faqs={city.faqs} tone="light" heading={city.faqHeading} />
       <GidsenOverOnderwerp tags={["Kosten", "Per vak", "Lokale SEO"]} />
-      <CtaBlock h2={city.finalCta.h2} body={city.finalCta.body} />
+      <FinalCta h2={city.finalCta.h2} body={city.finalCta.body} />
     </main>
   );
 }

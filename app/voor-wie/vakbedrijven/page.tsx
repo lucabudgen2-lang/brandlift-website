@@ -33,7 +33,7 @@ const crumbs = [
   { name: "Vakbedrijven", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Gebouwd voor vakbedrijven", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Eén vast aanspreekpunt", "Gebouwd voor vakbedrijven", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* de echte doelgroeplijst uit lib/site.ts */
 const vakLijst = voorWie.panels[0].items;

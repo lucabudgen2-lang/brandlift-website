@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/Footer";
 import { GroeigesprekModal } from "@/components/groeigesprek/GroeigesprekModal";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { BronOnthouden } from "@/components/layout/BronOnthouden";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 /* De gewichten hieronder zijn niet gekozen maar gemeten: op acht pagina's
@@ -111,6 +112,8 @@ export default function RootLayout({
         <Footer />
         <GroeigesprekModal />
         <WhatsAppButton />
+        {/* Vercel Web Analytics: bezoekersaantallen zonder cookies en zonder persoonsgegevens (privacybeleid, blok cookies). */}
+        <Analytics />
       </body>
     </html>
   );

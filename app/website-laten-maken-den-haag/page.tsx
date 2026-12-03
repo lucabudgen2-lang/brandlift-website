@@ -8,8 +8,9 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { Byline, FaqBlock, CtaBlock } from "@/components/page/blocks";
+import { Byline, FaqBlock } from "@/components/page/blocks";
 import { Reviews } from "@/components/sections/Reviews";
+import { FinalCta } from "@/components/sections/FinalCta";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { cityPages, caseEykelenboom, reviews, site } from "@/lib/site";
@@ -33,7 +34,7 @@ const crumbs = [
 
 /* hero trust signals */
 const heroChips = [
-  "Sinds 2021 in Den Haag",
+  "Gevestigd in Den Haag",
   "Lokale SEO inbegrepen",
   city.responsePromise,
   `${reviews.rating.toString().replace(".", ",")} op Google`,
@@ -41,7 +42,7 @@ const heroChips = [
 
 /* who-we-are rail on the local-roots block */
 const localPoints = [
-  "Sinds 2021 in Den Haag",
+  "Gevestigd in Den Haag",
   "Vast team, korte lijnen",
   "Nederlands, Engels en meer talen",
   "Direct plek, geen wachtlijst",
@@ -578,8 +579,8 @@ export default function Page() {
             <Reveal delay={0.12}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
                 Brandlift ziet Den Haag niet als een marktje op de kaart. Onze oprichter Luca groeide op in de
-                Bomenbuurt - hij kent de stad, de wijken en de ondernemers die er hun bedrijf runnen. Sinds 2021
-                bouwen we vanuit die stad strategische websites voor Haagse en Nederlandse vakbedrijven.
+                Bomenbuurt - hij kent de stad, de wijken en de ondernemers die er hun bedrijf runnen. Vanuit die stad
+                bouwen we strategische websites voor Haagse en Nederlandse vakbedrijven.
               </p>
             </Reveal>
             <Reveal delay={0.18}>
@@ -748,7 +749,7 @@ export default function Page() {
 
       <FaqBlock faqs={city.faqs} tone="light" heading="Wat Haagse ondernemers ons vragen." />
 
-      <CtaBlock
+      <FinalCta
         h2="Klaar voor een website die Haagse klanten oplevert?"
         body="Plan een gratis, vrijblijvend groeigesprek van 30 minuten. Je weet daarna precies waar je staat - met of zonder samenwerking."
       />

@@ -34,7 +34,7 @@ const crumbs = [
   { name: "Website laten maken", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Lokale SEO inbegrepen", "Vanaf €1.500", `${reviewScore} op Google`];
+const heroChips = ["Live in 3 tot 4 weken", "Lokale SEO inbegrepen", "Vanaf €1.500", `${reviewScore} op Google`];
 
 const inbegrepen = [
   "Strategie en positionering - eerst het doel, dan het ontwerp",

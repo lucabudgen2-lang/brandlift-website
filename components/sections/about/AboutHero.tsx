@@ -11,7 +11,7 @@ import { site, reviews, aboutPage } from "@/lib/site";
 const specs = [
   { k: "Oprichter", v: site.founder, s: "Ontwerpt en bouwt zelf" },
   { k: "Gevestigd in", v: site.city, s: "Werkt door heel Nederland" },
-  { k: "Sinds", v: "2021", s: `KvK ${site.kvk}` },
+  { k: "Ingeschreven", v: "KvK", s: site.kvk },
   {
     k: "Google",
     v: reviews.rating.toString().replace(".", ","),

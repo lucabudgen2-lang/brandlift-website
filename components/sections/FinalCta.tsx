@@ -6,8 +6,9 @@ import { LineReveal } from "@/components/ui/LineReveal";
 import { GroeigesprekForm } from "@/components/forms/GroeigesprekForm";
 import { site, finalCta } from "@/lib/site";
 
-/* BL-13 · SLOT — the closer: promise, form, and the full NAP block. */
-export function FinalCta() {
+/* BL-13 · SLOT: the closer, with promise, form and the full NAP block.
+   h2/body optioneel: stadspagina's houden zo hun eigen slotkop, met het formulier direct op de pagina (SEO-audit 3 dec 2026). */
+export function FinalCta({ h2, body }: { h2?: string; body?: string } = {}) {
   return (
     <section id="contact" className="relative overflow-hidden bg-s0 py-20 md:py-28">
       <div className="pointer-events-none absolute inset-0 grid-lines opacity-50" />
@@ -21,14 +22,18 @@ export function FinalCta() {
           <LineReveal
             as="h2"
             className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.9rem]"
-            lines={[
-              { text: "Klaar om je website" },
-              { text: "serieuzer voor je bedrijf" },
-              { text: "te laten werken?", className: "text-blue-text" },
-            ]}
+            lines={
+              h2
+                ? [{ text: h2 }]
+                : [
+                    { text: "Klaar om je website" },
+                    { text: "serieuzer voor je bedrijf" },
+                    { text: "te laten werken?", className: "text-blue-text" },
+                  ]
+            }
           />
           <Reveal delay={0.15}>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">{finalCta.body}</p>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">{body ?? finalCta.body}</p>
           </Reveal>
 
           <ul className="mt-8 space-y-3">
