@@ -11,7 +11,11 @@ import { liveArtikelen } from "@/content/kennisbank";
    inhoud hetzelfde zeggen.
 
    Bij het bijwerken van een pagina: pas de UPDATED-constante op die pagina
-   aan én de datum hieronder. */
+   aan én de datum hieronder.
+
+   NIET in deze lijst, en dat hoort zo: /sjabloon-preview/* (de demopagina's
+   van de sjablonen DienstPagina en BranchePagina; noindex en in robots.ts
+   uitgesloten). Een echte dienst- of branchepagina zet je hier wel bij. */
 
 const DATES: Record<string, string> = {
   "/": "2026-07-30",
