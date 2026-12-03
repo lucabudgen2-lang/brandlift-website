@@ -28,7 +28,7 @@ const crumbs = [
   { name: "Voorbeelden", path: PATH },
 ];
 
-const heroChips = ["Echte, live sites", "Zelf te openen", "Sinds 2021", `${reviewScore} op Google`];
+const heroChips = ["Echte, live sites", "Zelf te openen", "Nederlands, Engels en meer", `${reviewScore} op Google`];
 
 /* ── wat je op deze sites terugziet ── */
 const kenmerken = [
@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "Waarom staan hier maar drie websites?",
-    a: "Omdat we liever drie sites tonen die echt live staan dan een galerij vol werk dat er niet is. We zijn sinds 2021 bezig en nemen bewust een beperkt aantal trajecten tegelijk aan. Er komen er bij zodra ze live gaan.",
+    a: "Omdat we liever drie sites tonen die echt live staan dan een galerij vol werk dat er niet is. We nemen bewust een beperkt aantal trajecten tegelijk aan. Er komen er bij zodra ze live gaan.",
   },
   {
     q: "Kan ik zo'n website ook voor mijn bedrijf krijgen?",

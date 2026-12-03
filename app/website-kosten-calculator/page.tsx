@@ -54,7 +54,7 @@ function calculatorSchema() {
 const uitleg = [
   {
     title: "Gebaseerd op echte projecten",
-    body: "De bandbreedtes komen uit onze eigen projectprijzen sinds 2021 - geen marketinggetallen, maar wat websites bij ons werkelijk kosten.",
+    body: "De bandbreedtes komen uit onze eigen projectprijzen, geen marketinggetallen, maar wat websites bij ons werkelijk kosten.",
   },
   {
     title: "Transparant over wat meetelt",

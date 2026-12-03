@@ -33,7 +33,7 @@ const crumbs = [
   { name: "Conversie-optimalisatie", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Conversie vanaf de fundering", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Gratis groeigesprek", "Conversie vanaf de fundering", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── het probleem: verspild verkeer ── */
 const problemen = [

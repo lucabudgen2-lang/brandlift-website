@@ -37,7 +37,7 @@ const crumbs = [
   { name: "Premium en visuele bedrijven", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Nederlands en Engels", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Live in 3 tot 4 weken", "Nederlands en Engels", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── het probleem, premium-specifiek ── */
 const problemen = [
