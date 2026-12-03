@@ -75,7 +75,6 @@ function organizationNode() {
     },
     image: `${site.url}/images/brandlift-aan-het-werk.jpg`,
     founder: { "@id": FOUNDER },
-    foundingDate: "2021",
     description: site.oneLiner,
     slogan: site.tagline,
     address: postalAddress,

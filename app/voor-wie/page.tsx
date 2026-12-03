@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "Zijn jullie te klein voor mijn bedrijf, of juist te groot?",
-    a: "We zijn een klein team sinds 2021, wat betekent dat je met de mensen praat die het werk ook echt doen. We nemen bewust een beperkt aantal trajecten tegelijk aan, zodat er tijd is voor het detail. Is jouw project te groot of te ver buiten ons vak, dan zeggen we dat liever meteen dan halverwege.",
+    a: "We zijn een klein team, wat betekent dat je met de mensen praat die het werk ook echt doen. We nemen bewust een beperkt aantal trajecten tegelijk aan, zodat er tijd is voor het detail. Is jouw project te groot of te ver buiten ons vak, dan zeggen we dat liever meteen dan halverwege.",
   },
 ];
 

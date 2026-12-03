@@ -16,6 +16,7 @@ import { Founder } from "@/components/sections/Founder";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { caseEykelenboom, reviews, methode, reviewScore } from "@/lib/site";
 import { serviceSchema } from "@/lib/schema";
+import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/diensten/website-laten-maken";
 const UPDATED = "2026-07-13";
@@ -33,7 +34,7 @@ const crumbs = [
   { name: "Website laten maken", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Lokale SEO inbegrepen", "Vanaf €1.500", `${reviewScore} op Google`];
+const heroChips = ["Live in 3 tot 4 weken", "Lokale SEO inbegrepen", "Vanaf €1.500", `${reviewScore} op Google`];
 
 const inbegrepen = [
   "Strategie en positionering - eerst het doel, dan het ontwerp",
@@ -637,6 +638,7 @@ export default function Page() {
       <Founder />
 
       <FaqBlock faqs={faqs} tone="light" />
+      <GidsenOverOnderwerp tags={["Kosten", "Proces", "Per vak"]} />
 
       <FinalCta />
     </main>

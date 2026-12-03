@@ -234,7 +234,7 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.2}>
               <ul className="mt-7 flex flex-wrap gap-2.5">
-                {["Vanaf 1.500 euro", "Live in 3 tot 4 weken", "Geen wachtlijst", "Sinds 2021"].map((chip) => (
+                {["Vanaf 1.500 euro", "Live in 3 tot 4 weken", "Geen wachtlijst", "Eén vast aanspreekpunt"].map((chip) => (
                   <li
                     key={chip}
                     className="inline-flex items-center gap-2 chamf-sm border border-[var(--color-line-strong)] bg-s1/70 px-3.5 py-2 text-sm font-medium text-g100 backdrop-blur-sm"

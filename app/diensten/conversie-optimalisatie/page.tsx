@@ -15,6 +15,7 @@ import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { ConversieVergelijking } from "@/components/sections/ConversieVergelijking";
 import { caseEykelenboom, reviews, reviewScore } from "@/lib/site";
 import { serviceSchema } from "@/lib/schema";
+import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/diensten/conversie-optimalisatie";
 const UPDATED = "2026-07-17";
@@ -32,7 +33,7 @@ const crumbs = [
   { name: "Conversie-optimalisatie", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Conversie vanaf de fundering", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Gratis groeigesprek", "Conversie vanaf de fundering", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── het probleem: verspild verkeer ── */
 const problemen = [
@@ -772,6 +773,7 @@ export default function Page() {
 
       {/* ═══════════ FAQ · SLOT ═══════════ */}
       <FaqBlock faqs={faqs} tone="light" />
+      <GidsenOverOnderwerp tags={["Conversie"]} />
 
       <FinalCta />
     </main>

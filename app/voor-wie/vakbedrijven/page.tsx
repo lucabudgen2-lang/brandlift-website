@@ -15,6 +15,7 @@ import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { VakSelector } from "@/components/sections/VakSelector";
 import { caseEykelenboom, reviews, voorWie, reviewScore } from "@/lib/site";
 import { serviceSchema } from "@/lib/schema";
+import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/voor-wie/vakbedrijven";
 const UPDATED = "2026-07-17";
@@ -32,7 +33,7 @@ const crumbs = [
   { name: "Vakbedrijven", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Gebouwd voor vakbedrijven", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Lokale SEO inbegrepen", "Gebouwd voor vakbedrijven", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* de echte doelgroeplijst uit lib/site.ts */
 const vakLijst = voorWie.panels[0].items;
@@ -714,6 +715,7 @@ export default function Page() {
 
       {/* ═══════════ FAQ · SLOT ═══════════ */}
       <FaqBlock faqs={faqs} tone="light" />
+      <GidsenOverOnderwerp tags={["Per vak", "Google-profiel", "Lokale SEO"]} />
 
       <FinalCta />
     </main>

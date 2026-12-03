@@ -15,6 +15,7 @@ import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { DenHaagKaart } from "@/components/sections/DenHaagKaart";
 import { caseEykelenboom, cityPages, reviews, reviewScore } from "@/lib/site";
 import { serviceSchema } from "@/lib/schema";
+import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/seo-den-haag";
 const UPDATED = "2026-07-17";
@@ -34,7 +35,7 @@ const crumbs = [
   { name: "SEO Den Haag", path: PATH },
 ];
 
-const heroChips = ["Gevestigd in Den Haag", "Sinds 2021", `${reviewScore} op Google`, "Werkt ook zonder nieuwe site"];
+const heroChips = ["Gevestigd in Den Haag", "Eén vast aanspreekpunt", `${reviewScore} op Google`, "Werkt ook zonder nieuwe site"];
 
 /* ── waarom Den Haag je niet vindt — Haags, niet generiek ── */
 const oorzaken = [
@@ -304,7 +305,7 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
-                Wij zitten zelf in Den Haag en werken hier sinds 2021. Deze pagina gaat over vindbaarheid
+                Wij zitten zelf in Den Haag. Deze pagina gaat over vindbaarheid
                 voor bedrijven die al een website hebben. Is die site verouderd of technisch zwak, dan
                 gaat elke euro aan SEO verloren -{" "}
                 <Link href="/website-laten-maken-den-haag" className="font-semibold text-blue hover:underline">
@@ -706,6 +707,7 @@ export default function Page() {
 
       {/* ═══════════ FAQ · SLOT ═══════════ */}
       <FaqBlock faqs={faqs} tone="light" />
+      <GidsenOverOnderwerp tags={["Lokale SEO", "Google-profiel"]} />
 
       <FinalCta />
     </main>

@@ -15,6 +15,7 @@ import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { MerkSysteem } from "@/components/sections/MerkSysteem";
 import { caseEykelenboom, reviews, reviewScore } from "@/lib/site";
 import { serviceSchema } from "@/lib/schema";
+import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/diensten/branding";
 const UPDATED = "2026-07-17";
@@ -32,7 +33,7 @@ const crumbs = [
   { name: "Branding", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Merkgids inbegrepen", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Direct met de bouwer", "Merkgids inbegrepen", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── waarom sterke bedrijven online klein lijken ── */
 const problemen = [
@@ -713,6 +714,7 @@ export default function Page() {
 
       {/* ═══════════ FAQ · SLOT ═══════════ */}
       <FaqBlock faqs={faqs} tone="light" />
+      <GidsenOverOnderwerp tags={["Branding"]} />
 
       <FinalCta />
     </main>

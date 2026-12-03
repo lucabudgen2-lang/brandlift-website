@@ -15,6 +15,7 @@ import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { LokaleSeoScope } from "@/components/sections/LokaleSeoScope";
 import { caseEykelenboom, reviews, reviewScore } from "@/lib/site";
 import { serviceSchema } from "@/lib/schema";
+import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/diensten/lokale-seo";
 const UPDATED = "2026-07-16";
@@ -32,7 +33,7 @@ const crumbs = [
   { name: "Lokale SEO", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Basis altijd inbegrepen", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Eén vast aanspreekpunt", "Basis altijd inbegrepen", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── de vier lekken: probleem + het gevolg ── */
 const problemen = [
@@ -488,7 +489,7 @@ export default function Page() {
                   Beoordeeld met {reviewScore} op Google
                 </span>
                 <span className="inline-flex items-center gap-2 text-sm font-semibold text-g700">
-                  <span className="h-1.5 w-1.5 chamf-sm bg-blue" /> Founder-led sinds 2021
+                  <span className="h-1.5 w-1.5 chamf-sm bg-blue" /> Direct met de bouwer
                 </span>
               </div>
               <Button href="/contact" variant="primary" className="group">
@@ -749,6 +750,7 @@ export default function Page() {
 
       {/* ═══════════ FAQ · SLOT ═══════════ */}
       <FaqBlock faqs={faqs} tone="light" />
+      <GidsenOverOnderwerp tags={["Lokale SEO", "Google-profiel"]} />
 
       <FinalCta />
     </main>

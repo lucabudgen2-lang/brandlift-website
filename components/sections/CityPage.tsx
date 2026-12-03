@@ -6,14 +6,16 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { Byline, FaqBlock, CtaBlock } from "@/components/page/blocks";
+import { Byline, FaqBlock } from "@/components/page/blocks";
 import { Reviews } from "@/components/sections/Reviews";
+import { FinalCta } from "@/components/sections/FinalCta";
 import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { OokActiefIn } from "@/components/sections/OokActiefIn";
 import { caseEykelenboom, reviews } from "@/lib/site";
 import { serviceSchema } from "@/lib/schema";
 import type { CityData } from "@/lib/cities";
+import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 type SectionProps = { city: CityData; mapSrc: string };
 
@@ -660,7 +662,8 @@ export function CityPage({ city }: { city: CityData }) {
       {/* ═══════════ REVIEWS · FAQ · SLOT ═══════════ */}
       <Reviews tone="dark" heading={city.reviewsHeading} startAt={city.reviewsStartAt ?? 0} />
       <FaqBlock faqs={city.faqs} tone="light" heading={city.faqHeading} />
-      <CtaBlock h2={city.finalCta.h2} body={city.finalCta.body} />
+      <GidsenOverOnderwerp tags={["Kosten", "Per vak", "Lokale SEO"]} />
+      <FinalCta h2={city.finalCta.h2} body={city.finalCta.body} />
     </main>
   );
 }
