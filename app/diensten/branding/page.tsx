@@ -9,6 +9,8 @@ import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Byline, FaqBlock } from "@/components/page/blocks";
 import { Reviews } from "@/components/sections/Reviews";
+import { LiftSchacht, type Verdieping } from "@/components/sections/LiftSchacht";
+import { VestigingBand } from "@/components/sections/VestigingBand";
 import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
@@ -21,9 +23,9 @@ const PATH = "/diensten/branding";
 const UPDATED = "2026-07-17";
 
 export const metadata = buildPageMetadata({
-  title: "Branding en huisstijl die vertrouwen wekken",
+  title: "Branding Den Haag: logo, huisstijl en merkgids",
   description:
-    "Branding en huisstijl die passen bij de kwaliteit die je levert. Positionering, logo, kleur en beeldtaal, doorgevoerd tot in je website.",
+    "Branding in Den Haag: logo, huisstijl, beeldtaal en merkgids, doorvertaald naar je website. Voor bedrijven die er net zo goed uit willen zien als hun werk.",
   path: PATH,
 });
 
@@ -63,37 +65,46 @@ const problemen = [
   },
 ];
 
-/* ── wat je krijgt ── */
-const deliverables = [
+/* ── SEO ronde 2: hub van de GBP-categorieën Grafisch ontwerp en Reclamebureau ──
+   Eén H2 per dienst. Logo en huisstijl hebben een eigen pagina (link omlaag,
+   ankers letterlijk uit seo-ronde-2/paginas.json). Beeldtaal en
+   fotografie-advies blijft een kop op deze pagina. Merkstrategie blijft kort
+   en zonder link: die dienst hangt onder een andere categorie. */
+const hubIntro =
+  // bron: de zes onderdelen die hier eerder als "Wat je krijgt" stonden
+  "Je krijgt alles wat nodig is om overal hetzelfde over te komen, en om er zelf mee verder te kunnen. Branding bestaat bij ons uit vier onderdelen. Het logo en de huisstijl hebben een eigen pagina: daar brengt de lift je een verdieping lager.";
+const verdiepingen: Verdieping[] = [
   {
-    icon: "target",
-    title: "Merkstrategie en positionering",
-    body: "We bepalen waarom een klant voor jou kiest en hoe je dat consequent uitdraagt. Dat is de basis waar elke ontwerpkeuze uit volgt.",
+    id: "merkstrategie",
+    bordje: "Strategie",
+    titel: "Merkstrategie en positionering",
+    // bron: gbp/inhoud.json "Merkstrategie en positionering" (was deliverables[0])
+    voor: "We bepalen eerst waarom een klant voor jou kiest en hoe je dat consequent uitdraagt. Dat is de basis waar elke ontwerpkeuze uit volgt.",
   },
   {
-    icon: "gem",
-    title: "Logo en beeldmerk",
-    body: "Een logo laten maken dat je vak uitdraagt en overal werkt: op je bedrijfswagen, je drukwerk en een klein telefoonscherm. Je krijgt alle bestanden.",
+    id: "logo",
+    bordje: "Logo",
+    titel: "Logo laten maken",
+    // bron: `problemen` nr 01; gbp/inhoud.json "Logo laten maken"; FAQ "Krijg ik de bestanden en ben ik eigenaar"
+    voor: "Een logo dat ooit snel is gemaakt, ziet er op een bus anders uit dan op je offerte en is op een telefoon vaak niet te lezen. Daarom maken wij een logo dat je vak uitdraagt en overal werkt: op je bedrijfswagen, je drukwerk en een klein telefoonscherm. Je krijgt alle bestanden, en je blijft eigenaar van je merk. Je kunt bij ons een ",
+    link: { anker: "logo en beeldmerk laten ontwerpen", href: "/diensten/logo-laten-maken" },
+    na: ".",
   },
   {
-    icon: "palette",
-    title: "Kleur en typografie",
-    body: "Een vast palet en vaste letters, gekozen op leesbaarheid en op de markt waarin je werkt. Zo is alles wat je maakt meteen herkenbaar van jou.",
+    id: "huisstijl",
+    bordje: "Huisstijl",
+    titel: "Huisstijl en merkgids",
+    // bron: gbp/inhoud.json "Huisstijl en merkgids"; FAQ "Doen jullie ook alleen een logo?" en "Wat zit er precies in een merkgids?"
+    voor: "Een logo alleen lost het echte probleem niet op: dat je merk overal net iets anders oogt. Daarom leggen we een vast palet en vaste letters vast, gekozen op leesbaarheid en op de markt waarin je werkt. In de merkgids staat hoe je dat gebruikt, zodat je merk consistent blijft als je later met een drukker of een andere partij werkt. Bekijk wat er in een ",
+    link: { anker: "complete huisstijl met merkgids", href: "/diensten/huisstijl-laten-maken" },
+    na: " zit.",
   },
   {
-    icon: "book",
-    title: "Merkgids",
-    body: "Een document waarin staat hoe je het merk gebruikt: kleuren, letters, logogebruik en beeldtaal. Ook bruikbaar als iemand anders er later mee werkt.",
-  },
-  {
-    icon: "camera",
-    title: "Beeldtaal",
-    body: "Afspraken over hoe je foto's eruitzien. We hebben zelf een achtergrond in fotografie, dus we denken mee over wat je laat zien en hoe.",
-  },
-  {
-    icon: "layers",
-    title: "Doorvertaling naar je website",
-    body: "Het merk landt pas echt als het in je website zit. Wij bouwen die zelf, dus er gaat niets verloren tussen ontwerp en oplevering.",
+    id: "beeldtaal",
+    bordje: "Beeldtaal",
+    titel: "Beeldtaal en fotografie-advies",
+    // bron: gbp/inhoud.json "Beeldtaal en fotografie-advies" (was deliverables[4]); `problemen` nr 02 (foto's in wisselende stijl)
+    voor: "Foto's in wisselende stijl laten een bedrijf rommelig ogen, ook als elke foto los prima is. Bij beeldtaal maken we daarom afspraken over hoe je foto's eruitzien, zodat ze bij elkaar en bij je merk passen. We hebben zelf een achtergrond in fotografie. Je krijgt dus ook fotografie-advies: we denken mee over wat je laat zien en hoe.",
   },
 ];
 
@@ -129,66 +140,6 @@ const faqs = [
   },
 ];
 
-function Icon({ name, size = 22 }: { name: string; size?: number }) {
-  const c = {
-    width: size,
-    height: size,
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "currentColor",
-    strokeWidth: 1.75,
-    strokeLinecap: "round" as const,
-    strokeLinejoin: "round" as const,
-  };
-  switch (name) {
-    case "target":
-      return (
-        <svg {...c}>
-          <circle cx="12" cy="12" r="9" />
-          <circle cx="12" cy="12" r="5" />
-          <circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none" />
-        </svg>
-      );
-    case "gem":
-      return (
-        <svg {...c}>
-          <path d="M6 3h12l3 5-9 13L3 8l3-5z" />
-          <path d="M3 8h18M9 3l3 5 3-5M12 8l0 13" />
-        </svg>
-      );
-    case "palette":
-      return (
-        <svg {...c}>
-          <path d="M12 3a9 9 0 1 0 0 18c1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.1 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.3-9-7.3z" />
-          <circle cx="7.5" cy="11" r="1.2" fill="currentColor" stroke="none" />
-          <circle cx="11" cy="7.5" r="1.2" fill="currentColor" stroke="none" />
-          <circle cx="15.5" cy="9" r="1.2" fill="currentColor" stroke="none" />
-        </svg>
-      );
-    case "book":
-      return (
-        <svg {...c}>
-          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" />
-          <path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z" />
-        </svg>
-      );
-    case "camera":
-      return (
-        <svg {...c}>
-          <path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.8l1.2-2h6.9l1.2 2h1.9A2.5 2.5 0 0 1 21 8.5v9A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5z" />
-          <circle cx="12" cy="12.5" r="3.4" />
-        </svg>
-      );
-    default:
-      return (
-        <svg {...c}>
-          <path d="M12 3 3 8l9 5 9-5-9-5z" />
-          <path d="m3 13 9 5 9-5" />
-        </svg>
-      );
-  }
-}
-
 function Check({ size = 14 }: { size?: number }) {
   return (
     <svg
@@ -212,6 +163,8 @@ export default function Page() {
     name: "Branding",
     description: metadata.description as string,
     path: PATH,
+    /* Haagse laag (seo-ronde-2/ARCHITECTUUR.md besluit 8) */
+    areaServed: "Den Haag",
     faqs,
     crumbs,
   });
@@ -233,14 +186,15 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.08}>
                 <h1 className="mt-5 font-display text-[2.1rem] font-extrabold leading-[1.04] tracking-tight text-paper sm:text-5xl lg:text-[3.2rem]">
-                  Branding die je bedrijf herkenbaar en geloofwaardig maakt
+                  Branding en grafisch ontwerp in Den Haag
                 </h1>
               </Reveal>
               <Reveal delay={0.15}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-g200">
-                  Online lijken goede bedrijven vaak kleiner dan ze zijn. Wij vertalen de kwaliteit van
-                  je werk naar een merk dat klopt - logo, kleur, typografie en merkgids - en zetten dat
-                  door in een website die klanten oplevert.
+                  Branding die je bedrijf herkenbaar en geloofwaardig maakt. Online lijken goede bedrijven
+                  vaak kleiner dan ze zijn. Wij vertalen de kwaliteit van je werk naar een merk dat klopt:
+                  logo, kleur, typografie en merkgids - en zetten dat door in een website die klanten
+                  oplevert.
                 </p>
               </Reveal>
               <Reveal delay={0.2}>
@@ -336,11 +290,7 @@ export default function Page() {
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
                 Voor ons is branding geen kunst maar een vertrouwenslaag. Het is het verschil tussen een
                 bezoeker die twijfelt en een bezoeker die contact opneemt - en daarom staat het bij ons
-                nooit los van de{" "}
-                <Link href="/diensten/website-laten-maken" className="font-semibold text-blue hover:underline">
-                  website waarin het moet landen
-                </Link>
-                .
+                nooit los van de website waarin het moet landen.
               </p>
             </Reveal>
           </div>
@@ -437,43 +387,12 @@ export default function Page() {
       {/* ═══════════ SIGNATURE: het merksysteem ═══════════ */}
       <MerkSysteem />
 
-      {/* ═══════════ WAT JE KRIJGT ═══════════ */}
-      <section className="on-light relative py-20 md:py-28">
-        <Container>
-          <div className="max-w-2xl">
-            <Reveal>
-              <Eyebrow>Wat je krijgt</Eyebrow>
-            </Reveal>
-            <LineReveal
-              as="h2"
-              className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.7rem]"
-              lines={[{ text: "Een compleet merk." }, { text: "Niet alleen een logo.", className: "text-g600" }]}
-            />
-            <Reveal delay={0.1}>
-              <p className="mt-6 text-lg leading-relaxed text-g600">
-                Alles wat nodig is om overal hetzelfde over te komen - en om er zelf mee verder te kunnen.
-              </p>
-            </Reveal>
-          </div>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {deliverables.map((d, i) => (
-              <Reveal key={d.title} delay={(i % 3) * 0.07}>
-                <div className="group h-full chamf chamf-lg border border-black/10 bg-white p-7 shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-300 ease-[var(--ease-brand)] hover:-translate-y-1 hover:shadow-[0_24px_50px_-24px_rgba(1,48,253,0.35)]">
-                  <span className="grid h-12 w-12 place-items-center chamf-sm bg-blue/10 text-blue transition-colors duration-200 group-hover:bg-blue group-hover:text-white">
-                    <Icon name={d.icon} />
-                  </span>
-                  <h3 className="mt-5 font-display text-lg font-extrabold leading-tight tracking-tight text-ink">
-                    {d.title}
-                  </h3>
-                  <p className="mt-2.5 text-[0.93rem] leading-relaxed text-g600">{d.body}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </Container>
-      </section>
+      {/* ═══════════ HUB · de diensten van deze categorie (SEO ronde 2) ═══════════
+          Vervangt de zes kaarten "Wat je krijgt": zelfde inhoud, nu per dienst
+          een eigen H2 met een link omlaag naar logo en huisstijl. */}
+      <LiftSchacht id="diensten" toon="licht" eyebrow="Wat je krijgt" intro={hubIntro} niveau="h2" verdiepingen={verdiepingen} />
 
-      {/* ═══════════ BEWIJS — Eykelenboom ═══════════ */}
+      {/* ═══════════ BEWIJS · Eykelenboom ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <div className="animate-glow pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-blue/15 blur-[150px]" />
@@ -568,10 +487,12 @@ export default function Page() {
 
       <Reviews tone="dark" />
 
-      {/* ═══════════ VAN MERK NAAR WEBSITE ═══════════ */}
-      <section className="on-light relative py-20 md:py-28">
+      {/* ═══════════ VAN MERK NAAR WEBSITE ═══════════
+          SEO ronde 2: de vier kaarten met links opzij (naar andere takken) zijn
+          vervallen. Er staat nu één link omhoog naar de ouder, de homepage. */}
+      <section className="on-light relative py-20 md:py-24">
         <Container>
-          <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-16">
+          <div className="grid gap-x-16 gap-y-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
             <div>
               <Reveal>
                 <Eyebrow>Van merk naar website</Eyebrow>
@@ -584,64 +505,30 @@ export default function Page() {
                   { text: "als het ergens landt.", className: "text-g600" },
                 ]}
               />
-              <Reveal delay={0.12}>
-                <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
-                  Een merkgids in een la verandert niets. Het verschil ontstaat als je merk consequent
-                  terugkomt op de plek waar klanten je beoordelen: je website. Omdat wij die zelf
-                  ontwerpen en bouwen, gaat er niets verloren tussen ontwerp en oplevering - en zorgen we
-                  dat het merk ook meehelpt om gevonden te worden.
-                </p>
-              </Reveal>
             </div>
             <Reveal delay={0.12}>
-              <div className="grid gap-3">
-                {[
-                  {
-                    label: "Website laten maken",
-                    desc: "Het merk doorvertaald naar een site die aanvragen oplevert",
-                    href: "/diensten/website-laten-maken",
-                  },
-                  {
-                    label: "Lokale SEO",
-                    desc: "Gevonden worden door klanten in je eigen regio",
-                    href: "/diensten/lokale-seo",
-                  },
-                  {
-                    label: "Conversie-optimalisatie",
-                    desc: "Meer aanvragen uit dezelfde bezoekers",
-                    href: "/diensten/conversie-optimalisatie",
-                  },
-                  {
-                    label: "Voor vakbedrijven",
-                    desc: "Hoveniers, schilders, aannemers en installateurs",
-                    href: "/voor-wie/vakbedrijven",
-                  },
-                ].map((l) => (
-                  <Link
-                    key={l.href}
-                    href={l.href}
-                    className="group relative flex items-center gap-4 overflow-hidden chamf chamf-lg border border-black/10 bg-white p-5 shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-300 ease-[var(--ease-brand)] hover:-translate-y-1 hover:border-blue/40 hover:shadow-[0_24px_50px_-24px_rgba(1,48,253,0.35)]"
-                  >
-                    <span
-                      aria-hidden
-                      className="absolute right-0 top-0 h-4 w-4 bg-blue opacity-0 transition-opacity duration-200 [clip-path:polygon(100%_0,0_0,100%_100%)] group-hover:opacity-100"
-                    />
-                    <span className="min-w-0">
-                      <span className="block font-display text-base font-extrabold tracking-tight text-ink">
-                        {l.label}
-                      </span>
-                      <span className="block text-sm text-g600">{l.desc}</span>
-                    </span>
-                    <span className="ml-auto shrink-0 text-blue opacity-0 transition-all duration-200 group-hover:opacity-100">
-                      →
-                    </span>
-                  </Link>
-                ))}
-              </div>
+              <p className="max-w-xl text-lg leading-relaxed text-g600 lg:mt-12">
+                Een merkgids in een la verandert niets. Het verschil ontstaat als je merk consequent
+                terugkomt op de plek waar klanten je beoordelen: je website. Omdat wij die zelf
+                ontwerpen en bouwen, gaat er niets verloren tussen ontwerp en oplevering, en zorgen we
+                dat het merk ook meehelpt om gevonden te worden. Zo krijg je een{" "}
+                <Link href="/" className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:decoration-blue">
+                  website in je nieuwe huisstijl
+                </Link>
+                , van dezelfde mensen die het merk hebben gemaakt.
+              </p>
             </Reveal>
           </div>
         </Container>
       </section>
+
+      {/* ═══════════ VESTIGING (SEO ronde 2) ═══════════ */}
+      <VestigingBand eyebrow="Vestiging en werkgebied" kop="Branding vanuit Den Haag.">
+        {/* bron: lib/site.ts aboutFaqs "Waar zit Brandlift?" */}
+        Ons kantoor staat in Den Haag. Daar ontwerpen we logo's, huisstijlen en merkgidsen voor bedrijven in de
+        stad en de regio, en voor de rest van Nederland. De meeste samenwerking verloopt online, dus afstand
+        speelt zelden een rol.
+      </VestigingBand>
 
       {/* ═══════════ INVESTERING ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">

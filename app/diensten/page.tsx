@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
+import { DienstenBord, type BordGroep } from "@/components/sections/DienstenBord";
 import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { FaqBlock } from "@/components/page/blocks";
@@ -16,9 +17,9 @@ import { collectionSchema, faqSchema } from "@/lib/schema";
 const PATH = "/diensten";
 
 export const metadata = buildPageMetadata({
-  title: "Diensten - website, lokale SEO en branding",
+  title: "Diensten: website, lokale SEO en branding",
   description:
-    "Website laten maken, lokale SEO, branding en conversie-optimalisatie. Los af te nemen, maar het sterkst als één groeifundament. Bekijk wat elke dienst inhoudt.",
+    "Alle diensten van Brandlift op een rij: website laten maken, lokale SEO, branding en conversie. Met per onderdeel wat je krijgt en wat het kost.",
   path: PATH,
 });
 
@@ -27,60 +28,55 @@ const crumbs = [
   { name: "Diensten", path: PATH },
 ];
 
-/* ── de vier pijlers · deze pagina routeert alleen, de diepte staat
-   op de pijlerpagina's zelf (anti-kannibalisatie) ── */
-const pijlers = [
+/* ── SEO ronde 2: alle diensten in vier groepen ──
+   Gelijk aan het megamenu (seo-ronde-2/REDIRECTS-EN-NAV.md §2.1): labels en
+   regels komen letterlijk uit die tabel. Merkstrategie heeft geen eigen
+   pagina en staat hier dus niet als regel. Deze pagina routeert alleen; de
+   diepte staat op de pagina's zelf. */
+const groepen: BordGroep[] = [
   {
-    nr: "01",
-    icon: "layout",
-    title: "Website laten maken",
-    tag: "Het fundament",
-    lead: "Een strategische website die vertrouwen wekt en aanvragen oplevert - geen digitale brochure.",
-    punten: [
-      "Strategie en paginastructuur op zoekintentie",
-      "Ontwerp, teksten en techniek in één traject",
-      "Vanaf €1.500, meestal live in 3 tot 4 weken",
+    id: "website",
+    naam: "Website",
+    regel: "Een nieuwe site, of een bestaande die meer moet opleveren.",
+    diensten: [
+      { label: "Website laten maken", href: "/diensten/website-laten-maken", regel: "Strategische websites die aanvragen opleveren" },
+      { label: "Website vernieuwen", href: "/diensten/website-vernieuwen", regel: "Opnieuw bouwen met behoud van je Google-plek" },
+      { label: "Landingspagina", href: "/diensten/landingspagina-laten-maken", regel: "Eén pagina voor één dienst of campagne" },
+      { label: "Websiteteksten", href: "/diensten/websiteteksten", regel: "Teksten die uitleggen waarom jij" },
+      { label: "Onderhoud en hosting", href: "/diensten/website-onderhoud", regel: "Snel, veilig en up-to-date" },
     ],
-    href: "/diensten/website-laten-maken",
   },
   {
-    nr: "02",
-    icon: "radar",
-    title: "Lokale SEO",
-    tag: "Gevonden worden",
-    lead: "Beter gevonden worden in je eigen regio, op de klus die je het liefst doet.",
-    punten: [
-      "Een pagina per dienst en per werkgebied",
-      "Google Bedrijfsprofiel, schema en vermeldingen",
-      "De basis zit standaard bij elke website",
+    id: "vindbaarheid",
+    naam: "Vindbaarheid",
+    regel: "Gevonden worden op de klus die je wilt, in de regio waar je werkt.",
+    diensten: [
+      { label: "Lokale SEO", href: "/diensten/lokale-seo", regel: "Beter gevonden worden in je regio" },
+      { label: "SEO Den Haag", href: "/seo-den-haag", regel: "Voor Haagse bedrijven met een bestaande site" },
+      { label: "Google Bedrijfsprofiel", href: "/diensten/google-bedrijfsprofiel-optimaliseren", regel: "Zichtbaar in het kaartblok" },
+      { label: "Technische SEO", href: "/diensten/technische-seo", regel: "Snelheid, schema en indexatie" },
+      { label: "SEO uitbesteden", href: "/diensten/seo-uitbesteden", regel: "Doorlopend werk per maand" },
     ],
-    href: "/diensten/lokale-seo",
   },
   {
-    nr: "03",
-    icon: "gem",
-    title: "Branding",
-    tag: "Vertrouwen wekken",
-    lead: "Een uitstraling die past bij de kwaliteit van je werk, in plaats van hem tekort te doen.",
-    punten: [
-      "Positionering: waarom jij en niet de buurman",
-      "Logo, kleur, typografie en beeldtaal",
-      "Doorgevoerd tot op de bus en het werkshirt",
+    id: "merk",
+    naam: "Merk",
+    regel: "Een uitstraling die past bij de kwaliteit van je werk.",
+    diensten: [
+      { label: "Branding", href: "/diensten/branding", regel: "Een uitstraling die vertrouwen wekt" },
+      { label: "Logo laten maken", href: "/diensten/logo-laten-maken", regel: "Een logo dat je vak uitdraagt" },
+      { label: "Huisstijl en merkgids", href: "/diensten/huisstijl-laten-maken", regel: "Kleuren, letters en beeldtaal vastgelegd" },
     ],
-    href: "/diensten/branding",
   },
   {
-    nr: "04",
-    icon: "target",
-    title: "Conversie-optimalisatie",
-    tag: "Aanvragen binnenhalen",
-    lead: "De twijfel uit je pagina's halen en de route naar contact vanzelfsprekend maken.",
-    punten: [
-      "Bewijs en reviews op het moment van twijfel",
-      "Eén heldere route naar contact",
-      "Formulieren die getest zijn, niet aangenomen",
+    id: "groei",
+    naam: "Groei",
+    regel: "Meer aanvragen uit de bezoekers die je al hebt.",
+    diensten: [
+      { label: "Conversie-optimalisatie", href: "/diensten/conversie-optimalisatie", regel: "Meer halen uit je bezoekers" },
+      { label: "Gratis groei-analyse", href: "/groei-analyse", regel: "Zie waar je aanvragen laat liggen" },
+      { label: "Website kosten berekenen", href: "/website-kosten-calculator", regel: "Bereken direct een prijsindicatie" },
     ],
-    href: "/diensten/conversie-optimalisatie",
   },
 ];
 
@@ -100,6 +96,11 @@ const combinatie = [
 ];
 
 const faqs = [
+  {
+    // bron: hoofdaanbod groei-analyse (BOUWBRIEF regel 6)
+    q: "Waar begin ik?",
+    a: "Met de gratis groei-analyse. We bekijken je website en je Google-profiel, zoeken de grootste lekken en bespreken die met je in een gesprek van 30 minuten.",
+  },
   {
     q: "Kan ik ook maar één dienst afnemen?",
     a: "Ja. De meeste trajecten zijn een complete website inclusief lokale SEO-basis, maar losse branding of alleen doorlopende SEO kan ook. In het groeigesprek hoor je eerlijk wat in jouw geval zinvol is - en wanneer je met minder toe kunt.",
@@ -124,84 +125,13 @@ const faqs = [
   },
 ];
 
-function Icon({ name, size = 22 }: { name: string; size?: number }) {
-  const c = {
-    width: size,
-    height: size,
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "currentColor",
-    strokeWidth: 1.75,
-    strokeLinecap: "round" as const,
-    strokeLinejoin: "round" as const,
-  };
-  switch (name) {
-    case "layout":
-      return (
-        <svg {...c}>
-          <rect x="3" y="4" width="18" height="16" rx="2" />
-          <path d="M3 9h18M9 9v11" />
-        </svg>
-      );
-    case "radar":
-      return (
-        <svg {...c}>
-          <circle cx="12" cy="12" r="9" />
-          <circle cx="12" cy="12" r="5" />
-          <path d="M12 12 18.5 7" />
-        </svg>
-      );
-    case "gem":
-      return (
-        <svg {...c}>
-          <path d="M6 3h12l3 5-9 13L3 8l3-5z" />
-          <path d="M3 8h18M9 3l3 5 3-5M12 8l0 13" />
-        </svg>
-      );
-    default:
-      return (
-        <svg {...c}>
-          <circle cx="12" cy="12" r="9" />
-          <circle cx="12" cy="12" r="5" />
-          <circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none" />
-        </svg>
-      );
-  }
-}
-
 export default function Page() {
   const schema = collectionSchema({
     name: "Diensten van Brandlift",
     description: metadata.description as string,
     path: PATH,
     crumbs,
-    items: [
-      {
-        name: "Website laten maken",
-        path: "/diensten/website-laten-maken",
-        description: "Strategische website met lokale SEO-basis, ontwerp en techniek.",
-      },
-      {
-        name: "Lokale SEO",
-        path: "/diensten/lokale-seo",
-        description: "Vindbaarheid per dienst en werkgebied, Google Bedrijfsprofiel en schema.",
-      },
-      {
-        name: "Branding",
-        path: "/diensten/branding",
-        description: "Merk, huisstijl en beeldtaal die passen bij de kwaliteit die je levert.",
-      },
-      {
-        name: "Conversie-optimalisatie",
-        path: "/diensten/conversie-optimalisatie",
-        description: "Pagina's gericht op vertrouwen, duidelijkheid en contact.",
-      },
-      {
-        name: "Website kosten berekenen",
-        path: "/website-kosten-calculator",
-        description: "Bereken in een minuut een eerlijke prijsindicatie.",
-      },
-    ],
+    items: groepen.flatMap((g) => g.diensten.map((d) => ({ name: d.label, path: d.href, description: d.regel }))),
   });
   const faq = faqSchema(faqs, PATH);
 
@@ -227,7 +157,7 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-g200">
-                Vier onderdelen: een website die klopt, vindbaarheid in je regio, een merk dat
+                Vier groepen: een website die klopt, vindbaarheid in je regio, een merk dat
                 vertrouwen wekt en een route die bezoekers omzet in aanvragen. Los af te nemen -
                 maar ze versterken elkaar, en daar zit het verschil.
               </p>
@@ -265,59 +195,13 @@ export default function Page() {
 
       <BenefitMarquee />
 
-      {/* ═══════════ DE VIER PIJLERS ═══════════ */}
-      <section className="on-light relative py-20 md:py-28">
-        <Container>
-          <div className="max-w-2xl">
-            <Reveal>
-              <Eyebrow>Wat we doen</Eyebrow>
-            </Reveal>
-            <LineReveal
-              as="h2"
-              className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.7rem]"
-              lines={[{ text: "Vier onderdelen." }, { text: "Eén groeifundament.", className: "text-g600" }]}
-            />
-          </div>
-
-          <div className="mt-12 grid gap-5 md:grid-cols-2">
-            {pijlers.map((p, i) => (
-              <Reveal key={p.nr} delay={(i % 2) * 0.07}>
-                <Link
-                  href={p.href}
-                  className="group relative flex h-full flex-col overflow-hidden chamf chamf-lg border border-black/10 bg-white p-7 shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-300 ease-[var(--ease-brand)] hover:-translate-y-1 hover:border-blue/40 hover:shadow-[0_24px_50px_-24px_rgba(1,48,253,0.35)] md:p-8"
-                >
-                  <span
-                    aria-hidden
-                    className="absolute right-0 top-0 h-4 w-4 bg-blue opacity-0 transition-opacity duration-200 [clip-path:polygon(100%_0,0_0,100%_100%)] group-hover:opacity-100"
-                  />
-                  <div className="flex items-start justify-between gap-4">
-                    <span className="grid h-12 w-12 shrink-0 place-items-center chamf-sm bg-blue/10 text-blue transition-colors duration-200 group-hover:bg-blue group-hover:text-white">
-                      <Icon name={p.icon} />
-                    </span>
-                    <span className="text-[0.62rem] font-bold uppercase tracking-[0.1em] text-g600">{p.tag}</span>
-                  </div>
-                  <h2 className="mt-5 font-display text-xl font-extrabold leading-tight tracking-tight text-ink md:text-2xl">
-                    {p.title}
-                  </h2>
-                  <p className="mt-2.5 text-[0.95rem] leading-relaxed text-g600">{p.lead}</p>
-                  <ul className="mt-5 space-y-2">
-                    {p.punten.map((pt) => (
-                      <li key={pt} className="flex items-start gap-2.5 text-[0.9rem] text-g800">
-                        <span className="mt-2 h-1 w-3.5 shrink-0 bg-blue" />
-                        {pt}
-                      </li>
-                    ))}
-                  </ul>
-                  <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-blue">
-                    Meer over {p.title.toLowerCase()}
-                    <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-                  </span>
-                </Link>
-              </Reveal>
-            ))}
-          </div>
-        </Container>
-      </section>
+      {/* ═══════════ ETAGEBORD · alle diensten in vier groepen (SEO ronde 2) ═══════════ */}
+      <DienstenBord
+        eyebrow="Wat we doen"
+        kop={["Vier groepen.", "Eén groeifundament."]}
+        intro="Hieronder staat alles wat we doen, verdeeld over vier groepen. Elke regel brengt je naar de pagina van die dienst."
+        groepen={groepen}
+      />
 
       {/* ═══════════ WAAROM DE COMBINATIE ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">

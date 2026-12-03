@@ -14,14 +14,17 @@ function PinIcon() {
   );
 }
 
-/* BL-11 · DEN HAAG — pinned at the real Google-profiel location,
-   serving the whole country. */
+/* BL-11 · DEN HAAG - de homepage is eigenaar van Den Haag (SEO ronde 2).
+   Links het werkgebied als register (stadsdelen, wijken, regio), rechts de
+   Maps-embed van het eigen profiel. De embed is altijd zichtbaar (geen
+   klik-gevel) en staat uitgezoomd op de hele stad, zodat de speld tussen de
+   stadsdelen ligt die ernaast staan. */
 export function LocalDenHaag() {
   return (
     <section id="lokaal" className="relative overflow-hidden bg-s0 py-20 md:py-28">
       <div className="pointer-events-none absolute inset-0 grid-lines opacity-40" />
 
-      <Container className="relative grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+      <Container className="relative grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
         <div>
           <Reveal>
             <Eyebrow>{denHaag.eyebrow}</Eyebrow>
@@ -39,35 +42,44 @@ export function LocalDenHaag() {
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">{denHaag.body}</p>
           </Reveal>
 
-          <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-[var(--color-line)] bg-[var(--color-line)] sm:grid-cols-4">
-            {denHaag.points.map((p, i) => (
-              <Reveal key={p} delay={i * 0.06}>
-                <div className="flex h-full items-center gap-2.5 bg-s1 px-4 py-4">
-                  <span className="h-1.5 w-1.5 shrink-0 chamf-sm bg-blue" />
-                  <span className="text-[0.82rem] font-medium leading-tight text-g100">{p}</span>
+          {/* Stadsdelen, wijken en regio: verhuisd van de vervallen stadspagina.
+              Een lijst namen is geen rij knoppen: gezet als register, met de
+              schuine blauwe streep uit de hero als scheiding. */}
+          <dl className="mt-9 border-t border-[var(--color-line-strong)]">
+            {denHaag.gebieden.map((g, i) => (
+              <Reveal key={g.label} delay={0.05 + i * 0.05}>
+                <div className="grid gap-x-8 gap-y-2 border-b border-[var(--color-line)] py-5 sm:grid-cols-[9.5rem_minmax(0,1fr)]">
+                  <dt className="text-[0.7rem] font-bold uppercase tracking-[0.1em] text-g500 sm:pt-1">{g.label}</dt>
+                  <dd className={`flex flex-wrap gap-x-2.5 gap-y-1.5 leading-snug ${i === 0 ? "font-display text-lg font-bold text-paper" : "text-[0.95rem] text-g200"}`}>
+                    {g.namen.map((n, j) => (
+                      <span key={n} className="inline-flex items-center gap-2.5 whitespace-nowrap">
+                        {n}
+                        {j < g.namen.length - 1 && (
+                          <span aria-hidden className="inline-block h-[0.95em] w-[2px] skew-x-[-24deg] bg-blue" />
+                        )}
+                      </span>
+                    ))}
+                  </dd>
                 </div>
               </Reveal>
             ))}
-          </div>
+          </dl>
 
           <Reveal delay={0.2}>
-            <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
-              {denHaag.links.map((l) => (
-                <Link
-                  key={l.href}
-                  href={l.href}
-                  className="group inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline"
-                >
-                  {l.label}
-                  <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-                </Link>
-              ))}
-            </div>
+            <p className="mt-7 max-w-xl text-base leading-relaxed text-g400">
+              {denHaag.seo.voor}
+              <Link
+                href={denHaag.seo.link.href}
+                className="font-semibold text-blue-text underline decoration-blue-text/40 underline-offset-4 transition-colors hover:decoration-blue-text"
+              >
+                {denHaag.seo.link.anker}
+              </Link>
+              {denHaag.seo.na}
+            </p>
           </Reveal>
 
-          {/* De stadspagina's zijn zes commerciele URL's; vanaf de homepage
-              linkte alleen Den Haag. De rest stond daardoor los in de
-              structuur. Volledige zoekterm als ankertekst. */}
+          {/* De vijf andere stadspagina's (bevroren). Den Haag zelf staat er
+              niet meer tussen: dat is deze pagina. */}
           <Reveal delay={0.26}>
             <div className="mt-8 border-t border-[var(--color-line)] pt-6">
               <p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-g600">
@@ -90,14 +102,14 @@ export function LocalDenHaag() {
         </div>
 
         {/* Google-profiel kaart */}
-        <Reveal delay={0.1}>
+        <Reveal delay={0.1} className="lg:sticky lg:top-32">
           <div className="relative mx-auto w-full max-w-[460px]">
             <div className="animate-glow pointer-events-none absolute -inset-4 -z-10 rounded-[32px] bg-blue/20 blur-[70px]" />
             <div className="relative overflow-hidden chamf chamf-lg border border-[var(--color-line-strong)] bg-s1 shadow-[0_44px_100px_-45px_rgba(0,0,0,0.75)]">
               <div className="relative aspect-square">
                 <iframe
                   title={`${site.name} op Google Maps - ${site.street}, ${site.city}`}
-                  src="https://www.google.com/maps?q=Brandlift,%20Guirlande%20118,%202496%20WT%20Den%20Haag&z=16&hl=nl&output=embed"
+                  src="https://www.google.com/maps?q=Brandlift,%20Guirlande%20118,%202496%20WT%20Den%20Haag&z=12&hl=nl&output=embed"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   className="absolute inset-0 h-full w-full border-0"

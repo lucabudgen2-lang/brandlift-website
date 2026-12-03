@@ -33,9 +33,9 @@ export function Hero() {
         <div className="hero-op" style={{ "--d": "0s" } as React.CSSProperties}>
           <h1 className="mx-auto max-w-[62rem] font-display text-[clamp(0.85rem,1.35vw,1.05rem)] font-extrabold uppercase leading-snug tracking-[0.05em] [text-wrap:balance] text-paper">
             <span>
-              Webdesignbureau in{" "}
-              <span className="inline-block chamf-sm bg-blue px-2 py-0.5 text-white shadow-[0_8px_24px_-8px_rgba(1,48,253,0.9)]">Den Haag</span>{" "}
-              dat je meer aanvragen oplevert
+              Webdesign in{" "}
+              <span className="inline-block chamf-sm bg-blue px-2 py-0.5 text-white shadow-[0_8px_24px_-8px_rgba(1,48,253,0.9)]">Den Haag</span>
+              : een website laten maken die aanvragen oplevert
             </span>
           </h1>
         </div>
