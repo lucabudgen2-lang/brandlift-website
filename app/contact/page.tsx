@@ -14,9 +14,10 @@ import { contactSchema, faqSchema } from "@/lib/schema";
 const PATH = "/contact";
 
 export const metadata = buildPageMetadata({
-  title: "Contact - plan een gratis groeigesprek",
+  /* title en meta: seo-ronde-2/paginas.json (/contact) */
+  title: "Contact: plan een gratis groeigesprek",
   description:
-    "Plan een gratis groeigesprek van 30 minuten. Geen salespitch - we kijken waar je staat en waar aanvragen blijven liggen. Bellen kan ook: 06 80 22 71 95.",
+    "Plan een groeigesprek van 30 minuten met Brandlift in Den Haag, of vraag eerst een gratis groei-analyse van je website en Google-profiel aan.",
   path: PATH,
 });
 
@@ -130,6 +131,13 @@ export default function Page() {
                 30 minuten. Geen salespitch. We kijken waar je nu staat, waar aanvragen blijven liggen
                 en welke aanpak logisch is. Daarna beslis jij - ook als dat betekent dat je ons niet
                 nodig hebt.
+              </p>
+              {/* seo-ronde-2/paginas.json (/contact): verwijzing naar het hoofdaanbod */}
+              <p className="mt-4 text-base text-g300">
+                Liever eerst een analyse?{" "}
+                <Link href="/groei-analyse" className="font-semibold text-blue-text hover:underline">
+                  Vraag de gratis groei-analyse aan
+                </Link>
               </p>
             </Reveal>
             <Reveal delay={0.2}>

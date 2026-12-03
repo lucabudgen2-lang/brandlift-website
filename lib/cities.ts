@@ -249,7 +249,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om in Rotterdam op de lijst te komen?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken naar je vindbaarheid in Rijnmond en zeggen eerlijk wat er te winnen valt.",
+      body: "Vraag een gratis groei-analyse aan. We kijken naar je vindbaarheid in Rijnmond en zeggen eerlijk wat er te winnen valt.",
     },
   },
 
@@ -391,7 +391,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om mee te groeien met Eindhoven?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken hoe je nu gevonden wordt en wat er in deze regio te halen valt.",
+      body: "Vraag een gratis groei-analyse aan. We kijken hoe je nu gevonden wordt en wat er in deze regio te halen valt.",
     },
   },
 
@@ -544,7 +544,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om in Utrecht op te vallen?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken wie er nu boven je staat en wat daaraan te doen is.",
+      body: "Vraag een gratis groei-analyse aan. We kijken wie er nu boven je staat en wat daaraan te doen is.",
     },
   },
 
@@ -686,7 +686,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om in Amsterdam vertrouwd over te komen?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken waar je nu staat tegenover je concurrenten en wat er te winnen valt.",
+      body: "Vraag een gratis groei-analyse aan. We kijken waar je nu staat tegenover je concurrenten en wat er te winnen valt.",
     },
   },
 
@@ -838,7 +838,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om in Delft op de lijst te staan?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken wie er nu bovenaan staat en wat er nodig is om daar te komen.",
+      body: "Vraag een gratis groei-analyse aan. We kijken wie er nu bovenaan staat en wat er nodig is om daar te komen.",
     },
   },
 };

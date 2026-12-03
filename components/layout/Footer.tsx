@@ -9,7 +9,9 @@ export function Footer() {
   return (
     <footer className="border-t border-[var(--color-line)] bg-s0 pt-16 pb-10">
       <Container>
-        <div className="grid gap-12 md:grid-cols-[1.6fr_1fr_1fr_1fr]">
+        {/* Vijf kolommen vanaf lg (merk + vier linklijsten), zodat Bedrijf
+            niet onder de lange dienstenlijst op een eigen rij valt. */}
+        <div className="grid gap-12 md:grid-cols-[1.6fr_1fr_1fr_1fr] lg:grid-cols-[1.5fr_1fr_1fr_1fr_0.8fr] lg:gap-10">
           <div>
             {/* Zelfde fix als MegaNav, zie de toelichting daar: het bron-
                 bestand zelf staat nu op 480x270 in plaats van 1672x941,

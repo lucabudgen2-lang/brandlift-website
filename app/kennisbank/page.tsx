@@ -373,8 +373,8 @@ export default function Page() {
 
           <Reveal delay={0.12}>
             <div className="mt-12 flex justify-center">
-              <Button href="/contact" variant="primary">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>

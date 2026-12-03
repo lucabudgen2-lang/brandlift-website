@@ -46,9 +46,17 @@ export const site = {
     "Brandlift bouwt strategische websites met lokale SEO voor Nederlandse bedrijven die meer zichtbaarheid, meer vertrouwen en meer aanvragen willen.",
 } as const;
 
+/* Hoofdaanbod = gratis groei-analyse, tweede optie = groeigesprek
+   (seo-ronde-2 ARCHITECTUUR besluit 7, REDIRECTS-EN-NAV §4). Dezelfde
+   teksten staan in lib/sjablonen/aanbod.ts voor de sjablonen.
+   primaryHome wijst naar het formulier onderaan de homepage (FinalCta,
+   #contact); dat is sinds ronde 2 het groei-analyseformulier. */
 export const cta = {
-  primary: { label: "Plan een gratis groeigesprek", href: "/contact" },
-  primaryHome: { label: "Plan een gratis groeigesprek", href: "#contact" },
+  primary: { label: "Vraag je gratis groei-analyse aan", href: "/groei-analyse" },
+  primaryHome: { label: "Vraag je gratis groei-analyse aan", href: "#contact" },
+  /* korte versie voor de menubalk */
+  short: { label: "Gratis groei-analyse", href: "/groei-analyse" },
+  secondaryContact: { label: "Of plan een groeigesprek van 30 minuten", href: "/contact" },
   secondary: { label: "Ontdek De Brandlift Methode", href: "#methode" },
 } as const;
 
@@ -68,7 +76,6 @@ export const hero = {
   sloganLines: ["Online net zo sterk", "als in het echt."],
   sub: "Brandlift bouwt strategische websites met branding en lokale SEO. Zo word je beter gevonden, kom je professioneler over en zetten meer bezoekers de stap naar contact.",
   trustLine: "Gevestigd in Den Haag, actief in heel Nederland.",
-  ctaMicrocopy: "30 minuten. Geen salespitch. Je weet daarna precies waar je staat.",
   benefits: [
     { icon: "search", label: "Lokaal gevonden" },
     { icon: "shield", label: "Sterke uitstraling" },
@@ -137,7 +144,7 @@ export const problem = {
   outro: "Herkenbaar? Dan zit er meer in je website dan er nu uitkomt.",
 } as const;
 
-/* ── 04 Voor wie — twee werelden, één methode ── */
+/* ── 04 Voor wie: twee werelden, één methode ── */
 export const voorWie = {
   eyebrow: "Voor wie",
   h2: "Voor bedrijven die al goed werk leveren - en online willen groeien.",
@@ -387,9 +394,9 @@ export const cases = [
 /* ── 09 CTA-band ── */
 export const ctaBand = {
   h3: "Zie je jouw bedrijf hierin terug?",
-  body: "In een gratis groeigesprek laten we zien waar in jouw website aanvragen blijven liggen - en wat er mogelijk is.",
-  cta: "Plan een gratis groeigesprek",
-  microcopy: "30 minuten. Geen salespitch.",
+  body: "In een gratis groei-analyse bekijken we je website en je Google-profiel, en laten we zien waar aanvragen blijven liggen.",
+  cta: "Vraag je gratis groei-analyse aan",
+  microcopy: "Gratis en vrijblijvend.",
 } as const;
 
 /* ── 10 Over Brandlift ── */
@@ -409,7 +416,7 @@ export const founder = {
     "Fotografie, branding én development in één hand",
     "Gevestigd in Den Haag",
   ],
-  ctaLabel: "Vraag een gratis site-check aan",
+  ctaLabel: "Vraag je gratis groei-analyse aan",
 } as const;
 
 /* ── 11 Lokale SEO / Den Haag ── */
@@ -464,14 +471,17 @@ export const faqs = [
 ] as const;
 
 /* ── 13 Slot-CTA ── */
+/* Bron: app/contact/page.tsx r39-46 (wat we vooraf bekijken, een half uur,
+   waar aanvragen blijven liggen); gbp/inhoud.json "Groei-analyse van je
+   website" (vrijblijvend). Geen levertermijn (feitenvraag F1). */
 export const finalCta = {
-  eyebrow: "Gratis groeigesprek",
+  eyebrow: "Gratis groei-analyse",
   h2: "Klaar om je website serieuzer voor je bedrijf te laten werken?",
-  body: "In 30 minuten kijken we waar je nu staat, waar aanvragen blijven liggen en welke aanpak logisch is. Geen salespitch.",
+  body: "We bekijken je website, je Google-profiel en wie er in je regio boven je staat. In een half uur hoor je waar aanvragen blijven liggen en welke aanpak logisch is. Geen salespitch.",
   steps: [
-    "We kijken waar je nu staat",
+    "We bekijken je website en je Google-profiel",
     "We laten zien waar aanvragen blijven liggen",
-    "Je krijgt een concrete aanpak - vrijblijvend",
+    "Je krijgt een concrete aanpak, vrijblijvend",
   ],
 } as const;
 
@@ -503,7 +513,7 @@ export const aboutPage = {
     eyebrow: "Over Brandlift",
     h1Lines: ["Geen anoniem bureau.", "Wel het bureau dat je", "site zelf bouwt."],
     sub: "Achter elke Brandlift-website zit Luca Budgen - die je project persoonlijk ontwerpt, bouwt en oplevert. Kort lijntje, eerlijk advies, en iemand die net zo graag wil dat het werkt als jij.",
-    cta: "Vraag een gratis site-check aan",
+    cta: "Vraag je gratis groei-analyse aan",
   },
   origin: {
     eyebrow: "Waarom we bestaan",
@@ -602,9 +612,9 @@ export const aboutPage = {
   },
   slotCta: {
     h2: "Benieuwd wat we voor jouw bedrijf kunnen betekenen?",
-    body: "Plan een gratis, vrijblijvend gesprek - je weet daarna precies waar je staat.",
-    ctaLabel: "Vraag een gratis site-check aan",
-    micro: "30 minuten. Geen salespitch.",
+    body: "We bekijken je website en je Google-profiel, en vertellen je in een half uur waar aanvragen blijven liggen. Gratis en vrijblijvend.",
+    ctaLabel: "Vraag je gratis groei-analyse aan",
+    micro: "Gratis en vrijblijvend. Geen salespitch.",
   },
 } as const;
 
@@ -629,7 +639,7 @@ export const aboutFaqs = [
   {
     q: "Wat kost het om te starten?",
     a: "Dat hangt af van je doel en de omvang van het project. In een gratis groeigesprek van 30 minuten geven we een eerlijke indicatie - zonder verplichtingen.",
-    link: { label: "Plan een gratis groeigesprek", href: "/contact" },
+    link: { label: "Plan een groeigesprek van 30 minuten", href: "/contact" },
   },
 ] as const;
 

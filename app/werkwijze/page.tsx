@@ -31,7 +31,7 @@ const crumbs = [
   { name: "Werkwijze", path: PATH },
 ];
 
-const heroChips = ["Meestal 3 tot 4 weken", "Geen wachtlijst", "Teksten inbegrepen", "Gratis groeigesprek"];
+const heroChips = ["Meestal 3 tot 4 weken", "Geen wachtlijst", "Teksten inbegrepen", "Gratis groei-analyse"];
 
 /* ── de vijf fases, in detail ── */
 const fases = [
@@ -305,8 +305,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link
                     href="/website-kosten-calculator"
@@ -503,8 +503,8 @@ export default function Page() {
               <p className="text-lg font-semibold italic text-g700">
                 Benieuwd hoe dit er voor jouw bedrijf uitziet?
               </p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -734,10 +734,10 @@ export default function Page() {
                 het klopt. Dat is het hele risico dat je loopt.
               </p>
               <Link
-                href="/contact"
+                href="/groei-analyse"
                 className="group relative mt-7 inline-flex items-center gap-2.5 chamf-sm bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:bg-white/90"
               >
-                Plan een gratis groeigesprek
+                Vraag je gratis groei-analyse aan
                 <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
               </Link>
             </div>

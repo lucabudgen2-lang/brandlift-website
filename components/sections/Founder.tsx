@@ -5,6 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { site, founder } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 function Check() {
   return (
@@ -14,24 +15,24 @@ function Check() {
   );
 }
 
-/* BL-10 · ACHTER BRANDLIFT — "het dossier": one dark monolith holds the whole
+/* BL-10 · ACHTER BRANDLIFT: "het dossier": one dark monolith holds the whole
    story. Portrait fills the left flank edge-to-edge, the story sits beside it,
    a credentials rail runs underneath, and the section closes with the signed
    promise set over the office. One object, zero loose parts. */
 export function Founder() {
   return (
     <section id="over" className="on-light relative py-20 md:py-28">
-      {/* wider than the site container — the dossier gets extra breathing room */}
+      {/* wider than the site container: the dossier gets extra breathing room */}
       <div className="mx-auto w-full max-w-[1320px] px-5 md:px-7">
         <div className="relative overflow-hidden chamf chamf-lg bg-s0 shadow-[0_60px_120px_-60px_rgba(0,0,0,0.55)]">
           <div className="pointer-events-none absolute inset-0 grid-lines opacity-25" />
 
           {/* ── 1 · the person | the story ── */}
           <div className="relative grid lg:grid-cols-[0.82fr_1.18fr]">
-            {/* portrait — full-bleed flank, always exactly as tall as the story */}
+            {/* portrait: full-bleed flank, always exactly as tall as the story */}
             <div className="relative aspect-[4/5] sm:aspect-[16/11] lg:aspect-auto lg:h-full">
               <div className="absolute inset-0 bg-gradient-to-b from-s2 to-s0" />
-              {/* seam blends only the BACKGROUND into the panel — sits behind the
+              {/* seam blends only the BACKGROUND into the panel: sits behind the
                   portrait so it never darkens the body */}
               <div className="absolute inset-y-0 right-0 hidden w-24 bg-gradient-to-r from-transparent to-s0 lg:block" />
               <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-s0 to-transparent lg:hidden" />
@@ -95,14 +96,14 @@ export function Founder() {
               <Reveal delay={0.28}>
                 <div className="mt-8">
                   <Button href="#contact" variant="primary" className="group">
-                    {founder.ctaLabel}
+                    {heel(founder.ctaLabel)}
                   </Button>
                 </div>
               </Reveal>
             </div>
           </div>
 
-          {/* ── 2 · credentials rail — lighter plate so it reads as its own band ── */}
+          {/* ── 2 · credentials rail: lighter plate so it reads as its own band ── */}
           <div className="relative grid border-t border-[var(--color-line)] bg-s2 sm:grid-cols-2 lg:grid-cols-4">
             {founder.points.map((p, i) => (
               <Reveal key={p} delay={0.05 + i * 0.05}>

@@ -146,13 +146,56 @@ function localBusinessNode() {
   };
 }
 
-/* Echte, publiek gecommuniceerde vanaf-prijzen. Exclusief BTW (B2B). */
+/* OfferCatalog = de 23 diensten van het Google Bedrijfsprofiel, met dezelfde
+   naam en beschrijving (bron: vault klanten/brandlift-website/gbp/inhoud.json,
+   live 3 dec 2026; seo-ronde-2 ARCHITECTUUR besluit 8). De url is de plek op
+   de site uit ARCHITECTUUR besluit 3 (tabel "Elke GBP-dienst heeft een
+   plek"). Alleen echte, openbare prijzen: de vanaf-prijs van een website
+   (lib/calculator.ts) en de gratis groei-analyse. Exclusief btw (B2B).
+   Wijzig je een dienst op het profiel, wijzig hem dan ook hier. */
+type DienstOffer = { name: string; description: string; path: string; minPrice?: number; gratis?: boolean };
+
+const GBP_DIENSTEN: readonly DienstOffer[] = [
+  /* Webdesign (hoofdcategorie) */
+  { name: "Webdesign", path: "/", description: "Webdesign dat de kwaliteit van je werk laat zien: een uitstraling, kleur en beeldtaal die passen bij je markt en je prijs. Wij ontwerpen en bouwen zelf, dus er gaat niets verloren tussen ontwerp en oplevering." },
+  { name: "Website laten maken", path: "/diensten/website-laten-maken", minPrice: 1500, description: "We bouwen websites die aanvragen opleveren. We beginnen bij de vraag waarom een klant voor jou kiest. Die positionering bepaalt de structuur, de boodschap en de route naar contact, nog voor er iets ontworpen wordt. Lokale SEO en de teksten zitten er standaard in." },
+  { name: "Website voor vakbedrijven", path: "/voor-wie/vakbedrijven", description: "Websites voor hoveniers, schilders, aannemers, installateurs en andere vakbedrijven die goed werk leveren, maar online niet opvallen. Met dienstpagina's, echte projectfoto's en een aanvraagformulier dat werkt op de telefoon." },
+  { name: "Website voor premium en visuele bedrijven", path: "/voor-wie/premium", description: "Voor bedrijven waar beeld en uitstraling de verkoop doen. We bouwen een site die net zo verzorgd is als wat je levert, in het Nederlands en het Engels." },
+  { name: "Website vernieuwen", path: "/diensten/website-vernieuwen", description: "Je hebt al een website, maar hij levert weinig op. We bouwen hem opnieuw op vanuit je positionering, en houden wat in Google al werkt: bestaande pagina's die bezoekers trekken krijgen een doorverwijzing, zodat je niets kwijtraakt." },
+  { name: "Landingspagina laten maken", path: "/diensten/landingspagina-laten-maken", description: "Een losse pagina voor één dienst of campagne, met één duidelijke actie die overal binnen handbereik is en een formulier dat niet meer vraagt dan nodig." },
+  { name: "Websiteteksten", path: "/diensten/websiteteksten", description: "De teksten van je site schrijven we zelf, en ze zitten in de bouwprijs. Binnen een paar seconden is duidelijk wat je doet, voor wie en waarom jij." },
+  { name: "Website onderhoud en hosting", path: "/diensten/website-onderhoud", description: "Na de livegang houden we je site snel, veilig en up-to-date, met een klein maandabonnement voor hosting en onderhoud." },
+  /* Internetmarketing */
+  { name: "Lokale SEO", path: "/diensten/lokale-seo", description: "Gevonden worden op de klus die je wilt, in de regio waar je werkt: dienst- en plaatspagina's, gestructureerde data, een ingericht Google Bedrijfsprofiel en reviews. De basis zit in elk websiteproject." },
+  { name: "SEO voor een bestaande website", path: "/seo-den-haag", description: "Voor bedrijven die al een website hebben, maar niet gevonden worden. We maken je vindbaar per dienst en per wijk, met je Bedrijfsprofiel en reviews erbij." },
+  { name: "Google Bedrijfsprofiel optimaliseren", path: "/diensten/google-bedrijfsprofiel-optimaliseren", description: "We optimaliseren je Google Bedrijfsprofiel volledig: categorieën, diensten, foto's en berichten. Daarna beheren we het doorlopend, zodat het kaartblok niet voor een concurrent kiest." },
+  { name: "SEO-nulmeting en concurrentieanalyse", path: "/diensten/lokale-seo", description: "Waar sta je nu, waar zoekt jouw klant op en wie staat er boven je? We brengen de lokale markt en je concurrentie in kaart voordat we iets bouwen." },
+  { name: "Technische SEO en gestructureerde data", path: "/diensten/technische-seo", description: "Snelle, veilige techniek en gestructureerde data die Google precies vertellen wie je bent en waar je werkt." },
+  { name: "Lokale vermeldingen", path: "/diensten/lokale-seo", description: "We zetten dezelfde naam-, adres- en telefoongegevens in de gidsen en platforms die er lokaal toe doen. Die consistentie geeft vertrouwen, bij Google en bij je klant." },
+  { name: "Doorlopende SEO", path: "/diensten/seo-uitbesteden", description: "Lokale vindbaarheid is geen eenmalige klus. Met een doorlopend SEO-abonnement blijven we bouwen aan je pagina's, je profiel en je vermeldingen, op basis van wat de metingen laten zien." },
+  /* Marketingconsultant */
+  { name: "Conversie-optimalisatie", path: "/diensten/conversie-optimalisatie", description: "Meer aanvragen uit dezelfde bezoekers: een heldere belofte, zichtbaar bewijs op de plek waar de twijfel ontstaat, en een duidelijke route naar contact." },
+  { name: "Website meten en verbeteren", path: "/diensten/conversie-optimalisatie", description: "We maken meetbaar wat er gebeurt, zodat je ziet welke pagina's aanvragen opleveren en waar bezoekers afhaken. Verbeteren op cijfers, niet op smaak." },
+  /* Beschrijving = meta van /groei-analyse (seo-ronde-2 paginas.json): de
+     tekst op het profiel noemt nog het groeigesprek (REDIRECTS-EN-NAV §5). */
+  { name: "Groei-analyse van je website", path: "/groei-analyse", gratis: true, description: "Gratis groei-analyse van je website en Google-profiel. Je ziet waar je staat, waar aanvragen blijven liggen en wat wij eraan zouden doen." },
+  /* Merkstrategie: kop op de conversiehub zolang er geen eigen pagina is
+     (ARCHITECTUUR besluit 3, feitenvraag F4). */
+  { name: "Merkstrategie en positionering", path: "/diensten/conversie-optimalisatie", description: "We bepalen waarom een klant voor jou kiest en hoe je dat consequent uitdraagt. Dat is de basis waar elke ontwerpkeuze uit volgt." },
+  /* Reclamebureau */
+  { name: "Branding", path: "/diensten/branding", description: "Branding die je bedrijf herkenbaar en geloofwaardig maakt: van logo en kleuren tot beeldtaal en een merkgids, en doorvertaald naar je website." },
+  /* Grafisch ontwerp */
+  { name: "Logo laten maken", path: "/diensten/logo-laten-maken", description: "Een logo dat je vak uitdraagt en overal werkt: op je bedrijfswagen, je drukwerk en een klein telefoonscherm. Je krijgt alle bestanden." },
+  { name: "Huisstijl en merkgids", path: "/diensten/huisstijl-laten-maken", description: "Een vast palet en vaste letters, en een merkgids waarin staat hoe je het merk gebruikt: kleuren, letters, logogebruik en beeldtaal." },
+  { name: "Beeldtaal en fotografie-advies", path: "/diensten/branding", description: "Afspraken over hoe je foto's eruitzien. We hebben zelf een achtergrond in fotografie, dus we denken mee over wat je laat zien en hoe." },
+];
+
 function offerCatalogNode() {
-  const offer = (name: string, description: string, path: string, minPrice?: number) => ({
+  const offer = ({ name, description, path, minPrice, gratis }: DienstOffer) => ({
     "@type": "Offer",
     name,
     description,
-    url: `${site.url}${path}`,
+    url: absoluteUrl(path),
     ...(minPrice
       ? {
           priceSpecification: {
@@ -163,6 +206,7 @@ function offerCatalogNode() {
           },
         }
       : {}),
+    ...(gratis ? { price: 0, priceCurrency: "EUR" } : {}),
     itemOffered: {
       "@type": "Service",
       name,
@@ -173,29 +217,7 @@ function offerCatalogNode() {
   return {
     "@type": "OfferCatalog",
     name: "Diensten van Brandlift",
-    itemListElement: [
-      offer(
-        "Website laten maken",
-        "Strategische website met lokale SEO-basis, ontwerp en techniek.",
-        "/diensten/website-laten-maken",
-        1500,
-      ),
-      offer(
-        "Lokale SEO",
-        "Vindbaarheid per dienst en werkgebied, Google Bedrijfsprofiel, schema en vermeldingen.",
-        "/diensten/lokale-seo",
-      ),
-      offer(
-        "Branding",
-        "Merk, huisstijl en beeldtaal die passen bij de kwaliteit die je levert.",
-        "/diensten/branding",
-      ),
-      offer(
-        "Conversie-optimalisatie",
-        "Pagina's gericht op vertrouwen, duidelijkheid en contact.",
-        "/diensten/conversie-optimalisatie",
-      ),
-    ],
+    itemListElement: GBP_DIENSTEN.map(offer),
   };
 }
 
@@ -333,6 +355,9 @@ export function serviceSchema(opts: {
   faqs?: readonly { q: string; a: string }[];
   crumbs: Crumb[];
   dateModified?: string;
+  /* Alleen een echte, openbare prijs. Gebruikt door /groei-analyse (gratis,
+     ARCHITECTUUR besluit 8: "Service met een Offer van 0 euro"). */
+  offer?: { price: number };
 }) {
   const service: Record<string, unknown> = {
     "@type": "Service",
@@ -345,6 +370,17 @@ export function serviceSchema(opts: {
       ? { "@type": "City", name: opts.areaServed }
       : areaServedNodes,
     mainEntityOfPage: { "@id": `${site.url}${opts.path}#webpage` },
+    ...(opts.offer
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: opts.offer.price,
+            priceCurrency: "EUR",
+            url: absoluteUrl(opts.path),
+            seller: { "@id": ORG },
+          },
+        }
+      : {}),
   };
 
   const graph: Record<string, unknown>[] = [

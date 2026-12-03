@@ -6,16 +6,24 @@ import type { ReactNode } from "react";
    "groei-" aan het eind van de regel en "analyse" op de volgende. Dat leest
    als een afgebroken woord, en dat mag nergens. Elk woord met een
    koppelteken tussen twee letters krijgt daarom white-space: nowrap; de
-   tekst zelf blijft letterlijk wat in de data staat. */
+   tekst zelf blijft letterlijk wat in de data staat.
+
+   Alles komt in één omhullende span. Zonder die span maakt een flex-ouder
+   (knop, lijstpunt) van elk los tekststuk een eigen flex-item, en dan valt
+   de zin in kolommen uiteen (gezien op /groei-analyse, 3 dec 2026). */
 export function heel(tekst: string): ReactNode {
   if (!/\p{L}-\p{L}/u.test(tekst)) return tekst;
-  return tekst.split(/(\s+)/).map((deel, i) =>
-    /\p{L}-\p{L}/u.test(deel) ? (
-      <span key={i} className="whitespace-nowrap">
-        {deel}
-      </span>
-    ) : (
-      deel
-    ),
+  return (
+    <span>
+      {tekst.split(/(\s+)/).map((deel, i) =>
+        /\p{L}-\p{L}/u.test(deel) ? (
+          <span key={i} className="whitespace-nowrap">
+            {deel}
+          </span>
+        ) : (
+          deel
+        ),
+      )}
+    </span>
   );
 }

@@ -77,4 +77,7 @@ export type DienstData = {
   verwant: VerwantData;
   aanbod: AanbodData;
   slot: SlotData;
+  /** Optioneel: een Offer in het Service-schema. Alleen een echte, openbare
+      prijs, bv. { prijs: 0 } voor de gratis groei-analyse. */
+  schemaAanbod?: { prijs: number };
 };

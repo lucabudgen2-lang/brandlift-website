@@ -234,8 +234,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link href="/website-kosten-calculator" className="group inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline">
                     Bereken direct wat het kost
@@ -250,7 +250,7 @@ export default function Page() {
               </Reveal>
             </div>
 
-            {/* showcase — real work + proof stat */}
+            {/* showcase: real work + proof stat */}
             <Reveal delay={0.12}>
               <div className="relative">
                 <div className="animate-glow pointer-events-none absolute -inset-6 -z-10 rounded-full bg-blue/15 blur-[80px]" />
@@ -370,7 +370,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ WAT WE BOUWEN — de bouwstenen (link down) ═══════════ */}
+      {/* ═══════════ WAT WE BOUWEN: de bouwstenen (link down) ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">
@@ -447,7 +447,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom ═══════════ */}
+      {/* ═══════════ BEWIJS: Eykelenboom ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-14">
@@ -569,7 +569,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ CLUSTER HUB — steden · voor wie · kennisbank ═══════════ */}
+      {/* ═══════════ CLUSTER HUB: steden · voor wie · kennisbank ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <Container className="relative">

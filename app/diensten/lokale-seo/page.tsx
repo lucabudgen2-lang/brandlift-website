@@ -189,7 +189,7 @@ export default function Page() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pillarSchema()) }} />
 
-      {/* ═══════════ HERO — met local-pack mock ═══════════ */}
+      {/* ═══════════ HERO: met local-pack mock ═══════════ */}
       <section className="relative overflow-hidden bg-s0 pt-10 pb-20 md:pb-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-30" />
         <div className="animate-glow pointer-events-none absolute -top-40 right-[-12%] h-[520px] w-[520px] rounded-full bg-blue/20 blur-[150px]" />
@@ -225,8 +225,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link href="/cases/hovenier-eykelenboom" className="group inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline">
                     Bekijk wat het opleverde
@@ -241,7 +241,7 @@ export default function Page() {
               </Reveal>
             </div>
 
-            {/* local-pack mock — jouw bedrijf op 1 */}
+            {/* local-pack mock: jouw bedrijf op 1 */}
             <Reveal delay={0.12}>
               <div className="relative mx-auto w-full max-w-[440px]">
                 <div className="animate-glow pointer-events-none absolute -inset-5 -z-10 rounded-[32px] bg-blue/15 blur-[70px]" />
@@ -366,7 +366,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ PROBLEEM — diagnose met gevolg (dark, impact) ═══════════ */}
+      {/* ═══════════ PROBLEEM: diagnose met gevolg (dark, impact) ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <div className="animate-glow pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-blue/12 blur-[150px]" />
@@ -418,18 +418,18 @@ export default function Page() {
           <Reveal delay={0.1}>
             <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <p className="text-lg font-semibold italic text-g200">Herkenbaar? Dan dichten we die lekken.</p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
         </Container>
       </section>
 
-      {/* ═══════════ SCOPE — de SERP-simulator ═══════════ */}
+      {/* ═══════════ SCOPE: de SERP-simulator ═══════════ */}
       <LokaleSeoScope />
 
-      {/* ═══════════ EERLIJKE SEO — head-to-head versus ═══════════ */}
+      {/* ═══════════ EERLIJKE SEO: head-to-head versus ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">
@@ -492,15 +492,15 @@ export default function Page() {
                   <span className="h-1.5 w-1.5 chamf-sm bg-blue" /> Direct met de bouwer
                 </span>
               </div>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom door de SEO-lens ═══════════ */}
+      {/* ═══════════ BEWIJS: Eykelenboom door de SEO-lens ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <div className="animate-glow pointer-events-none absolute -left-40 top-10 h-[520px] w-[520px] rounded-full bg-blue/15 blur-[150px]" />
@@ -570,7 +570,7 @@ export default function Page() {
       {/* ═══════════ TRUST STRIP (reprise) ═══════════ */}
       <BenefitMarquee speed={38} />
 
-      {/* ═══════════ PROCES — het signaal wordt sterker ═══════════ */}
+      {/* ═══════════ PROCES: het signaal wordt sterker ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">
@@ -616,7 +616,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ INVESTERING — twee routes + garantie ═══════════ */}
+      {/* ═══════════ INVESTERING: twee routes + garantie ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-25" />
         <Container className="relative">
@@ -682,10 +682,10 @@ export default function Page() {
                 </p>
                 <div className="relative mt-auto pt-6">
                   <Link
-                    href="/contact"
+                    href="/groei-analyse"
                     className="group inline-flex items-center gap-2.5 chamf-sm bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:bg-white/90"
                   >
-                    Plan een gratis groeigesprek
+                    Vraag je gratis groei-analyse aan
                     <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
                   </Link>
                 </div>
@@ -695,7 +695,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ IN JOUW STAD — ticket-grid ═══════════ */}
+      {/* ═══════════ IN JOUW STAD: ticket-grid ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">

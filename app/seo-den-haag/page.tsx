@@ -37,7 +37,7 @@ const crumbs = [
 
 const heroChips = ["Gevestigd in Den Haag", "Eén vast aanspreekpunt", `${reviewScore} op Google`, "Werkt ook zonder nieuwe site"];
 
-/* ── waarom Den Haag je niet vindt — Haags, niet generiek ── */
+/* ── waarom Den Haag je niet vindt: Haags, niet generiek ── */
 const oorzaken = [
   {
     nr: "01",
@@ -233,8 +233,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link
                     href="/cases/hovenier-eykelenboom"
@@ -417,8 +417,8 @@ export default function Page() {
               <p className="text-lg font-semibold italic text-g700">
                 Herken je er twee of meer? Dan valt er veel te winnen.
               </p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -480,7 +480,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom ═══════════ */}
+      {/* ═══════════ BEWIJS: Eykelenboom ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container className="grid gap-10 lg:grid-cols-[1fr_0.95fr] lg:items-center lg:gap-16">
           {/* min-w-0: een grid-item krijgt standaard min-width:auto en

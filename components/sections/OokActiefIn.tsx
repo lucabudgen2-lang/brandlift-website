@@ -4,7 +4,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 
 /* ============================================================
-   OOK ACTIEF IN — de stadspagina's aan elkaar knopen.
+   OOK ACTIEF IN: de stadspagina's aan elkaar knopen.
    De zes stadspagina's linkten nergens naar elkaar, waardoor zes
    commerciele URL's als losse eilandjes in de sitestructuur stonden.
 
@@ -13,8 +13,10 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
    naar zichzelf linken als er later een bijkomt.
    ============================================================ */
 
+/* Den Haag staat er niet meer in: /website-laten-maken-den-haag verwijst
+   met een 301 naar de homepage (seo-ronde-2 ARCHITECTUUR besluit 1), en
+   geen interne link mag via een redirect lopen. */
 const STEDEN = [
-  { city: "Den Haag", slug: "website-laten-maken-den-haag", regio: "Onze thuisbasis" },
   { city: "Rotterdam", slug: "website-laten-maken-rotterdam", regio: "Rijnmond" },
   { city: "Delft", slug: "website-laten-maken-delft", regio: "Buurstad van Den Haag" },
   { city: "Utrecht", slug: "website-laten-maken-utrecht", regio: "Midden-Nederland" },

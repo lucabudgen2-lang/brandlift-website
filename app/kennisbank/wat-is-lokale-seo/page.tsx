@@ -401,8 +401,8 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.22}>
               <div className="mt-10">
-                <Button href="/contact" variant="primary" className="group">
-                  Plan een gratis groeigesprek
+                <Button href="/groei-analyse" variant="primary" className="group">
+                  Vraag je gratis groei-analyse aan
                 </Button>
                 <p className="mt-3 text-sm text-g600">30 minuten. Geen salespitch.</p>
               </div>

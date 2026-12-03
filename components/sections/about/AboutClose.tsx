@@ -4,6 +4,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { site, aboutPage, aboutFaqs } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 function PinIcon() {
   return (
@@ -14,7 +15,7 @@ function PinIcon() {
   );
 }
 
-/* OB-09 · PRAKTISCH — a real address, real hours, a real map. The
+/* OB-09 · PRAKTISCH: a real address, real hours, a real map. The
    "is this a real business" doubt dies here. */
 export function AboutPractical() {
   const { practical } = aboutPage;
@@ -119,7 +120,7 @@ export function AboutPractical() {
   );
 }
 
-/* OB-10 · FAQ — the doubts a lead has on this exact page. */
+/* OB-10 · FAQ: the doubts a lead has on this exact page. */
 export function AboutFaq() {
   return (
     <section className="on-light relative py-20 md:py-28">
@@ -172,7 +173,7 @@ export function AboutFaq() {
   );
 }
 
-/* OB-11 · SLOT — one clear, low-friction next step. */
+/* OB-11 · SLOT: one clear, low-friction next step. */
 export function AboutCta() {
   const { slotCta } = aboutPage;
   return (
@@ -199,7 +200,7 @@ export function AboutCta() {
                     href="/contact"
                     className="group inline-flex items-center gap-2.5 chamf-sm bg-paper px-7 py-4 font-semibold text-ink transition-colors duration-150 hover:bg-white"
                   >
-                    {slotCta.ctaLabel}
+                    {heel(slotCta.ctaLabel)}
                     <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
                   </Link>
                   <span className="text-sm text-white/75">{slotCta.micro}</span>
