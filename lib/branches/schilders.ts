@@ -58,9 +58,7 @@ export const schilders: BrancheData = {
     intro:
       "Een website laten maken voor je schildersbedrijf loont pas als hij werk oplevert. Je klant zoekt een schilder in zijn eigen plaats en wil zien wat je maakt voordat hij belt. Daarom zetten we binnen- en buitenwerk elk op een eigen pagina, met foto's van je eigen projecten en de plaatsen waar je werkt.",
     voordelen: ["Een pagina per dienst", "Foto's van je eigen projecten", "Je werkgebied bij naam"],
-    // bron: GAL r71 (het schermbeeld van De Reizende Kwast dat /voorbeelden toont), als achtergrond.
-    // Uitsnede reizende-kwast-hero.jpg (y 250-880): zonder de balken met telefoonnummer en de belknoppen onderaan.
-    beeld: { src: "/images/voorbeelden/reizende-kwast-hero.jpg", positie: "center" },
+    // Geen achtergrondbeeld van De Reizende Kwast: daarop staan hun uurtarief en een gezicht (besluit 3 dec). Sjabloon valt terug op de kantoorfoto.
   },
 
   /* ZO ZOEKT JOUW KLANT
