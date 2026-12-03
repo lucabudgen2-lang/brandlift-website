@@ -14,24 +14,24 @@ function Check() {
   );
 }
 
-/* BL-10 · ACHTER BRANDLIFT — "het dossier": one dark monolith holds the whole
+/* BL-10 · ACHTER BRANDLIFT · "het dossier": one dark monolith holds the whole
    story. Portrait fills the left flank edge-to-edge, the story sits beside it,
    a credentials rail runs underneath, and the section closes with the signed
    promise set over the office. One object, zero loose parts. */
 export function Founder() {
   return (
     <section id="over" className="on-light relative py-20 md:py-28">
-      {/* wider than the site container — the dossier gets extra breathing room */}
+      {/* wider than the site container · the dossier gets extra breathing room */}
       <div className="mx-auto w-full max-w-[1320px] px-5 md:px-7">
         <div className="relative overflow-hidden chamf chamf-lg bg-s0 shadow-[0_60px_120px_-60px_rgba(0,0,0,0.55)]">
           <div className="pointer-events-none absolute inset-0 grid-lines opacity-25" />
 
           {/* ── 1 · the person | the story ── */}
           <div className="relative grid lg:grid-cols-[0.82fr_1.18fr]">
-            {/* portrait — full-bleed flank, always exactly as tall as the story */}
+            {/* portrait · full-bleed flank, always exactly as tall as the story */}
             <div className="relative aspect-[4/5] sm:aspect-[16/11] lg:aspect-auto lg:h-full">
               <div className="absolute inset-0 bg-gradient-to-b from-s2 to-s0" />
-              {/* seam blends only the BACKGROUND into the panel — sits behind the
+              {/* seam blends only the BACKGROUND into the panel · sits behind the
                   portrait so it never darkens the body */}
               <div className="absolute inset-y-0 right-0 hidden w-24 bg-gradient-to-r from-transparent to-s0 lg:block" />
               <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-s0 to-transparent lg:hidden" />
@@ -80,6 +80,15 @@ export function Founder() {
                   </Reveal>
                 ))}
               </div>
+              {/* Bomenbuurt: verhuisd van de vervallen stadspagina (SEO ronde 2) */}
+              <Reveal delay={0.2}>
+                <div className="mt-8 max-w-xl border-t border-[var(--color-line)] pt-7">
+                  <h3 className="font-display text-xl font-extrabold leading-snug tracking-tight text-paper">
+                    {founder.lokaal.kop}
+                  </h3>
+                  <p className="mt-3 text-[0.95rem] leading-relaxed text-g300 md:text-base">{founder.lokaal.tekst}</p>
+                </div>
+              </Reveal>
               <Reveal delay={0.22}>
                 <p className="mt-6 max-w-xl border-l-2 border-blue/50 pl-4 text-sm italic leading-relaxed text-g500">
                   Zo bouwden we onder meer de nieuwe site voor{" "}
@@ -102,7 +111,7 @@ export function Founder() {
             </div>
           </div>
 
-          {/* ── 2 · credentials rail — lighter plate so it reads as its own band ── */}
+          {/* ── 2 · credentials rail · lighter plate so it reads as its own band ── */}
           <div className="relative grid border-t border-[var(--color-line)] bg-s2 sm:grid-cols-2 lg:grid-cols-4">
             {founder.points.map((p, i) => (
               <Reveal key={p} delay={0.05 + i * 0.05}>

@@ -14,6 +14,8 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { LokaleSeoScope } from "@/components/sections/LokaleSeoScope";
 import { caseEykelenboom, reviews, reviewScore } from "@/lib/site";
+import { VestigingBand } from "@/components/sections/VestigingBand";
+import { LiftSchacht, type Verdieping } from "@/components/sections/LiftSchacht";
 import { serviceSchema } from "@/lib/schema";
 import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
@@ -21,9 +23,9 @@ const PATH = "/diensten/lokale-seo";
 const UPDATED = "2026-07-16";
 
 export const metadata = buildPageMetadata({
-  title: "Lokale SEO - beter gevonden in je regio",
+  title: "Lokale SEO voor vakbedrijven in heel Nederland",
   description:
-    "Lokale SEO waarmee je gevonden wordt op de klus die je wilt, in de regio waar je werkt. Dienstpagina's, Google Bedrijfsprofiel, schema en reviews.",
+    "Lokale SEO voor vakbedrijven in heel Nederland: dienstpagina's, Google Bedrijfsprofiel, techniek en vermeldingen. De basis zit in elk websiteproject.",
   path: PATH,
 });
 
@@ -86,13 +88,56 @@ const proces = [
   { title: "Meten en doorgroeien", body: "Na livegang zie je wat werkt. Wie verder wil groeien, kan dat met de optionele groei-retainer." },
 ];
 
-const steden = [
-  { label: "Den Haag", href: "/website-laten-maken-den-haag" },
-  { label: "Rotterdam", href: "/website-laten-maken-rotterdam" },
-  { label: "Eindhoven", href: "/website-laten-maken-eindhoven" },
-  { label: "Utrecht", href: "/website-laten-maken-utrecht" },
-  { label: "Amsterdam", href: "/website-laten-maken-amsterdam" },
-  { label: "Delft", href: "/website-laten-maken-delft" },
+/* ── SEO ronde 2: hub van de GBP-categorie Internetmarketing ──
+   Eén H2 per dienst van de categorie, 50 tot 100 woorden. Drie diensten
+   hebben een eigen pagina (link omlaag, ankers letterlijk uit
+   seo-ronde-2/paginas.json); de nulmeting en de vermeldingen blijven een
+   kop op deze pagina. Geen "Den Haag" in een kop (besluit 2). */
+const hubIntro =
+  // bron: ARCHITECTUUR afwijking A-4 (categorie in de eerste alinea); FAQ hieronder (klanten uit de eigen regio)
+  "Lokale SEO is internetmarketing voor bedrijven die hun klanten uit de eigen regio halen. Bij ons bestaat het uit vijf diensten, die samen één systeem vormen. Drie ervan hebben een eigen pagina: daar brengt de lift je een verdieping lager.";
+const verdiepingen: Verdieping[] = [
+  {
+    id: "seo-nulmeting",
+    bordje: "Nulmeting",
+    titel: "SEO-nulmeting en concurrentieanalyse",
+    // bron: `proces` stap 1 (Nulmeting en analyse); gbp/inhoud.json "SEO-nulmeting en concurrentieanalyse"
+    voor: "Voordat we iets bouwen, willen we drie dingen weten. Waar sta je nu, waar zoekt jouw klant op en wie staat er boven je? Daarom begint elk traject met een nulmeting, waarin we de lokale markt en je concurrentie in kaart brengen. Zo bouwen we daarna pagina's voor zoekopdrachten die echt gebruikt worden, en niet voor woorden die alleen wij bedacht hebben.",
+  },
+  {
+    id: "google-bedrijfsprofiel",
+    bordje: "Profiel",
+    titel: "Google Bedrijfsprofiel optimaliseren",
+    // bron: `problemen` nr 02 en `proces` stap 4; FAQ "Wat is een Google Bedrijfsprofiel"; gbp/inhoud.json
+    voor: "Wie lokaal zoekt, kijkt eerst naar het kaartblok. Staan er in je profiel verouderde foto's en ontbreken je diensten, dan kiest dat kaartblok een concurrent, ook als jij het betere werk levert. Daarom richten we je profiel volledig in: categorieën, diensten, foto's en berichten. Daarna houden we het bij, want een profiel dat stilstaat zakt weg. Lees meer over ",
+    link: { anker: "je Google Bedrijfsprofiel laten optimaliseren", href: "/diensten/google-bedrijfsprofiel-optimaliseren" },
+    na: ".",
+  },
+  {
+    id: "technische-seo",
+    bordje: "Techniek",
+    titel: "Technische SEO en gestructureerde data",
+    // bron: `proces` stap 3 (Techniek en schema); gbp/inhoud.json "Technische SEO en gestructureerde data"
+    voor: "Een deel van lokale SEO zie je als bezoeker niet. Snelle, veilige techniek en gestructureerde data vertellen Google precies wie je bent en waar je werkt. Dat lijkt bijzaak, maar het bepaalt of Google begrijpt wat er op je pagina's staat. Daarom zit het bij ons vanaf het begin in de bouw, en niet als reparatie achteraf. Lees meer over ",
+    link: { anker: "techniek en gestructureerde data", href: "/diensten/technische-seo" },
+    na: ".",
+  },
+  {
+    id: "lokale-vermeldingen",
+    bordje: "Vermeldingen",
+    titel: "Lokale vermeldingen",
+    // bron: `problemen` nr 03 en `proces` stap 5; gbp/inhoud.json "Lokale vermeldingen"
+    voor: "Een oud adres in de ene gids en een ander telefoonnummer op een platform: het lijkt klein, maar het kost vertrouwen, bij Google en bij je klant. Daarom zetten we dezelfde naam-, adres- en telefoongegevens in de gidsen en platforms die er lokaal toe doen. Die consistentie laat zien dat je bedrijf echt zit waar je zegt dat het zit.",
+  },
+  {
+    id: "doorlopende-seo",
+    bordje: "Doorlopend",
+    titel: "Doorlopende SEO",
+    // bron: `problemen` nr 04 en `proces` stap 6 (optionele groei-retainer); gbp/inhoud.json "Doorlopende SEO"
+    voor: "Lokale vindbaarheid is geen eenmalige klus. Wie niets bijhoudt, zakt langzaam terug terwijl de concurrent doorbouwt. Met een doorlopend SEO-abonnement blijven we daarom bouwen aan je pagina's, je profiel en je vermeldingen, op basis van wat de metingen laten zien. Het is een keuze en geen verplichting, want de basis zit al in je website. Bekijk hoe ",
+    link: { anker: "doorlopend SEO-werk per maand", href: "/diensten/seo-uitbesteden" },
+    na: " eruitziet.",
+  },
 ];
 
 const faqs = [
@@ -103,7 +148,6 @@ const faqs = [
   {
     q: "Zit lokale SEO al in een website van Brandlift?",
     a: "Ja. De complete lokale basis - structuur, dienst- en plaatspagina's, schema, vermeldingen en een geoptimaliseerd Google Bedrijfsprofiel - zit standaard in elk websiteproject. Je hoeft SEO er dus niet achteraf bij te kopen.",
-    link: { label: "Meer over website laten maken", href: "/diensten/website-laten-maken" },
   },
   {
     q: "Wat kost lokale SEO?",
@@ -189,7 +233,7 @@ export default function Page() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pillarSchema()) }} />
 
-      {/* ═══════════ HERO — met local-pack mock ═══════════ */}
+      {/* ═══════════ HERO · met local-pack mock ═══════════ */}
       <section className="relative overflow-hidden bg-s0 pt-10 pb-20 md:pb-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-30" />
         <div className="animate-glow pointer-events-none absolute -top-40 right-[-12%] h-[520px] w-[520px] rounded-full bg-blue/20 blur-[150px]" />
@@ -202,7 +246,7 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.08}>
                 <h1 className="mt-5 font-display text-[2.1rem] font-extrabold leading-[1.04] tracking-tight text-paper sm:text-5xl lg:text-[3.2rem]">
-                  Lokale SEO die aanvragen oplevert
+                  Lokale SEO voor vakbedrijven die aanvragen oplevert
                 </h1>
               </Reveal>
               <Reveal delay={0.15}>
@@ -241,7 +285,7 @@ export default function Page() {
               </Reveal>
             </div>
 
-            {/* local-pack mock — jouw bedrijf op 1 */}
+            {/* local-pack mock · jouw bedrijf op 1 */}
             <Reveal delay={0.12}>
               <div className="relative mx-auto w-full max-w-[440px]">
                 <div className="animate-glow pointer-events-none absolute -inset-5 -z-10 rounded-[32px] bg-blue/15 blur-[70px]" />
@@ -327,11 +371,12 @@ export default function Page() {
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
                 Sterke lokale SEO begint bij je website: de structuur bepaalt waar je op gevonden kunt
-                worden. Daarom zit de complete lokale basis bij ons standaard in elk{" "}
-                <Link href="/diensten/website-laten-maken" className="font-semibold text-blue hover:underline">
-                  websiteproject
-                </Link>{" "}
-                - geen losse dienst die je er achteraf bij moet kopen.
+                worden. Daarom zit de complete lokale basis bij ons standaard in elk websiteproject. Wij
+                maken{" "}
+                <Link href="/" className="font-semibold text-blue hover:underline">
+                  webdesign met lokale SEO erin
+                </Link>
+                , geen losse dienst die je er achteraf bij moet kopen.
               </p>
             </Reveal>
           </div>
@@ -366,7 +411,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ PROBLEEM — diagnose met gevolg (dark, impact) ═══════════ */}
+      {/* ═══════════ PROBLEEM · diagnose met gevolg (dark, impact) ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <div className="animate-glow pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-blue/12 blur-[150px]" />
@@ -426,10 +471,13 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ SCOPE — de SERP-simulator ═══════════ */}
+      {/* ═══════════ HUB · de vijf diensten van Internetmarketing (SEO ronde 2) ═══════════ */}
+      <LiftSchacht id="diensten" toon="licht" eyebrow="Internetmarketing · vijf diensten" intro={hubIntro} niveau="h2" verdiepingen={verdiepingen} />
+
+      {/* ═══════════ SCOPE · de SERP-simulator ═══════════ */}
       <LokaleSeoScope />
 
-      {/* ═══════════ EERLIJKE SEO — head-to-head versus ═══════════ */}
+      {/* ═══════════ EERLIJKE SEO · head-to-head versus ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">
@@ -500,7 +548,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom door de SEO-lens ═══════════ */}
+      {/* ═══════════ BEWIJS · Eykelenboom door de SEO-lens ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <div className="animate-glow pointer-events-none absolute -left-40 top-10 h-[520px] w-[520px] rounded-full bg-blue/15 blur-[150px]" />
@@ -570,7 +618,7 @@ export default function Page() {
       {/* ═══════════ TRUST STRIP (reprise) ═══════════ */}
       <BenefitMarquee speed={38} />
 
-      {/* ═══════════ PROCES — het signaal wordt sterker ═══════════ */}
+      {/* ═══════════ PROCES · het signaal wordt sterker ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">
@@ -616,7 +664,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ INVESTERING — twee routes + garantie ═══════════ */}
+      {/* ═══════════ INVESTERING · twee routes + garantie ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-25" />
         <Container className="relative">
@@ -695,58 +743,19 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ IN JOUW STAD — ticket-grid ═══════════ */}
-      <section className="on-light relative py-20 md:py-28">
-        <Container>
-          <div className="max-w-2xl">
-            <Reveal>
-              <Eyebrow>In jouw regio</Eyebrow>
-            </Reveal>
-            <LineReveal
-              as="h2"
-              className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.7rem]"
-              lines={[{ text: "Lokale SEO in" }, { text: "jouw stad.", className: "text-g600" }]}
-            />
-            <Reveal delay={0.1}>
-              <p className="mt-6 text-lg leading-relaxed text-g600">
-                Elke stad heeft zijn eigen markt, wijken en concurrentie. Zo ziet onze aanpak eruit in
-                de steden waar we bouwen.
-              </p>
-            </Reveal>
-          </div>
-
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {steden.map((s, i) => (
-              <Reveal key={s.href} delay={(i % 3) * 0.06}>
-                <Link
-                  href={s.href}
-                  className="group relative flex h-full items-center gap-4 overflow-hidden chamf chamf-lg border border-black/10 bg-white p-6 shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-300 ease-[var(--ease-brand)] hover:-translate-y-1 hover:border-blue/40 hover:shadow-[0_24px_50px_-24px_rgba(1,48,253,0.35)]"
-                >
-                  <span className="absolute right-0 top-0 h-4 w-4 bg-blue opacity-0 transition-opacity duration-200 [clip-path:polygon(100%_0,0_0,100%_100%)] group-hover:opacity-100" />
-                  <span className="grid h-11 w-11 shrink-0 place-items-center chamf-sm bg-blue/10 text-blue transition-colors duration-200 group-hover:bg-blue group-hover:text-white">
-                    <Pin size={17} />
-                  </span>
-                  <span>
-                    <span className="block font-display text-lg font-extrabold tracking-tight text-ink">{s.label}</span>
-                    <span className="block text-sm text-g600">Website met lokale SEO in {s.label}</span>
-                  </span>
-                  <span className="ml-auto text-blue opacity-0 transition-all duration-200 group-hover:opacity-100">→</span>
-                </Link>
-              </Reveal>
-            ))}
-          </div>
-
-          <Reveal delay={0.14}>
-            <p className="mt-8 text-base leading-relaxed text-g600">
-              Onze thuisbasis is Den Haag - voor die stad bouwen we ook aan een eigen verdieping:{" "}
-              <Link href="/seo-den-haag" className="font-semibold text-blue hover:underline">
-                SEO in Den Haag
-              </Link>
-              .
-            </p>
-          </Reveal>
-        </Container>
-      </section>
+      {/* ═══════════ VESTIGING · in plaats van de stedenlijst (SEO ronde 2, besluit 2) ═══════════
+          De lijst met zes stadslinks trok "lokale seo [stad]" aan en liep door
+          de Haagse pagina heen. Nu: één vestiging, NAP gelijk aan het profiel
+          (uit lib/site.ts) en één bodylink naar /seo-den-haag. */}
+      <VestigingBand eyebrow="Vanuit Den Haag" kop="Eén vestiging. Vakbedrijven in heel Nederland.">
+        {/* bron: lib/site.ts aboutFaqs "Waar zit Brandlift?" */}
+        Ons kantoor staat in Den Haag, maar we bouwen voor bedrijven door heel Nederland. De meeste samenwerking
+        verloopt online, dus afstand speelt zelden een rol. Zit je zelf in onze stad? Dan zijn we ook je{" "}
+        <Link href="/seo-den-haag" className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:decoration-blue">
+          SEO-bureau voor Den Haag
+        </Link>
+        .
+      </VestigingBand>
 
       {/* ═══════════ FAQ · SLOT ═══════════ */}
       <FaqBlock faqs={faqs} tone="light" />

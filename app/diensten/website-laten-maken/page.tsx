@@ -22,9 +22,9 @@ const PATH = "/diensten/website-laten-maken";
 const UPDATED = "2026-07-13";
 
 export const metadata = buildPageMetadata({
-  title: "Website laten maken - strategisch en vindbaar",
+  title: "Website laten maken: strategisch en vindbaar",
   description:
-    "Website laten maken die klanten oplevert. Strategie, ontwerp, lokale SEO en conversie in een. Vanaf 1.500 euro, live in 3 tot 4 weken.",
+    "Website laten maken die aanvragen oplevert: strategie, ontwerp, teksten en lokale SEO in één hand. Vanaf 1.500 euro, meestal live binnen 3 tot 4 weken.",
   path: PATH,
 });
 
@@ -114,9 +114,10 @@ const waaroms = [
   { icon: "chart", title: "Meetbaar gemaakt", body: "We bouwen niet op onderbuikgevoel. Je ziet wat werkt, zodat de site na livegang gericht verder kan groeien." },
 ];
 
-/* ── cluster-hub linkgroepen ── */
+/* ── cluster-hub linkgroepen ──
+   Den Haag staat er niet meer bij: de homepage is de Haagse pagina
+   (SEO ronde 2, besluit 1). De vijf andere steden blijven. */
 const steden = [
-  { label: "Den Haag", href: "/website-laten-maken-den-haag" },
   { label: "Rotterdam", href: "/website-laten-maken-rotterdam" },
   { label: "Eindhoven", href: "/website-laten-maken-eindhoven" },
   { label: "Utrecht", href: "/website-laten-maken-utrecht" },
@@ -250,7 +251,7 @@ export default function Page() {
               </Reveal>
             </div>
 
-            {/* showcase — real work + proof stat */}
+            {/* showcase · real work + proof stat */}
             <Reveal delay={0.12}>
               <div className="relative">
                 <div className="animate-glow pointer-events-none absolute -inset-6 -z-10 rounded-full bg-blue/15 blur-[80px]" />
@@ -309,7 +310,11 @@ export default function Page() {
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
                 Het verschil zit niet in het ontwerp alleen, maar in de strategie, de vindbaarheid en de
-                conversie eronder. Precies daar bouwen wij op.
+                conversie eronder. Precies daar bouwen wij op, als{" "}
+                <Link href="/" className="font-semibold text-blue hover:underline">
+                  webdesignbureau in Den Haag
+                </Link>{" "}
+                dat voor bedrijven in heel Nederland werkt.
               </p>
             </Reveal>
           </div>
@@ -370,7 +375,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ WAT WE BOUWEN — de bouwstenen (link down) ═══════════ */}
+      {/* ═══════════ WAT WE BOUWEN · de bouwstenen (link down) ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">
@@ -447,7 +452,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom ═══════════ */}
+      {/* ═══════════ BEWIJS · Eykelenboom ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-14">
@@ -569,7 +574,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ CLUSTER HUB — steden · voor wie · kennisbank ═══════════ */}
+      {/* ═══════════ CLUSTER HUB · steden · voor wie · kennisbank ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <Container className="relative">

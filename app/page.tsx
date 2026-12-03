@@ -3,7 +3,9 @@ import { Hero } from "@/components/sections/Hero";
 import { TrustStrip } from "@/components/sections/TrustStrip";
 import { Problem } from "@/components/sections/Problem";
 import { VoorWie } from "@/components/sections/VoorWie";
-import { Services } from "@/components/sections/Services";
+import { LiftSchacht } from "@/components/sections/LiftSchacht";
+import { CategorieHubs } from "@/components/sections/CategorieHubs";
+import { PrijsDenHaag } from "@/components/sections/PrijsDenHaag";
 import { Waarom } from "@/components/sections/Waarom";
 import { Methode } from "@/components/sections/Methode";
 import { Cases } from "@/components/sections/Cases";
@@ -14,16 +16,16 @@ import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { Reviews } from "@/components/sections/Reviews";
 import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
-import { faqs } from "@/lib/site";
+import { faqs, webdesignHub } from "@/lib/site";
 
 /* Let op: het title-template ("%s | Brandlift") uit app/layout.tsx geldt
    alleen voor ONDERLIGGENDE segmenten, niet voor de pagina van het segment
    waarin het staat. De homepage moet het achtervoegsel dus zelf meenemen.
    buildPageMetadata plakt hem niet nog een keer aan (endsWith-check). */
 export const metadata = buildPageMetadata({
-  title: "Webdesignbureau Den Haag - meer aanvragen | Brandlift",
+  title: "Webdesign Den Haag: website laten maken | Brandlift",
   description:
-    "Brandlift bouwt strategische websites met branding, lokale SEO en conversie voor Nederlandse bedrijven die meer zichtbaarheid, vertrouwen en aanvragen willen.",
+    "Webdesign in Den Haag voor vakbedrijven. Laat een website maken met teksten, branding en lokale SEO erin. Vraag een gratis groei-analyse aan.",
   path: "/",
 });
 
@@ -39,7 +41,10 @@ function faqSchema() {
   };
 }
 
-/* Homepage · 14 sheets, order locked in homepage-blueprint-v1.md */
+/* Homepage · sinds SEO ronde 2 ook hub van de hoofdcategorie Webdesign en
+   eigenaar van Den Haag (seo-ronde-2/ARCHITECTUUR.md besluit 1). De
+   volgorde volgt paginas.json: de liftschacht met de vijf webdesign-diensten
+   en de drie andere categorieën staan direct na het probleem. */
 export default function Home() {
   return (
     <main>
@@ -51,8 +56,16 @@ export default function Home() {
       <TrustStrip />
       <Problem />
       <BenefitMarquee />
+      <LiftSchacht
+        id="diensten"
+        eyebrow={webdesignHub.eyebrow}
+        kop={webdesignHub.kop}
+        intro={webdesignHub.intro}
+        niveau="h3"
+        verdiepingen={webdesignHub.verdiepingen}
+      />
+      <CategorieHubs />
       <VoorWie />
-      <Services />
       <Waarom />
       <Reviews
         id="reviews"
@@ -63,6 +76,7 @@ export default function Home() {
       <Methode />
       <Cases />
       <CtaBand />
+      <PrijsDenHaag />
       <Founder />
       <LocalDenHaag />
       <Faq />

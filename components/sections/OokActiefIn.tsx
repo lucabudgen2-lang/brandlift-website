@@ -4,9 +4,11 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 
 /* ============================================================
-   OOK ACTIEF IN — de stadspagina's aan elkaar knopen.
-   De zes stadspagina's linkten nergens naar elkaar, waardoor zes
-   commerciele URL's als losse eilandjes in de sitestructuur stonden.
+   OOK ACTIEF IN · de stadspagina's aan elkaar knopen.
+   De stadspagina's linkten nergens naar elkaar, waardoor ze als losse
+   eilandjes in de sitestructuur stonden. Den Haag staat er sinds SEO
+   ronde 2 niet meer bij: die pagina is vervallen, de homepage is de
+   Haagse pagina (seo-ronde-2/ARCHITECTUUR.md besluit 1).
 
    Deze lijst is de enige plek waar de steden staan: geef de huidige
    stad mee en de rest rolt eruit. Zo kan er geen stad ontbreken of
@@ -14,7 +16,6 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
    ============================================================ */
 
 const STEDEN = [
-  { city: "Den Haag", slug: "website-laten-maken-den-haag", regio: "Onze thuisbasis" },
   { city: "Rotterdam", slug: "website-laten-maken-rotterdam", regio: "Rijnmond" },
   { city: "Delft", slug: "website-laten-maken-delft", regio: "Buurstad van Den Haag" },
   { city: "Utrecht", slug: "website-laten-maken-utrecht", regio: "Midden-Nederland" },
@@ -58,7 +59,7 @@ export function OokActiefIn({
           </Reveal>
         </div>
 
-        <div className="mt-9 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-9 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {rest.map((s, i) => (
             <Reveal key={s.slug} delay={(i % 5) * 0.05}>
               <Link

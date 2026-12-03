@@ -13,7 +13,10 @@ import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { VakSelector } from "@/components/sections/VakSelector";
-import { caseEykelenboom, reviews, voorWie, reviewScore } from "@/lib/site";
+import { caseEykelenboom, cases, reviews, voorWie, reviewScore } from "@/lib/site";
+import { TYPE_OPTIONS } from "@/lib/calculator";
+import { LiftSchacht, type Verdieping } from "@/components/sections/LiftSchacht";
+import { Kop } from "@/components/templates/delen/Kop";
 import { serviceSchema } from "@/lib/schema";
 import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
@@ -23,7 +26,7 @@ const UPDATED = "2026-07-17";
 export const metadata = buildPageMetadata({
   title: "Websites voor vakbedrijven en servicebedrijven",
   description:
-    "Websites voor hoveniers, schilders, aannemers en installateurs. Gevonden worden per dienst en werkgebied, met een route naar contact die werkt.",
+    "Websites voor vakbedrijven: hoveniers, schilders, aannemers en installateurs. Met dienstpagina's, echte projectfoto's en een aanvraagformulier dat werkt.",
   path: PATH,
 });
 
@@ -100,10 +103,77 @@ const waaroms = [
   },
 ];
 
+/* ── SEO ronde 2: hub van de branchepagina's ──
+   Drie branches met openbaar bewijs krijgen een eigen pagina; aannemers nog
+   niet. Ankers letterlijk uit seo-ronde-2/paginas.json. Bedragen komen uit
+   lib/calculator.ts, cijfers en klantnamen uit lib/site.ts. */
+const prijsEenvoudig = TYPE_OPTIONS.find((t) => t.id === "eenvoudig")!;
+const prijsVakbedrijf = TYPE_OPTIONS.find((t) => t.id === "vakbedrijf")!;
+const vanEsch = cases.find((c) => c.id === "van-esch")!;
+const reizendeKwast = cases.find((c) => c.id === "de-reizende-kwast")!;
+
+const brancheHub = {
+  eyebrow: "Per branche",
+  kop: ["Per branche", "een eigen verdieping."],
+  // bron: de drie cases hieronder (lib/site.ts `cases` en `caseEykelenboom`)
+  intro:
+    "Elk vak wordt anders gezocht en anders gekozen. Voor drie branches waarin we werk kunnen laten zien, hebben we een eigen pagina. Neem de lift naar de verdieping van jouw vak.",
+};
+const branches: Verdieping[] = [
+  {
+    id: "hoveniers",
+    bordje: "Hoveniers",
+    titel: "Hoveniers",
+    // bron: lib/site.ts caseEykelenboom (intro, blok "De uitdaging", stat)
+    voor: `Wie een hovenier zoekt, zoekt er een in zijn eigen wijk. Word je daar niet gevonden, dan gaat de klus naar een concurrent. Dat speelde bij ${caseEykelenboom.client} uit ${caseEykelenboom.location}: sterk vakwerk, maar lokaal nauwelijks gevonden. We bouwden de site opnieuw op, vindbaar per dienst en per werkgebied en met het vakmanschap in beeld. Daarna ging het van ${caseEykelenboom.stat.from} naar ${caseEykelenboom.stat.to} aanvragen per maand. Lees hoe we werken aan `,
+    link: { anker: "website en vindbaarheid voor hoveniers", href: "/voor-wie/hoveniers" },
+    na: ".",
+  },
+  {
+    id: "gevel-en-restauratie",
+    bordje: "Gevel",
+    titel: "Gevel en restauratie",
+    // bron: lib/site.ts cases[van-esch] (challenge, direction), gelijk aan /cases/van-esch-gevelrestauratie
+    voor: `Specialistisch gevelwerk leg je niet uit in één regel. Een klant wil begrijpen wat scheurherstel of een knipvoeg inhoudt voordat hij belt. ${vanEsch.client} was goed te vinden op gevelrestauratie, maar onvindbaar op precies dat specialisme. We deden onderzoek, maakten een merkboek, richtten het Google-profiel in en bouwden twintig pagina's die het vak uitleggen, met zijn eigen foto's. Zo bouwen we `,
+    link: { anker: "sites voor gevel- en restauratiewerk", href: "/voor-wie/gevel-en-restauratie" },
+    na: ".",
+  },
+  {
+    id: "schilders",
+    bordje: "Schilders",
+    titel: "Schilders",
+    // bron: lib/site.ts cases[de-reizende-kwast] (challenge, direction); geen resultaten genoemd
+    voor: `Een schilder komt bij mensen thuis. Wie een offerte aanvraagt, wil dus vooraf zien hoe je werkt en of hij je kan vertrouwen. ${reizendeKwast.client} is een ambachtelijk schildersbedrijf dat geen website had die dat vakmanschap overtuigend liet zien. We gaven het bedrijf een eigen merkuitstraling en een heldere structuur per dienst, zodat een bezoeker snel ziet wat je doet. Lees meer over een `,
+    link: { anker: "website voor een schildersbedrijf", href: "/voor-wie/schilders" },
+    na: ".",
+  },
+];
+
+const zzp = {
+  eyebrow: "Voor zzp'ers",
+  kop: ["Website laten maken als zzp'er", "in de bouw of techniek"],
+  // bron: lib/calculator.ts TYPE_OPTIONS "eenvoudig" en calcPrice().included; FAQ "eenmanszaken"; lib/site.ts methode stap 07
+  alineas: [
+    "Je hoeft geen groot bedrijf te zijn om online serieus voor de dag te komen. Een groot deel van de vakbedrijven waarvoor we bouwen is een eenmanszaak of een klein team. Vaak is het verschil juist daar het grootst.",
+    `Voor een zzp'er is een eenvoudige website meestal genoeg: een compacte site die je bedrijf sterk neerzet. Die begint bij ons ${prijsEenvoudig.vanafLabel}. De teksten, het ontwerp en de lokale SEO-basis zitten daarin. Groeit je bedrijf, dan breiden we de site na de livegang uit.`,
+  ],
+};
+
 const faqs = [
   {
-    q: "Werken jullie ook voor eenmanszaken en kleine bedrijven?",
-    a: "Ja. Een groot deel van de vakbedrijven waarvoor we bouwen is een eenmanszaak of een klein team. Je hoeft geen groot bedrijf te zijn om online serieus voor de dag te komen - vaak is het verschil juist voor kleinere bedrijven het grootst.",
+    // bron: lib/site.ts voorWie.panels[0].items
+    q: "Voor welke vakbedrijven bouwen jullie?",
+    a: `Voor bedrijven die met hun handen leveren. Denk aan: ${vakLijst.join(", ").toLowerCase()}. Staat je vak er niet tussen, maar lever je goed werk en wil je online sterker overkomen? Dan bouwen we er net zo graag voor.`,
+  },
+  {
+    // bron: lib/calculator.ts TYPE_OPTIONS "vakbedrijf"
+    q: "Wat kost een website voor een vakbedrijf?",
+    a: `Een website voor een vakbedrijf, met pagina's per dienst en werkgebied, begint ${prijsVakbedrijf.vanafLabel} exclusief btw. De strategie, de teksten, het ontwerp en de lokale SEO-basis zitten daarin. Wat jouw site kost, hangt af van het aantal diensten en werkgebieden. Je krijgt een vaste prijs voordat we beginnen.`,
+  },
+  {
+    // bron: lib/calculator.ts TYPE_OPTIONS "eenvoudig"; bestaande vraag over eenmanszaken
+    q: "Ik ben zzp'er. Is dit niet te groot voor mij?",
+    a: `Nee. Een groot deel van de vakbedrijven waarvoor we bouwen is een eenmanszaak of een klein team. Voor een zzp'er is een eenvoudige website vaak genoeg, en die begint ${prijsEenvoudig.vanafLabel} exclusief btw. Je hoeft geen groot bedrijf te zijn om online serieus voor de dag te komen.`,
   },
   {
     q: "Ik heb al een website. Kan die beter, of moet er een nieuwe komen?",
@@ -560,74 +630,49 @@ export default function Page() {
 
       <Reviews tone="dark" />
 
-      {/* ═══════════ WAT WE BOUWEN ═══════════ */}
-      <section className="on-light relative py-20 md:py-28">
-        <Container>
-          <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-16">
-            <div>
-              <Reveal>
-                <Eyebrow>Wat we bouwen</Eyebrow>
-              </Reveal>
-              <LineReveal
-                as="h2"
-                className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.7rem]"
-                lines={[{ text: "Eén aanpak," }, { text: "vier onderdelen.", className: "text-g600" }]}
-              />
-              <Reveal delay={0.12}>
-                <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
-                  Voor een vakbedrijf hangt alles samen: je moet gevonden worden, serieus genomen worden
-                  en het de klant makkelijk maken om contact op te nemen. Wij regelen die onderdelen in
-                  samenhang, zodat je niet met drie partijen hoeft te schakelen.
-                </p>
-              </Reveal>
-            </div>
-            <Reveal delay={0.12}>
-              <div className="grid gap-3">
-                {[
-                  {
-                    label: "Website laten maken",
-                    desc: "Het fundament: structuur, teksten en techniek die kloppen",
-                    href: "/diensten/website-laten-maken",
-                  },
-                  {
-                    label: "Lokale SEO",
-                    desc: "Gevonden worden per dienst en per werkgebied",
-                    href: "/diensten/lokale-seo",
-                  },
-                  {
-                    label: "Branding",
-                    desc: "Een uitstraling die past bij de kwaliteit van je werk",
-                    href: "/diensten/branding",
-                  },
-                  {
-                    label: "Conversie-optimalisatie",
-                    desc: "Meer aanvragen uit dezelfde bezoekers",
-                    href: "/diensten/conversie-optimalisatie",
-                  },
-                ].map((l) => (
-                  <Link
-                    key={l.href}
-                    href={l.href}
-                    className="group relative flex items-center gap-4 overflow-hidden chamf chamf-lg border border-black/10 bg-white p-5 shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-300 ease-[var(--ease-brand)] hover:-translate-y-1 hover:border-blue/40 hover:shadow-[0_24px_50px_-24px_rgba(1,48,253,0.35)]"
-                  >
-                    <span
-                      aria-hidden
-                      className="absolute right-0 top-0 h-4 w-4 bg-blue opacity-0 transition-opacity duration-200 [clip-path:polygon(100%_0,0_0,100%_100%)] group-hover:opacity-100"
-                    />
-                    <span className="min-w-0">
-                      <span className="block font-display text-base font-extrabold tracking-tight text-ink">
-                        {l.label}
-                      </span>
-                      <span className="block text-sm text-g600">{l.desc}</span>
-                    </span>
-                    <span className="ml-auto shrink-0 text-blue opacity-0 transition-all duration-200 group-hover:opacity-100">
-                      →
-                    </span>
-                  </Link>
-                ))}
-              </div>
+      {/* ═══════════ PER BRANCHE · hub (SEO ronde 2) ═══════════
+          Vervangt "Wat we bouwen": de vier kaarten met links opzij naar de
+          dienstenhubs zijn vervallen. Hier staan de links omlaag naar de
+          eigen branchepagina's. */}
+      <LiftSchacht
+        id="per-branche"
+        toon="licht"
+        eyebrow={brancheHub.eyebrow}
+        kop={brancheHub.kop}
+        intro={brancheHub.intro}
+        niveau="h3"
+        verdiepingen={branches}
+      />
+
+      {/* ═══════════ ZZP (SEO ronde 2) ═══════════ */}
+      <section id="zzp" className="relative bg-g100 py-20 text-ink md:py-24">
+        <Container className="grid gap-x-16 gap-y-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
+          <div>
+            <Reveal>
+              <Eyebrow className="!text-blue">{zzp.eyebrow}</Eyebrow>
             </Reveal>
+            <Kop regels={zzp.kop} as="h2" maat="h2klein" className="mt-5 text-ink" tweedeRegel="text-g600" />
           </div>
+          <Reveal delay={0.1}>
+            <div>
+              {zzp.alineas.map((a, i) => (
+                <p key={i} className={`max-w-xl text-lg leading-relaxed text-g700 ${i > 0 ? "mt-4" : ""}`}>
+                  {a}
+                </p>
+              ))}
+              {/* één offerteregel, zelfde vorm als het prijsblad */}
+              <div className="mt-8 max-w-xl border-y border-ink/15 py-5">
+                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <p className="text-lg font-bold leading-snug text-ink">{prijsEenvoudig.label}</p>
+                  <span aria-hidden className="mb-1 hidden min-w-8 flex-1 border-b-2 border-dotted border-ink/25 sm:block" />
+                  <p className="w-full whitespace-nowrap font-display text-2xl font-extrabold leading-none tracking-tight text-blue sm:w-auto">
+                    {prijsEenvoudig.vanafLabel}
+                  </p>
+                </div>
+                <p className="mt-1.5 text-[0.95rem] leading-relaxed text-g700">{prijsEenvoudig.desc}</p>
+              </div>
+            </div>
+          </Reveal>
         </Container>
       </section>
 

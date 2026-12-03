@@ -13,18 +13,18 @@ import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { DenHaagKaart } from "@/components/sections/DenHaagKaart";
-import { caseEykelenboom, cityPages, reviews, reviewScore } from "@/lib/site";
+import { caseEykelenboom, haagseWijken, reviews, reviewScore } from "@/lib/site";
+import { AANBOD_GROEI_ANALYSE } from "@/lib/sjablonen/aanbod";
 import { serviceSchema } from "@/lib/schema";
 import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/seo-den-haag";
 const UPDATED = "2026-07-17";
-const dh = cityPages["den-haag"];
 
 export const metadata = buildPageMetadata({
-  title: "SEO Den Haag - lokale SEO die klanten oplevert",
+  title: "SEO Den Haag: bureau en specialist in lokale SEO",
   description:
-    "SEO in Den Haag voor bedrijven die al een site hebben maar niet gevonden worden. Vindbaar per dienst en per wijk, met Bedrijfsprofiel en reviews.",
+    "SEO in Den Haag voor bedrijven die al een site hebben maar niet gevonden worden. Vindbaar per dienst en per wijk. Start met een gratis groei-analyse.",
   path: PATH,
 });
 
@@ -37,7 +37,7 @@ const crumbs = [
 
 const heroChips = ["Gevestigd in Den Haag", "Eén vast aanspreekpunt", `${reviewScore} op Google`, "Werkt ook zonder nieuwe site"];
 
-/* ── waarom Den Haag je niet vindt — Haags, niet generiek ── */
+/* ── waarom Den Haag je niet vindt · Haags, niet generiek ── */
 const oorzaken = [
   {
     nr: "01",
@@ -89,6 +89,25 @@ const aanpak = [
   },
 ];
 
+/* ── SEO ronde 2: twee koppen voor intenties die al vertoningen geven ── */
+const uitbesteden = {
+  h2: "SEO uitbesteden in Den Haag",
+  alineas: [
+    // bron: `aanpak` hierboven (de vier onderdelen); heroChips "Eén vast aanspreekpunt"
+    "Je bent er voor je klanten, niet om bij te houden wat Google deze maand wil zien. Daarom kun je je SEO aan ons uitbesteden. Wij nemen de vier dingen over waar je zelf invloed op hebt: de pagina's per dienst en per gebied, je Google Bedrijfsprofiel, de techniek met schema en je vermeldingen.",
+    // bron: sectie Kosten op deze pagina (maandelijks bedrag, geen langlopend contract, gewone taal)
+    "Je hebt één vast aanspreekpunt, en je hoort in gewone taal wat we hebben gedaan en waarom. Doorlopend werk doen we tegen een maandelijks bedrag dat past bij je markt en je ambitie, zonder langlopend contract waar je niet uit komt.",
+  ],
+};
+const seoCheck = {
+  h2: "SEO-check voor je Haagse bedrijf",
+  alineas: [
+    // bron: ARCHITECTUUR besluit 7 (groei-analyse: website en Google-profiel bekeken, grootste lekken, samen doorgelopen in 30 minuten, gratis)
+    "Wil je eerst weten waar je staat voordat je iets uitbesteedt? Vraag dan de gratis groei-analyse aan. Dat is onze SEO-check: we bekijken je website en je Google-profiel en zoeken de grootste lekken.",
+    "Daarna lopen we die samen met je door in een gesprek van 30 minuten. Zo krijg je SEO-advies dat over jouw bedrijf in Den Haag gaat.",
+  ],
+};
+
 const faqs = [
   {
     q: "Wat kost SEO in Den Haag?",
@@ -101,7 +120,6 @@ const faqs = [
   {
     q: "Moet ik een nieuwe website hebben om met SEO te beginnen?",
     a: "Niet per se. Staat je site technisch redelijk en valt er structuur aan toe te voegen, dan werken we daarin verder. Is de basis zo verouderd dat elke euro aan SEO verloren gaat, dan zeggen we dat eerlijk en beginnen we liever bij de website.",
-    link: { label: "Bekijk wat een nieuwe website in Den Haag inhoudt", href: "/website-laten-maken-den-haag" },
   },
   {
     q: "Werken jullie alleen in Den Haag?",
@@ -308,8 +326,9 @@ export default function Page() {
                 Wij zitten zelf in Den Haag. Deze pagina gaat over vindbaarheid
                 voor bedrijven die al een website hebben. Is die site verouderd of technisch zwak, dan
                 gaat elke euro aan SEO verloren -{" "}
-                <Link href="/website-laten-maken-den-haag" className="font-semibold text-blue hover:underline">
-                  begin dan liever bij een nieuwe Haagse website
+                begin dan liever bij een{" "}
+                <Link href="/" className="font-semibold text-blue hover:underline">
+                  nieuwe website in Den Haag
                 </Link>
                 .
               </p>
@@ -480,7 +499,41 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom ═══════════ */}
+      {/* ═══════════ UITBESTEDEN · SEO-CHECK (SEO ronde 2) ═══════════
+          Twee intenties die al vertoningen geven maar geen eigen kop hadden:
+          "seo uitbesteden den haag" en "seo check / seo advies den haag".
+          Twee korte stukken, dus samen in één band (geen twee halflege secties). */}
+      <section className="relative bg-s1 py-20 md:py-24">
+        <Container className="grid gap-y-14 lg:grid-cols-2 lg:gap-x-0">
+          <Reveal className="lg:pr-14">
+            <h2 className="font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-paper sm:text-[2.1rem]">
+              {uitbesteden.h2}
+            </h2>
+            {uitbesteden.alineas.map((a) => (
+              <p key={a} className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-g300">
+                {a}
+              </p>
+            ))}
+          </Reveal>
+          <Reveal delay={0.08} className="border-t border-[var(--color-line-strong)] pt-14 lg:border-l lg:border-t-0 lg:pl-14 lg:pt-0">
+            <h2 className="font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-paper sm:text-[2.1rem]">
+              {seoCheck.h2}
+            </h2>
+            {seoCheck.alineas.map((a) => (
+              <p key={a} className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-g300">
+                {a}
+              </p>
+            ))}
+            <div className="mt-8">
+              <Button href="/groei-analyse" variant="primary" className="group">
+                {AANBOD_GROEI_ANALYSE.knop}
+              </Button>
+            </div>
+          </Reveal>
+        </Container>
+      </section>
+
+      {/* ═══════════ BEWIJS · Eykelenboom ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container className="grid gap-10 lg:grid-cols-[1fr_0.95fr] lg:items-center lg:gap-16">
           {/* min-w-0: een grid-item krijgt standaard min-width:auto en
@@ -595,11 +648,11 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.24}>
               <p className="mt-6 text-sm leading-relaxed text-g500">
-                Ook buiten de regio actief?{" "}
+                Ook buiten de regio actief? Onze{" "}
                 <Link href="/diensten/lokale-seo" className="font-semibold text-blue-text hover:underline">
-                  Bekijk lokale SEO voor andere steden
-                </Link>
-                .
+                  lokale SEO buiten Den Haag
+                </Link>{" "}
+                werkt op dezelfde manier.
               </p>
             </Reveal>
           </div>
@@ -610,7 +663,7 @@ export default function Page() {
                 Wijken waar we voor gewerkt hebben of werken
               </p>
               <div className="mt-5 flex flex-wrap gap-1.5">
-                {dh.wijken.map((w) => (
+                {haagseWijken.map((w) => (
                   <span
                     key={w}
                     className="chamf-sm border border-white/10 px-2.5 py-1 text-[0.75rem] text-g300"
@@ -660,13 +713,6 @@ export default function Page() {
                   className="group inline-flex items-center justify-center gap-2.5 chamf-sm bg-blue px-6 py-3.5 text-sm font-semibold text-white shadow-[0_18px_48px_-16px_rgba(1,48,253,0.85)] transition-colors duration-150 hover:bg-blue-press"
                 >
                   Bereken je indicatie
-                  <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-                </Link>
-                <Link
-                  href="/website-laten-maken-den-haag"
-                  className="group inline-flex items-center justify-center gap-2 chamf-sm border border-ink/15 px-6 py-3.5 text-sm font-semibold text-g800 transition-colors duration-150 hover:border-blue hover:text-blue"
-                >
-                  Website laten maken in Den Haag
                   <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                 </Link>
               </div>

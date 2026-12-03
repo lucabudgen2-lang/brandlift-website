@@ -4,6 +4,8 @@
    All customer-facing copy is Dutch, plain hyphens only.
    ============================================================ */
 
+import { SPECTRUM } from "@/lib/calculator";
+
 export const site = {
   name: "Brandlift",
   /* Eenmanszaak: KvK-inschrijving staat op de persoon, "Brandlift" is de
@@ -57,13 +59,11 @@ export const hero = {
   eyebrow: "Website · Branding · Lokale SEO · Conversie",
   pillars: ["Website", "Branding", "Lokale SEO", "Conversie"],
   /* De H1 is de kleine regel boven de slogan - bewust, want de H1 moet de
-     zoekopdracht dekken en de slogan het merk. Anti-kannibalisatie: de
-     stadspagina houdt "website laten maken den haag" (de dienst-zoekopdracht),
-     de homepage pakt de bureau-zoekopdracht ("webdesignbureau den haag" /
-     "webdesign den haag") plus de uitkomst. Dat is precies de query waarvoor
-     een homepage hoort te ranken: wie zijn jullie, waar zitten jullie, wat
-     levert het op. */
-  h1: "Webdesignbureau in Den Haag dat je meer aanvragen oplevert",
+     zoekopdracht dekken en de slogan het merk. Sinds SEO ronde 2 is de
+     homepage eigenaar van "webdesign den haag" EN "website laten maken den
+     haag": de oude stadspagina is vervallen (ARCHITECTUUR besluit 1).
+     Letterlijk uit seo-ronde-2/paginas.json. */
+  h1: "Webdesign in Den Haag: een website laten maken die aanvragen oplevert",
   /* De slogan is visueel de grote kop, maar semantisch geen H1. */
   sloganLines: ["Online net zo sterk", "als in het echt."],
   sub: "Brandlift bouwt strategische websites met branding en lokale SEO. Zo word je beter gevonden, kom je professioneler over en zetten meer bezoekers de stap naar contact.",
@@ -137,7 +137,7 @@ export const problem = {
   outro: "Herkenbaar? Dan zit er meer in je website dan er nu uitkomt.",
 } as const;
 
-/* ── 04 Voor wie — twee werelden, één methode ── */
+/* ── 04 Voor wie · twee werelden, één methode ── */
 export const voorWie = {
   eyebrow: "Voor wie",
   h2: "Voor bedrijven die al goed werk leveren - en online willen groeien.",
@@ -170,7 +170,7 @@ export const voorWie = {
         { name: "De Reizende Kwast", src: "/logos/reizende-kwast.png" },
       ],
       href: "/voor-wie/vakbedrijven",
-      linkLabel: "Bekijk de aanpak voor vakbedrijven",
+      linkLabel: "Onze aanpak voor vakbedrijven",
     },
     {
       id: "premium",
@@ -200,49 +200,96 @@ export const voorWie = {
   ],
 } as const;
 
-/* ── 05 Diensten ── */
-export const services = [
-  {
-    id: "website",
-    motif: "wireframe",
-    title: "Website laten maken",
-    lead: "Een strategische website die vertrouwen wekt en aanvragen oplevert - geen digitale brochure.",
-    points: ["Strategie en paginastructuur", "Webdesign en copy", "Conversiegerichte opbouw"],
-    linkLabel: "Meer over website laten maken",
-    href: "/diensten/website-laten-maken",
-    job: "Zet bezoekers om in aanvragen",
-    image: "/images/macbook-only-bigger.jpg",
-    imageAlt: "De website die we bouwden voor Hovenier Eykelenboom, getoond op een laptop",
-  },
-  {
-    id: "lokale-seo",
-    motif: "radar",
-    title: "Lokale SEO",
-    lead: "Beter gevonden worden in je eigen regio, met een website die is gebouwd om te scoren.",
-    points: ["Dienst- en locatiepagina's", "Google Bedrijfsprofiel", "Techniek en schema"],
-    linkLabel: "Meer over lokale SEO",
-    href: "/diensten/lokale-seo",
-    job: "Wordt gevonden in je regio",
-  },
-  {
-    id: "branding",
-    motif: "focus",
-    title: "Branding",
-    lead: "Een scherpere uitstraling die past bij de kwaliteit van je werk en je website geloofwaardiger maakt.",
-    points: ["Merkstrategie en positionering", "Visuele identiteit", "Doorvertaling naar de website"],
-    linkLabel: "Meer over branding",
-    href: "/diensten/branding",
-    job: "Bouwt vertrouwen op",
-    image: "/images/brandbook-only.jpg",
-    imageAlt: "De merkgids die we ontwierpen voor Hovenier Eykelenboom",
-  },
-] as const;
-
-export const servicesHead = {
-  eyebrow: "Wat we bouwen",
-  h2: "Eén website. Drie dingen die hij moet doen.",
+/* ── 05 Hub van de hoofdcategorie Webdesign (SEO ronde 2, besluit 1 en 3) ──
+   Core 30-contract: per eigen dienst een H3, 50 tot 100 woorden en precies
+   één redactionele link omlaag. Ankers letterlijk uit
+   seo-ronde-2/paginas.json ("/" interne_links_uit).
+   `bordje` is het woord op het liftdisplay; het komt uit de eigen titel. */
+export const webdesignHub = {
+  eyebrow: "Webdesign · vijf diensten",
+  kop: ["Webdesign in Den Haag,", "vijf diensten onder één dak."],
+  // bron: gbp/inhoud.json dienst "Webdesign" (wij ontwerpen en bouwen zelf)
   intro:
-    "Geen losse diensten, maar één groeifundament: beter gevonden worden, vertrouwen opbouwen en bezoekers omzetten in aanvragen.",
+    "We ontwerpen en bouwen zelf, dus er gaat niets verloren tussen ontwerp en oplevering. Hieronder staan de vijf diensten die bij een website horen. Elke dienst heeft een eigen pagina: de lift brengt je een verdieping lager.",
+  verdiepingen: [
+    {
+      id: "website-laten-maken",
+      bordje: "Nieuw",
+      titel: "Website laten maken",
+      // bron: gbp/inhoud.json "Website laten maken"; company-facts (3 tot 4 weken, teksten en lokale SEO inbegrepen)
+      voor: "Een nieuwe website begint bij ons niet bij het ontwerp, maar bij de vraag waarom een klant voor jou kiest. Die positionering bepaalt de structuur, de boodschap en de route naar contact, nog voor er iets ontworpen wordt. Daarna ontwerpen en bouwen we zelf. De teksten en de lokale SEO zitten er standaard in, en meestal staat je site er binnen 3 tot 4 weken. Lees verder over een ",
+      link: { anker: "strategische website laten maken", href: "/diensten/website-laten-maken" },
+      na: ".",
+    },
+    {
+      id: "website-vernieuwen",
+      bordje: "Vernieuwen",
+      titel: "Website vernieuwen",
+      // bron: gbp/inhoud.json "Website vernieuwen"
+      voor: "Heb je al een website, maar levert hij weinig op? Dan bouwen we hem opnieuw op vanuit je positionering. Wat in Google al werkt, houden we: bestaande pagina's die bezoekers trekken krijgen een doorverwijzing, zodat je niets kwijtraakt van wat je al had. Zo past je site weer bij het bedrijf dat je nu bent. Lees hoe we ",
+      link: { anker: "je bestaande website vernieuwen", href: "/diensten/website-vernieuwen" },
+      na: ".",
+    },
+    {
+      id: "landingspagina",
+      bordje: "Eén pagina",
+      titel: "Landingspagina laten maken",
+      // bron: gbp/inhoud.json "Landingspagina laten maken"
+      voor: "Een landingspagina is een losse pagina voor één dienst of één campagne. Ze heeft maar één doel, en dus één duidelijke actie die overal binnen handbereik is. Het formulier vraagt niet meer dan nodig, zodat invullen weinig moeite kost. Daardoor weet een bezoeker meteen wat hij bij jou kan doen. Bekijk wat een ",
+      link: { anker: "losse landingspagina voor een campagne", href: "/diensten/landingspagina-laten-maken" },
+      na: " inhoudt.",
+    },
+    {
+      id: "websiteteksten",
+      bordje: "Teksten",
+      titel: "Websiteteksten",
+      // bron: gbp/inhoud.json "Websiteteksten"; company-facts (teksten in de bouwprijs, Luca 27 nov)
+      voor: "De teksten van je site schrijven we zelf, en ze zitten in de bouwprijs. Je hoeft dus niet zelf achter een leeg scherm te gaan zitten. We letten er vooral op dat binnen een paar seconden duidelijk is wat je doet, voor wie en waarom jij. Want een bezoeker die dat niet meteen ziet, klikt weg. Lees hoe we de ",
+      link: { anker: "teksten voor je website", href: "/diensten/websiteteksten" },
+      na: " schrijven.",
+    },
+    {
+      id: "onderhoud-en-hosting",
+      bordje: "Onderhoud",
+      titel: "Onderhoud en hosting",
+      // bron: gbp/inhoud.json "Website onderhoud en hosting"; company-facts (los maandabonnement, geen bedrag)
+      voor: "Na de livegang houden we je site snel, veilig en up-to-date. Dat loopt via een klein maandabonnement voor hosting en onderhoud, los van de bouwprijs. Zo blijft je website werken zoals hij is opgeleverd, en weet je bij wie je terechtkunt als er iets moet veranderen. Lees wat er valt onder ",
+      link: { anker: "onderhoud en hosting na livegang", href: "/diensten/website-onderhoud" },
+      na: ".",
+    },
+  ],
+} as const;
+
+/* ── 05b De drie andere GBP-categorieën: één H2 per categorie, 50 tot 100
+   woorden en één link naar de hub (Core 30 ref 02, signaal 4). ── */
+export const categorieHubs = {
+  eyebrow: "Ook onder dit dak",
+  items: [
+    {
+      id: "lokale-seo",
+      h2: "Lokale SEO en internetmarketing",
+      // bron: gbp/inhoud.json "Lokale SEO" en "Doorlopende SEO"; company-facts (basis altijd inbegrepen)
+      voor: "Een website die niemand vindt, levert niets op. Daarom zit de basis van lokale SEO in elk websiteproject: dienst- en plaatspagina's, gestructureerde data en een ingericht Google Bedrijfsprofiel. Zo word je gevonden op de klus die je wilt, in de regio waar je werkt. Wil je daarna doorgroeien, dan kan dat met doorlopende SEO. Lees meer over ",
+      link: { anker: "lokale vindbaarheid in je regio", href: "/diensten/lokale-seo" },
+      na: ".",
+    },
+    {
+      id: "branding",
+      h2: "Branding en grafisch ontwerp",
+      // bron: gbp/inhoud.json "Branding"; lib/site.ts problem.items[3] (online kleiner dan je bent, kost vertrouwen)
+      voor: "Veel goede bedrijven lijken online kleiner dan ze zijn, en dat kost vertrouwen. Branding maakt je bedrijf herkenbaar en geloofwaardig: van logo en kleuren tot beeldtaal en een merkgids, en dat alles doorvertaald naar je website. Zo zie je er op je bus, je drukwerk en je site hetzelfde uit. Bekijk wat er komt kijken bij een ",
+      link: { anker: "logo, huisstijl en merkgids", href: "/diensten/branding" },
+      na: ".",
+    },
+    {
+      id: "conversie",
+      h2: "Conversie en advies",
+      // bron: gbp/inhoud.json "Conversie-optimalisatie" en "Website meten en verbeteren"
+      voor: "Bezoekers heb je vaak al. De vraag is waarom ze geen contact opnemen. Conversie-optimalisatie geeft je site een heldere belofte, zichtbaar bewijs op de plek waar de twijfel ontstaat en een duidelijke route naar contact. We maken ook meetbaar wat er gebeurt, zodat je verbetert op cijfers en niet op smaak. Lees hoe je ",
+      link: { anker: "meer aanvragen uit bestaande bezoekers", href: "/diensten/conversie-optimalisatie" },
+      na: " haalt.",
+    },
+  ],
 } as const;
 
 /* ── 06 Waarom Brandlift ── */
@@ -401,6 +448,14 @@ export const founder = {
     "Bij ons is dat anders. Je praat direct met de persoon die je site ook echt ontwerpt, bouwt en oplevert. We leerden het vak in de Amerikaanse markt, waar je online meteen opvalt of verdwijnt, en combineren dat met een achtergrond in fotografie, branding en development. Geen vinkjes, maar SEO die er echt voor zorgt dat je gevonden wordt door mensen die klaar zijn om te bellen.",
     "Kort lijntje, eerlijk advies, en iemand die net zo graag wil dat het werkt als jij.",
   ],
+  /* Uit de vervallen stadspagina (ARCHITECTUUR besluit 1). Geen jaartal.
+     bron: brandlift-company-facts (Luca groeide op in de Bomenbuurt; vast
+     team; Nederlands en Engels, vertalers voor andere talen) */
+  lokaal: {
+    kop: "Opgegroeid in de Bomenbuurt. Gebouwd voor Den Haag.",
+    tekst:
+      "Luca groeide op in de Bomenbuurt, en vanuit Den Haag bouwen we voor Haagse en Nederlandse bedrijven. We werken in het Nederlands en het Engels. Voor andere talen schakelen we professionele vertalers in, en dat is handig in een internationale stad als Den Haag.",
+  },
   proof: "Zo bouwden we onder meer de nieuwe site voor Hovenier Eykelenboom in Den Haag.",
   quote: "Ik behandel jouw website zoals jij een klus aanpakt: doordacht, opgemeten en werkend opgeleverd.",
   points: [
@@ -412,20 +467,39 @@ export const founder = {
   ctaLabel: "Vraag een gratis site-check aan",
 } as const;
 
-/* ── 11 Lokale SEO / Den Haag ── */
+/* ── 11 Den Haag-blok: de homepage is eigenaar van Den Haag (besluit 1) ──
+   Stadsdelen, wijken en omliggende plaatsen komen van de vervallen
+   stadspagina (was cityPages["den-haag"]). /seo-den-haag leest de wijken
+   ook hier. */
 export const denHaag = {
   eyebrow: "Den Haag · heel Nederland",
   h2: "Gebouwd vanuit Den Haag. Gemaakt voor groei in heel Nederland.",
-  body: "Lokale SEO is meer dan een plek op de kaart. We bouwen je website met een sterke lokale basis - dienstpagina's, locatiesignalen, interne links en een scherp Google Bedrijfsprofiel - zodat de juiste klanten je vinden.",
-  points: ["Dienstpagina's", "Locatiesignalen", "Google Bedrijfsprofiel", "Reviews en vertrouwen"],
-  links: [
-    { label: "Website laten maken in Den Haag", href: "/website-laten-maken-den-haag" },
-    { label: "SEO in Den Haag", href: "/seo-den-haag" },
-    { label: "Meer over lokale SEO", href: "/diensten/lokale-seo" },
+  // bron: vervallen stadspagina, sectie "Waarom een lokale website loont in Den Haag" (ingekort) + areasIntro
+  body: "Haagse klanten zoeken lokaal: een bedrijf in hun eigen buurt dat betrouwbaar oogt en snel bereikbaar is. Daarom bouwen we je website met een lokale basis van dienstpagina's, locatiesignalen en een scherp Google Bedrijfsprofiel, zodat je verschijnt op het moment dat iemand in jouw wijk zoekt. We werken voor bedrijven in heel Den Haag, van het Centrum tot de kust en van Ypenburg tot Loosduinen.",
+  gebieden: [
+    {
+      label: "Stadsdelen",
+      namen: ["Centrum", "Escamp", "Haagse Hout", "Laak", "Leidschenveen-Ypenburg", "Loosduinen", "Scheveningen", "Segbroek"],
+    },
+    {
+      label: "Wijken, onder meer",
+      namen: ["Zeeheldenkwartier", "Benoordenhout", "Bezuidenhout", "Statenkwartier", "Archipelbuurt", "Duinoord", "Bomenbuurt", "Vogelwijk", "Mariahoeve", "Ypenburg", "Leidschenveen", "Wateringse Veld", "Kijkduin"],
+    },
+    {
+      label: "Ook in de regio",
+      namen: ["Delft", "Zoetermeer", "Rijswijk", "Leidschendam-Voorburg", "Westland", "Wassenaar"],
+    },
   ],
-  /* Alle stadspagina's, zodat de homepage niet alleen naar Den Haag linkt. */
+  /* De homepage doet dienst als plaatsenhub (afwijking A-3): één bodylink
+     naar de enige Haagse plaatspagina. Anker uit paginas.json. */
+  seo: {
+    voor: "Heb je al een website die technisch prima is, en wil je alleen beter gevonden worden in de stad? Dan is een nieuwe site vaak niet nodig. Bekijk dan ",
+    link: { anker: "SEO voor Haagse bedrijven", href: "/seo-den-haag" },
+    na: ".",
+  },
+  /* De vijf andere stadspagina's (bevroren, AUDIT besluit 6). Den Haag staat
+     er niet meer bij: dat is deze pagina zelf. */
   steden: [
-    { city: "Den Haag", slug: "website-laten-maken-den-haag" },
     { city: "Rotterdam", slug: "website-laten-maken-rotterdam" },
     { city: "Delft", slug: "website-laten-maken-delft" },
     { city: "Utrecht", slug: "website-laten-maken-utrecht" },
@@ -434,34 +508,27 @@ export const denHaag = {
   ],
 } as const;
 
-/* ── 12 FAQ ── */
-export const faqs = [
-  {
-    q: "Voor wie werkt Brandlift?",
-    a: "Voor Nederlandse vakbedrijven en servicebedrijven die al goed werk leveren maar online nog niet sterk overkomen - en voor visuele en premium bedrijven die professioneel en betrouwbaar willen overkomen.",
-  },
-  {
-    q: "Maakt Brandlift alleen websites, of ook branding en SEO?",
-    a: "De kracht zit juist in de combinatie: website, branding, lokale SEO en conversie in één aanpak. Dat is De Brandlift Methode.",
-  },
-  {
-    q: "Wat kost een website laten maken?",
-    a: "Dat hangt af van je doel, omvang en de mate van maatwerk. In het groeigesprek geven we een eerlijke indicatie.",
-    link: { label: "Lees eerst wat een website laten maken kost", href: "/kennisbank/wat-kost-een-website-laten-maken" },
-  },
-  {
-    q: "Werkt Brandlift alleen in Den Haag?",
-    a: "Brandlift is gevestigd in Den Haag en werkt voor bedrijven in heel Nederland. De lokale focus zit in de aanpak, niet in de regio.",
-  },
-  {
-    q: "Wat maakt een Brandlift-website anders?",
-    a: "We kijken verder dan mooi design. Elke pagina is gebouwd op strategie, vindbaarheid en conversie - zodat je website meer aanvragen ondersteunt in plaats van alleen goed oogt.",
-  },
-  {
-    q: "Hoe start een traject?",
-    a: "Met een gratis groeigesprek van 30 minuten. Geen salespitch - we kijken waar je nu staat en waar aanvragen blijven liggen.",
-  },
-] as const;
+/* De wijken los, voor /seo-den-haag. */
+export const haagseWijken = denHaag.gebieden[1].namen;
+
+/* ── 11b Prijsblok "Wat kost een website laten maken in Den Haag?" ──
+   Bedragen staan hier NIET: het blok leest ze uit lib/calculator.ts. */
+export const prijsDenHaag = {
+  eyebrow: "Investering",
+  kop: ["Wat kost een website", "laten maken in Den Haag?"],
+  // bron: vervallen stadspagina r494 e.v.; brandlift-company-facts (hosting en onderhoud los; lokale SEO en teksten inbegrepen)
+  intro:
+    "Wat het precies wordt, hangt af van je doel, de omvang en de mate van maatwerk. Het soort website is de grootste knop. In elke website zitten strategie, teksten, een ontwerp dat vertrouwen wekt en een lokale SEO-basis. Hosting en onderhoud lopen apart via een maandbedrag.",
+  bladTitel: "Prijsindicatie per soort website",
+  inbegrepenKop: "Zit er altijd in",
+  // bron: brandlift-company-facts (garantie: we werken gratis door tot je tevreden bent)
+  garantie: "We werken door totdat je tevreden bent, zonder extra kosten.",
+  noot: "Dit zijn indicaties. De exacte prijs hoor je nadat we je situatie hebben bekeken.",
+  calculator: { voor: "Wil je het voor jouw bedrijf weten? ", anker: "Reken je eigen website door", href: "/website-kosten-calculator", na: " in de calculator." },
+  gids: { voor: "Of ", anker: "lees wat de prijs van een website bepaalt", href: "/kennisbank/wat-kost-een-website-laten-maken", na: "." },
+} as const;
+
+/* ── 12 FAQ ── staat onderaan dit bestand (heeft caseEykelenboom nodig). */
 
 /* ── 13 Slot-CTA ── */
 export const finalCta = {
@@ -811,126 +878,6 @@ export const websiteHub = {
   ],
 } as const;
 
-/* ── Lokale pagina's: data-gedreven per stad (Den Haag eerst) ── */
-export const cityPages = {
-  "den-haag": {
-    city: "Den Haag",
-    slug: "website-laten-maken-den-haag",
-    updated: "2026-07-13",
-    metaTitle: "Website laten maken Den Haag - meer aanvragen",
-    metaDescription:
-      "Website laten maken in Den Haag? Strategische sites met lokale SEO en conversie voor Haagse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
-    h1: "Website laten maken in Den Haag",
-    intro:
-      "Een website die Haagse klanten vindt, overtuigt en omzet in aanvragen. Wij zitten zelf in Den Haag en bouwen strategische websites met lokale SEO en conversie - voor bedrijven in de hele stad en ver daarbuiten.",
-    responsePromise: "Reactie binnen 1 werkdag",
-    areasIntro:
-      "We werken voor bedrijven in heel Den Haag - van het Centrum tot de kust, van Ypenburg tot Loosduinen.",
-    stadsdelen: [
-      "Centrum",
-      "Escamp",
-      "Haagse Hout",
-      "Laak",
-      "Leidschenveen-Ypenburg",
-      "Loosduinen",
-      "Scheveningen",
-      "Segbroek",
-    ],
-    wijken: [
-      "Zeeheldenkwartier",
-      "Benoordenhout",
-      "Bezuidenhout",
-      "Statenkwartier",
-      "Archipelbuurt",
-      "Duinoord",
-      "Bomenbuurt",
-      "Vogelwijk",
-      "Mariahoeve",
-      "Ypenburg",
-      "Leidschenveen",
-      "Wateringse Veld",
-      "Kijkduin",
-    ],
-    sections: [
-      {
-        h2: "Waarom een lokale website loont in Den Haag",
-        body: "Haagse klanten zoeken lokaal. Ze typen niet zomaar 'hovenier' of 'schilder', maar zoeken naar een bedrijf in hun eigen buurt dat betrouwbaar oogt en snel bereikbaar is. Den Haag is bovendien een drukke, competitieve markt: van het Centrum en het Statenkwartier tot Ypenburg en Loosduinen zijn er in elke branche tientallen aanbieders. Wie online niet opvalt, verdwijnt onder de concurrent. Een website die lokaal is opgebouwd - met de juiste structuur, locatiesignalen en vindbaarheid - zorgt dat jij verschijnt op precies het moment dat een klant in Den Haag klaar is om contact op te nemen. Dat is het verschil tussen een site die er staat, en een site die klanten oplevert.",
-      },
-      {
-        h2: "Strategie vóór ontwerp",
-        body: "We beginnen niet bij het uiterlijk, maar bij de vraag: waarom zou een Haagse klant voor jou kiezen in plaats van voor de buurman? Die positionering bepaalt alles - de structuur van je site, de volgorde van je pagina's, de boodschap op je homepage en de route naar contact. We kijken naar je concurrenten in de regio, naar hoe jouw ideale klant zoekt en twijfelt, en naar welk bewijs hem over de streep trekt. Pas als dat scherp is, gaan we ontwerpen. Zo wordt je website niet alleen mooi, maar overtuigend voor de mensen die je echt wilt bereiken.",
-      },
-      {
-        h2: "Design en merk dat vertrouwen wekt",
-        body: "Online lijken veel goede bedrijven kleiner dan ze zijn. Vakwerk dat in het echt indruk maakt, komt op een verouderde of rommelige site zwak over - en dat kost vertrouwen, en dus klussen. Wij vertalen de kwaliteit van je werk naar een uitstraling die klopt: een merk, kleurgebruik en beeldtaal die passen bij je markt en je gewenste positie in Den Haag. Zo kom je op het scherm net zo sterk over als aan de deur.",
-      },
-      {
-        h2: "Techniek: snel, veilig en schaalbaar",
-        body: "Een trage of onveilige website kost je klanten én posities in Google - zeker op mobiel, waar de meeste Haagse klanten zoeken. We bouwen modern, snel en veilig, met aandacht voor laadtijd, mobiele weergave en de technische signalen waar Google op let. De fundering is schaalbaar, zodat je site meegroeit met je bedrijf: extra diensten, nieuwe werkgebieden of een webshop voeg je later moeiteloos toe, zonder opnieuw te hoeven beginnen.",
-      },
-      {
-        h2: "Lokale SEO die Haagse klanten vindt",
-        body: "Beter gevonden worden begint bij je eigen website. We bouwen een sterke lokale basis met aparte dienst- en locatiepagina's, interne links, gestructureerde data (schema) en een scherp Google Bedrijfsprofiel dat op je site aansluit. Zo word je gevonden op de zoekopdrachten die Haagse klanten écht gebruiken - van 'website laten maken Den Haag' tot de specifieke dienst in hun wijk. Geen rapportje met groene vinkjes, maar vindbaarheid die aanvragen oplevert van mensen die klaar zijn om te bellen.",
-        link: { label: "Meer over lokale SEO", href: "/diensten/lokale-seo" },
-      },
-      {
-        h2: "Content die converteert",
-        body: "Gevonden worden is stap één; overtuigen is stap twee. Heldere teksten, duidelijke diensten, echte cases en een logische route naar contact zorgen dat bezoekers niet wegklikken maar de stap naar een aanvraag zetten. We schrijven voor je klant, niet voor de zoekmachine alleen: begrijpelijke taal, sterke call-to-actions en genoeg vertrouwenssignalen op de juiste plek. Elke pagina heeft een doel, en dat doel is meestal simpel - meer aanvragen uit Den Haag en omgeving.",
-      },
-      {
-        h2: "Voor welke Haagse bedrijven we bouwen",
-        body: "We bouwen vooral voor vakbedrijven, servicebedrijven en lokale dienstverleners in Den Haag: hoveniers, schilders, aannemers, installateurs, dakdekkers en elektriciens, maar net zo goed voor praktijken, premium en visuele bedrijven die professioneel willen overkomen. Wat ze delen: ze leveren goed werk en willen dat online eindelijk terugzien in meer zichtbaarheid en meer aanvragen. Val je daar niet precies tussen? Eén groeigesprek geeft snel antwoord of het past.",
-        link: { label: "Bekijk voor wie we bouwen", href: "/voor-wie" },
-      },
-      {
-        h2: "Zo verloopt de samenwerking",
-        body: "Je werkt van begin tot eind direct met Luca - geen accountmanager, geen tussenlagen. We starten met een gratis groeigesprek waarin we je situatie, doel en concurrentie doornemen. Daarna volgen strategie en positionering, een heldere structuur en copy, het ontwerp, de bouw en een lokale SEO-check, tot en met de livegang en meting. Korte lijnen, eerlijk advies en een reactie binnen één werkdag - zodat je altijd weet waar je project staat.",
-        link: { label: "Bekijk de volledige werkwijze", href: "/werkwijze" },
-      },
-    ],
-    faqs: [
-      {
-        q: "Werken jullie alleen voor bedrijven in Den Haag?",
-        a: "Nee. Ons team zit in Den Haag, maar we bouwen voor bedrijven door heel Nederland - en uiteraard in de hele regio, van Delft en Rijswijk tot Zoetermeer en het Westland. De meeste samenwerking verloopt online, snel en zonder reistijd, dus afstand speelt zelden een rol.",
-      },
-      {
-        q: "Wat kost een website laten maken in Den Haag?",
-        a: "Een website bij ons begint vanaf 1.500 euro. De uiteindelijke prijs hangt af van je doel en de mate van maatwerk - van een sterke, compacte site tot een uitgebreid platform met veel dienst- en locatiepagina's. In elke website zit een lokale SEO-basis, strategie en een ontwerp dat vertrouwen wekt; hosting en onderhoud lopen apart via een voordelig maandbedrag. En we werken door totdat je tevreden bent. In een gratis groeigesprek geven we een eerlijke indicatie die bij jouw situatie past.",
-        link: { label: "Lees wat een website kost", href: "/kennisbank/wat-kost-een-website-laten-maken" },
-      },
-      {
-        q: "Wat valt er onder lokale SEO?",
-        a: "Zo goed als alles wat nodig is om lokaal gevonden te worden. Elke Haagse website bouwen we met een complete lokale basis: de juiste structuur, dienst- en locatiepagina's, gestructureerde data (schema), lokale vermeldingen (citaties) en een geoptimaliseerd en beheerd Google Bedrijfsprofiel. Zo ben je vanaf livegang gebouwd om gevonden te worden door klanten in Den Haag - en niet pas nadat SEO er achteraf nog bij moet.",
-      },
-      {
-        q: "Hoe lang duurt het om een website te laten maken?",
-        a: "Een website staat er meestal binnen 3 tot 4 weken, afhankelijk van de omvang en hoe snel content en feedback rond zijn. In het groeigesprek koppelen we een concrete planning aan jouw project, zodat je precies weet waar je aan toe bent.",
-      },
-      {
-        q: "Werken jullie ook voor Engelstalige of internationale bedrijven in Den Haag?",
-        a: "Ja. We werken in het Nederlands en Engels, en voor andere talen schakelen we professionele vertalers in. Handig in een internationale stad als Den Haag: je website kan meertalig, met dezelfde sterke lokale SEO-basis per taal.",
-      },
-      {
-        q: "Hebben jullie ervaring met Haagse bedrijven?",
-        a: "Zeker. We bouwden onder meer de nieuwe website voor Hovenier Eykelenboom in Den Haag, met een lokale SEO-structuur per dienst en werkgebied. Het resultaat: van 2 naar 24 aanvragen per maand sinds livegang.",
-        link: { label: "Bekijk de case", href: "/cases/hovenier-eykelenboom" },
-      },
-      {
-        q: "Kunnen jullie mijn bestaande website vernieuwen?",
-        a: "Ja. We kijken naar wat er staat, wat werkt en wat beter kan, en bouwen daarop verder of opnieuw - afhankelijk van wat het meeste oplevert. Vaak is een strategische herbouw met een sterke lokale basis effectiever dan losse aanpassingen aan een verouderde site.",
-      },
-    ],
-    nearby: [
-      "Delft",
-      "Zoetermeer",
-      "Rijswijk",
-      "Leidschendam-Voorburg",
-      "Westland",
-      "Wassenaar",
-    ],
-  },
-} as const;
-
 /* ── Case: Hovenier Eykelenboom (echte cijfers) ── */
 export const caseEykelenboom = {
   slug: "hovenier-eykelenboom",
@@ -966,3 +913,59 @@ export const caseEykelenboom = {
     },
   ],
 } as const;
+
+/* ── 12 FAQ homepage ──
+   De zes bestaande vragen plus de vier Haagse vragen van de vervallen
+   stadspagina; dubbele (kosten, alleen Den Haag) zijn samengevoegd.
+   Het FAQPage-schema in app/page.tsx leest ditzelfde lijstje, dus zichtbare
+   tekst en schema zijn woordelijk gelijk. */
+const vanaf = new Intl.NumberFormat("nl-NL").format(SPECTRUM.min); // "1.500", uit lib/calculator.ts
+
+export const faqs = [
+  {
+    // bron: lib/site.ts voorWie
+    q: "Voor wie werkt Brandlift?",
+    a: "Voor Nederlandse vakbedrijven en servicebedrijven die al goed werk leveren maar online nog niet sterk overkomen, en voor visuele en premium bedrijven die professioneel en betrouwbaar willen overkomen.",
+  },
+  {
+    // bron: bestaande vraag (homepage-blueprint-v1)
+    q: "Maakt Brandlift alleen websites, of ook branding en SEO?",
+    a: "De kracht zit juist in de combinatie: website, branding, lokale SEO en conversie in één aanpak. Dat is De Brandlift Methode.",
+  },
+  {
+    // bron: lib/calculator.ts (SPECTRUM.min); company-facts (lokale SEO en teksten inbegrepen, hosting los, garantie)
+    q: "Wat kost een website laten maken in Den Haag?",
+    a: `Een website bij ons begint vanaf ${vanaf} euro. De uiteindelijke prijs hangt af van je doel en de mate van maatwerk: van een sterke, compacte site tot een uitgebreide site met veel dienst- en locatiepagina's. In elke website zitten strategie, teksten, een lokale SEO-basis en een ontwerp dat vertrouwen wekt. Hosting en onderhoud lopen apart via een maandbedrag. En we werken door totdat je tevreden bent.`,
+  },
+  {
+    // bron: bestaande vraag + vervallen stadspagina; company-facts (heel Nederland)
+    q: "Werken jullie alleen voor bedrijven in Den Haag?",
+    a: "Nee. Ons team zit in Den Haag, maar we bouwen voor bedrijven door heel Nederland, en uiteraard in de hele regio: van Delft en Rijswijk tot Zoetermeer en het Westland. De meeste samenwerking verloopt online, dus afstand speelt zelden een rol.",
+  },
+  {
+    // bron: company-facts (meestal 3 tot 4 weken)
+    q: "Hoe lang duurt het om een website te laten maken?",
+    a: "Een website staat er meestal binnen 3 tot 4 weken, afhankelijk van de omvang en hoe snel content en feedback rond zijn. Vooraf koppelen we een concrete planning aan jouw project, zodat je weet waar je aan toe bent.",
+  },
+  {
+    // bron: company-facts (Nederlands en Engels, vertalers voor andere talen)
+    q: "Werken jullie ook voor Engelstalige of internationale bedrijven in Den Haag?",
+    a: "Ja. We werken in het Nederlands en het Engels, en voor andere talen schakelen we professionele vertalers in. Dat is handig in een internationale stad als Den Haag: je website kan meertalig, met dezelfde lokale SEO-basis per taal.",
+  },
+  {
+    // bron: case Hovenier Eykelenboom; het cijfer komt uit caseEykelenboom.stat en wordt hier niet overgetypt
+    q: "Hebben jullie ervaring met Haagse bedrijven?",
+    a: `Zeker. We bouwden onder meer de nieuwe website voor ${caseEykelenboom.client} in ${caseEykelenboom.location}, met een lokale SEO-structuur per dienst en werkgebied. Het resultaat: van ${caseEykelenboom.stat.from} naar ${caseEykelenboom.stat.to} aanvragen per maand sinds livegang.`,
+    link: { label: "Bekijk de case", href: "/cases/hovenier-eykelenboom" },
+  },
+  {
+    // bron: bestaande vraag (homepage-blueprint-v1)
+    q: "Wat maakt een Brandlift-website anders?",
+    a: "We kijken verder dan mooi design. Elke pagina is gebouwd op strategie, vindbaarheid en conversie, zodat je website meer aanvragen ondersteunt in plaats van alleen goed oogt.",
+  },
+  {
+    // bron: ARCHITECTUUR besluit 7 (groei-analyse: website en Google-profiel bekeken, grootste lekken, samen doorgelopen in 30 minuten, gratis). Geen levertermijn (F1 open).
+    q: "Hoe start een traject?",
+    a: "Met een gratis groei-analyse. We bekijken je website en je Google-profiel, en lopen de grootste lekken samen met je door in een gesprek van 30 minuten. Geen salespitch. Wil je liever eerst even praten, dan plan je een groeigesprek.",
+  },
+] as const;
