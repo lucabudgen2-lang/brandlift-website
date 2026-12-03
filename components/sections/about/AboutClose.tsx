@@ -136,7 +136,7 @@ export function AboutFaq() {
           />
           <Reveal delay={0.15}>
             <p className="mt-6 max-w-sm text-base leading-relaxed text-g600">
-              Staat je vraag er niet bij? Stel hem in het groeigesprek - of mail gerust.
+              Staat je vraag er niet bij? Stel hem in het groeigesprek, of mail gerust.
             </p>
           </Reveal>
         </div>

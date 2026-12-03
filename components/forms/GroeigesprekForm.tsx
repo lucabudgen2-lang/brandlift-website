@@ -113,7 +113,7 @@ export function GroeigesprekForm({
         <div className="mx-auto grid h-12 w-12 place-items-center chamf-sm bg-blue text-xl text-white">
           ✓
         </div>
-        <h3 className={`mt-5 text-2xl font-bold ${light ? "text-ink" : "text-paper"}`}>{aanbod?.bedanktKop ?? "Bedankt - hij staat binnen."}</h3>
+        <h3 className={`mt-5 text-2xl font-bold ${light ? "text-ink" : "text-paper"}`}>{aanbod?.bedanktKop ?? "Bedankt, hij staat binnen."}</h3>
         <p className={`mx-auto mt-3 max-w-sm text-sm leading-relaxed ${light ? "text-g600" : "text-g500"}`}>
           {aanbod?.bedanktTekst ??
             "We nemen binnen één werkdag contact op om je gratis groeigesprek in te plannen. Geen salespitch, dat beloven we."}

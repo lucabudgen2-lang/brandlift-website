@@ -11,7 +11,7 @@
 
 import type {
   AanbodData, Beeld, BewijsData, FaqData, HeroData, Kop, Kruimel, MetaData, MinDrie, MinTwee,
-  PrijsData, ReviewsData, SlotData, VerwantData, WerkwijzeData,
+  PrijsData, ReviewsData, SlotData, VerwantData, VestigingData, WerkwijzeData,
 } from "@/lib/sjablonen/types";
 
 /* ── De signatuursectie: zo zoekt jouw klant ──
@@ -69,6 +69,8 @@ export type BrancheData = {
   verwant?: VerwantData;
   aanbod: AanbodData;
   slot: SlotData;
+  /** Optioneel: eigen kop en tekst voor de band Vestiging en werkgebied. */
+  vestiging?: VestigingData;
 };
 
 export type { Kop, MinDrie };

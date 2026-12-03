@@ -51,8 +51,9 @@ export const gevelEnRestauratie: BrancheData = {
     intro:
       "Een website laten maken voor je gevel- of restauratiebedrijf vraagt om uitleg. Je vak heeft woorden die je klant niet altijd kent, en je specialisme wordt pas gevonden als het ergens staat. Daarom bouwen we een site die je technieken een voor een uitlegt, in de woorden van je klant, met je eigen foto's als bewijs.",
     voordelen: ["Een pagina per techniek", "Je eigen projectfoto's", "Profiel en site die hetzelfde zeggen"],
-    // eigen projectfoto van Van Esch die CASE toont (DATA skyline r78: "Een gevel uit 1674 in Oirschot"); hier zonder bijschrift
-    beeld: { src: "/images/cases/vanesch/foto-oirschot-1674.jpg", positie: "50% 35%" },
+    // eigen projectfoto van Van Esch die CASE toont (DATA skyline r75: "De duiventoren bij het Groot Duijfhuis in
+    // Liempde, na het voegwerk"); hier zonder bijschrift. Gekozen omdat er geen tekst of getal op staat.
+    beeld: { src: "/images/cases/vanesch/foto-duiventoren.jpg", positie: "50% 40%" },
   },
 
   /* ZO ZOEKT JOUW KLANT
@@ -105,13 +106,14 @@ export const gevelEnRestauratie: BrancheData = {
     intro:
       "Rudy van Esch werd gevonden op gevelrestauratie, maar niet op zijn specialisme. Zijn oude site was in de loop der jaren gegroeid tot veel dunne pagina's, en zijn Google-profiel noemde geen enkele dienst. Dit is wat we anders deden, en wat we voor elk gevelbedrijf zo bouwen.",
     beeld: {
-      // bron: CASE r715 (zelfde schermbeeld en alt)
-      src: "/images/cases/vanesch/site-home-lang.jpg",
-      alt: "De volledige homepage van R. van Esch Gevelrestauratie op desktop",
-      breedte: 1100,
-      hoogte: 11832,
+      // bron: DATA eigenElementen ("De voor/na-schuif" op de scheurherstelpagina), CASE toont site-voorna.jpg.
+      // Uitsnede zonder kopbalk, bijschrift en belknop: geen telefoonnummer, jaartal, garantie of reviewscore.
+      src: "/images/cases/vanesch/site-voorna-schuif.jpg",
+      alt: "De pagina over scheurherstel op de website van R. van Esch Gevelrestauratie, met de kop en een voor-en-naschuif",
+      breedte: 1440,
+      hoogte: 662,
       domein: "vaneschgevelrestauratie.nl",
-      bijschrift: "vaneschgevelrestauratie.nl, gebouwd door Brandlift. Beweeg over het scherm om door de homepage te scrollen.",
+      bijschrift: "De pagina over scheurherstel op vaneschgevelrestauratie.nl, gebouwd door Brandlift. Met de schuif zie je de gevel voor en na het herstel.",
     },
     punten: [
       {
@@ -151,11 +153,12 @@ export const gevelEnRestauratie: BrancheData = {
     klant: "R. van Esch Gevelrestauratie",
     domein: "vaneschgevelrestauratie.nl",
     beeld: {
-      // bron: CASE r135 (zelfde schermbeeld en alt)
-      src: "/images/cases/vanesch/site-home.jpg",
-      alt: "De homepage van R. van Esch Gevelrestauratie op desktop, met de kop Onzichtbaar restaureren",
+      // bron: DATA eigenElementen ("De kaart van zijn werk"), CASE toont site-kaart.jpg. Uitsnede zonder kopbalk en
+      // belknop: geen telefoonnummer, jaartal, garantie of reviewscore.
+      src: "/images/cases/vanesch/site-kaart-schoon.jpg",
+      alt: "De kaart op de projectenpagina van R. van Esch Gevelrestauratie, met een stip voor elke plaats waar Rudy een project deed",
       breedte: 1440,
-      hoogte: 900,
+      hoogte: 676,
     },
     // bron: CASE r114 (chips), DATA profielStats r213; geen resultaten
     feiten: [
@@ -278,13 +281,21 @@ export const gevelEnRestauratie: BrancheData = {
       {
         // bron: DATA kort r42 (Liempde, Noord-Brabant); VAK r120-123; SITE r19-21
         q: "Werken jullie ook voor gevelbedrijven buiten Den Haag?",
-        a: "Ja. We zitten in Den Haag en werken door heel Nederland, en de samenwerking verloopt grotendeels online. Van Esch werkt bijvoorbeeld vanuit Liempde, in Noord-Brabant. Je site bouwen we rond jouw eigen werkgebied, zodat je gevonden wordt in de plaatsen waar je echt aan gevels werkt, en niet in een regio waar je nooit komt.",
+        a: "Ja. We zitten in Den Haag en werken door heel Nederland, en de samenwerking verloopt grotendeels online. Van Esch werkt bijvoorbeeld vanuit Liempde, in Noord-Brabant. Je site bouwen we rond jouw eigen werkgebied, zodat je gevonden wordt in de plaatsen waar je echt aan gevels werkt.",
       },
     ],
   },
 
   // bron: lib/sjablonen/aanbod.ts; Eykelenboom-regel bij de knop (ARCH besluit 7, paginas.json secties "Eykelenboom-regel bij de knop")
   aanbod: { ...AANBOD_GROEI_ANALYSE, toonEykelenboom: true },
+
+  // Band Vestiging en werkgebied, eigen zin. bron: lib/site.ts aboutFaqs "Waar zit Brandlift?" (kantoor in Den Haag,
+  // heel Nederland); DATA kort (Liempde), fases livegang ("Twee calls, een testversie, live op 18 november")
+  vestiging: {
+    kop: "Vanuit Den Haag, voor gevelbedrijven in het hele land",
+    tekst:
+      "Ons kantoor staat in Den Haag, en we bouwen voor gevel- en restauratiebedrijven in heel Nederland. Met Rudy van Esch in Liempde liep het via twee calls en een besloten testversie.",
+  },
 
   slot: {
     eyebrow: "Gratis groei-analyse",

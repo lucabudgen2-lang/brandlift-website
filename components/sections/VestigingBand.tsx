@@ -10,6 +10,15 @@ import { site } from "@/lib/site";
    Eén vestiging, met naam, adres en telefoon letterlijk uit lib/site.ts,
    dus gelijk aan het Google-profiel. Geen kaart: de Maps-embed staat op de
    homepage. De tekst (met hooguit één bodylink) geeft de pagina zelf mee. */
+/* Standaardtekst voor de dienst- en branchepagina's. bron: lib/site.ts
+   aboutFaqs "Waar zit Brandlift?". Een datafile kan hem vervangen via het
+   veld `vestiging` (lib/sjablonen/types.ts VestigingData). */
+export const VESTIGING_STANDAARD = {
+  kop: "Vanuit Den Haag, voor heel Nederland",
+  tekst:
+    "Ons kantoor staat in Den Haag, maar we bouwen voor bedrijven door heel Nederland. De meeste samenwerking verloopt online, dus afstand speelt zelden een rol.",
+} as const;
+
 export function VestigingBand({ eyebrow, kop, children }: { eyebrow: string; kop: string; children: ReactNode }) {
   return (
     <section className="relative bg-g100 py-16 text-ink md:py-20">

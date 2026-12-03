@@ -98,7 +98,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Rotterdam - meer aanvragen",
     metaDescription:
-      "Website laten maken in Rotterdam? Strategische sites met lokale SEO en conversie voor Rotterdamse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Rotterdam? Strategische sites met lokale SEO en conversie voor Rotterdamse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Rotterdam · Rijnmond",
     h1: "Website laten maken in Rotterdam",
     intro:
@@ -107,7 +107,7 @@ export const cities: Record<string, CityData> = {
       "Vanuit Den Haag, 25 minuten van de Coolsingel",
       "Lokale SEO inbegrepen",
       "Reactie binnen 1 werkdag",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "aanpak", "bewijs", "werkgebied", "meerwerk", "kosten", "lokaal"],
     waarom: {
@@ -260,7 +260,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Eindhoven - meer aanvragen",
     metaDescription:
-      "Website laten maken in Eindhoven? Strategische sites met lokale SEO en conversie voor Eindhovense bedrijven in de Brainport-regio. Vanaf 1.500 euro.",
+      "Website laten maken in Eindhoven? Strategische sites met lokale SEO en conversie voor Eindhovense bedrijven in de Brainport-regio. Vanaf €1.500.",
     heroEyebrow: "Eindhoven · Brainport",
     h1: "Website laten maken in Eindhoven",
     intro:
@@ -269,7 +269,7 @@ export const cities: Record<string, CityData> = {
       "Actief in de Brainport-regio",
       "Ook in het Engels",
       "Lokale SEO inbegrepen",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "bewijs", "aanpak", "lokaal", "meerwerk", "werkgebied", "kosten"],
     waarom: {
@@ -381,7 +381,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het en waar hangt dat vanaf?",
-        a: "Een website begint bij 1.500 euro. Wat jij betaalt hangt vooral af van het aantal diensten en gebieden dat je wilt afdekken en of er een Engelse versie bij komt. Je krijgt een vaste prijs voordat we starten.",
+        a: "Een website begint bij €1.500. Wat jij betaalt hangt vooral af van het aantal diensten en gebieden dat je wilt afdekken en of er een Engelse versie bij komt. Je krijgt een vaste prijs voordat we starten.",
         link: costGuideLink,
       },
       {
@@ -402,7 +402,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Utrecht - meer aanvragen",
     metaDescription:
-      "Website laten maken in Utrecht? Strategische sites met lokale SEO en conversie voor Utrechtse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Utrecht? Strategische sites met lokale SEO en conversie voor Utrechtse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Utrecht · Midden-Nederland",
     h1: "Website laten maken in Utrecht",
     intro:
@@ -411,7 +411,7 @@ export const cities: Record<string, CityData> = {
       "Actief in Midden-Nederland",
       "Lokale SEO inbegrepen",
       "Reactie binnen 1 werkdag",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "aanpak", "lokaal", "bewijs", "werkgebied", "meerwerk", "kosten"],
     waarom: {
@@ -534,7 +534,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het?",
-        a: "Vanaf 1.500 euro voor een eenvoudige site. Wil je per wijk of per type klus aparte pagina's, dan loopt dat op omdat er meer geschreven en gebouwd moet worden. Je krijgt vooraf een vaste prijs.",
+        a: "Vanaf €1.500 voor een eenvoudige site. Wil je per wijk of per type klus aparte pagina's, dan loopt dat op omdat er meer geschreven en gebouwd moet worden. Je krijgt vooraf een vaste prijs.",
         link: costGuideLink,
       },
       {
@@ -555,7 +555,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Amsterdam - meer aanvragen",
     metaDescription:
-      "Website laten maken in Amsterdam? Strategische sites met lokale SEO en conversie voor Amsterdamse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Amsterdam? Strategische sites met lokale SEO en conversie voor Amsterdamse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Amsterdam · Noord-Holland",
     h1: "Website laten maken in Amsterdam",
     intro:
@@ -564,7 +564,7 @@ export const cities: Record<string, CityData> = {
       "Actief in de hoofdstad",
       "Ook in het Engels",
       "Lokale SEO inbegrepen",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "lokaal", "aanpak", "bewijs", "meerwerk", "kosten", "werkgebied"],
     waarom: {
@@ -676,7 +676,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het, en rekenen jullie meer voor Amsterdam?",
-        a: "Nee. Een website begint bij 1.500 euro, ongeacht waar je zit. Wat de prijs bepaalt is de omvang: aantal diensten, aantal gebieden en of er een tweede taal bij komt.",
+        a: "Nee. Een website begint bij €1.500, ongeacht waar je zit. Wat de prijs bepaalt is de omvang: aantal diensten, aantal gebieden en of er een tweede taal bij komt.",
         link: costGuideLink,
       },
       {
@@ -697,7 +697,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Delft - meer aanvragen",
     metaDescription:
-      "Website laten maken in Delft? Strategische sites met lokale SEO en conversie voor Delftse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Delft? Strategische sites met lokale SEO en conversie voor Delftse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Delft · om de hoek",
     h1: "Website laten maken in Delft",
     intro:
@@ -706,7 +706,7 @@ export const cities: Record<string, CityData> = {
       "10 minuten van de binnenstad",
       "Lokale SEO inbegrepen",
       "Reactie binnen 1 werkdag",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "aanpak", "werkgebied", "bewijs", "lokaal", "meerwerk", "kosten"],
     waarom: {
@@ -832,7 +832,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het?",
-        a: "Vanaf 1.500 euro. Voor veel Delftse bedrijven is een compacte site met een sterke lokale basis genoeg, wat de investering beperkt houdt. Je krijgt vooraf een vaste prijs.",
+        a: "Vanaf €1.500. Voor veel Delftse bedrijven is een compacte site met een sterke lokale basis genoeg, wat de investering beperkt houdt. Je krijgt vooraf een vaste prijs.",
         link: costGuideLink,
       },
     ],

@@ -18,8 +18,8 @@
                (hosting en onderhoud: de plek waar de site draait,
                beveiliging, updates en kleine aanpassingen; losse diensten,
                per maand opzegbaar, apart van de bouwprijs; de site is na
-               betaling van jou) en r199 (marktbedrag €30 tot €100 per maand
-               voor beheerde hosting, één aanbieder in de zoekresultaten)
+               betaling van jou). Het marktbedrag uit r199 staat bewust niet
+               op deze pagina.
    - VOORW     app/algemene-voorwaarden/page.tsx r101 (losse diensten, niet
                automatisch, geen verplichte doorloop)
    - WERKWIJZE app/werkwijze/page.tsx (fase 4 r80: laatste controle, domein en
@@ -33,10 +33,11 @@
                en maandkosten bewust gescheiden)
    - CONVERSIE app/diensten/conversie-optimalisatie/page.tsx aanpak "Snelheid
                en mobiel"
-   - CASE      app/cases/van-esch-gevelrestauratie/page.tsx r840-848
-               (domein en e-mail bleven, live op 18 november) en
-               lib/cases/vanesch.ts (opleveringen "Development en hosting",
-               "Overstap en livegang"; samenwerkingStats)
+   - CASE      app/cases/van-esch-gevelrestauratie/page.tsx r785
+               (LighthouseRingen) en lib/cases/vanesch.ts (lighthouse,
+               gemeten 24 november 2026 op de live homepage; pijlers "Licht
+               en snel"). Alleen wat openbaar op de casepagina staat: geen
+               bewering over onderhoud of een abonnement bij deze klant.
    - GOOGLE    developers.google.com/search/docs/appearance/core-web-vitals
                ("We highly recommend site owners achieve good Core Web
                Vitals for success with Search")
@@ -81,8 +82,6 @@ export const websiteOnderhoud: DienstData = {
       "Je zit er niet aan vast. Hosting en onderhoud zijn losse keuzes die je maakt als je ze wilt, en de site is na betaling van jou. Wil je hem na de livegang liever zelf bijhouden, dan is dat ook goed.",
       // bron: WERKWIJZE belofte r108-114 (één vast aanspreekpunt, antwoord in gewone taal)
       "Kies je wel voor onderhoud, dan heb je voor alles wat daarna komt één aanspreekpunt. Je wordt niet doorgeschoven naar iemand die je site niet kent, en je krijgt antwoord in gewone taal.",
-      // bron: lib/site.ts aboutPage.practical (Den Haag, heel Nederland, meeste samenwerking online)
-      "We werken vanuit Den Haag voor bedrijven in heel Nederland. Een wijziging regel je online, dus waar je zit maakt niet uit.",
     ],
     voorWie: {
       kop: "Dit past bij je als",
@@ -122,32 +121,30 @@ export const websiteOnderhoud: DienstData = {
     },
   },
 
-  // bron: vanesch.ts opleveringen ("Development en hosting", "Overstap en livegang"); CASE r845 (live op
-  // 18 november); samenwerkingStats (58 opmerkingen
-  // verwerkt, 20 pagina's afgevinkt); citaat: lib/site.ts reviews.items Rudy van Esch (woordelijk fragment).
-  // Geen partij genoemd, geen prijzen, telefoons of resultaten. Anker: PAGINAS interne_links_uit[1].
+  // Bewijs = wat openbaar op de casepagina staat over snelheid en opbouw (CASE r785 LighthouseRingen;
+  // vanesch.ts lighthouse: gemeten 24 november 2026 op de live homepage, desktop snelheid 99, mobiel 92 met
+  // gesimuleerde trage 4G; pijlers "Licht en snel": statische pagina's vanaf een wereldwijd netwerk, foto's per
+  // schermformaat; "Twintig pagina's, elk met één onderwerp"). Bewust GEEN bewering dat Van Esch onderhoud of
+  // een abonnement bij ons heeft. Beeld: uitsnede van de scheurherstelpagina (site-voorna.jpg, ook op de
+  // casepagina) zonder kopbalk, bijschrift en belknop. Anker: PAGINAS interne_links_uit[1].
   bewijs: {
     eyebrow: "Uit eigen werk",
-    kop: ["Van Esch Gevelrestauratie:", "van bouw tot livegang in één hand."],
+    kop: ["Van Esch Gevelrestauratie:", "snel gebouwd, en gemeten."],
     tekst:
-      "Voor Rudy van Esch verzorgden we de bouw, de overstap en de livegang van zijn nieuwe site. Op 18 november ging hij live.",
+      "Een snelle site begint bij de bouw; onderhoud houdt hem daarna zo. Hoe zo'n snelle opbouw eruitziet, laat de site van Rudy van Esch zien: statische pagina's, direct vanaf een wereldwijd netwerk, met foto's per schermformaat. Op 24 november maten we zijn live homepage.",
     klant: "R. van Esch Gevelrestauratie",
     domein: "vaneschgevelrestauratie.nl",
     beeld: {
-      src: "/images/cases/vanesch/site-projecten.jpg",
-      alt: "Projectenpagina van de website van R. van Esch Gevelrestauratie",
+      src: "/images/cases/vanesch/site-voorna-schuif.jpg",
+      alt: "De pagina over scheurherstel op de website van R. van Esch Gevelrestauratie, met de kop en een voor-en-naschuif",
       breedte: 1440,
-      hoogte: 900,
+      hoogte: 662,
     },
     feiten: [
-      { waarde: "58", label: "opmerkingen van Rudy verwerkt op de testversie" },
-      { waarde: "20", label: "pagina's door Rudy afgevinkt voor de livegang" },
+      { waarde: "99", label: "snelheidsscore op desktop, gemeten met Lighthouse" },
+      { waarde: "92", label: "snelheidsscore op mobiel, met een gesimuleerde trage 4G-verbinding" },
+      { waarde: "20", label: "pagina's, elk met één onderwerp" },
     ],
-    citaat: {
-      tekst: "Ook nadat de website klaar is, wordt er goed naar de feedback geluisterd zodat je 100% tevreden bent.",
-      naam: "Rudy van Esch",
-      rol: "R. van Esch Gevelrestauratie, Liempde",
-    },
     link: { label: "Livegang van een gevelrestauratiesite", href: "/cases/van-esch-gevelrestauratie" },
   },
 
@@ -206,7 +203,7 @@ export const websiteOnderhoud: DienstData = {
       kop: "In het onderhoud",
       punten: ["De plek waar je site draait", "Beveiliging en updates", "Kleine aanpassingen", "Eén aanspreekpunt"],
     },
-    noot: "Dit is een indicatie. Je weet vooraf wat het kost en wat je krijgt.",
+    noot: "Dit is een indicatie. Het maandbedrag staat vast voordat je begint.",
   },
 
   // bron: lib/site.ts reviews.items[6] Muznah Abrar ("Na jaren nauwelijks iets aan onze website te hebben gedaan")
@@ -216,10 +213,9 @@ export const websiteOnderhoud: DienstData = {
     kop: "Vragen over website onderhoud.",
     vragen: [
       {
-        // bron: GBP (klein maandabonnement); BOUW r161-162; GIDS r199 (marktbedrag €30 tot €100, één aanbieder)
-        // en r162 (per maand opzegbaar, site is van jou)
+        // bron: GBP (klein maandabonnement); BOUW r161-162; GIDS r162 (per maand opzegbaar, site is van jou)
         q: "Wat kost website onderhoud en hosting per maand?",
-        a: "Een klein maandbedrag, los van de bouwprijs. Wat het voor jouw site wordt, hoor je vooraf, zodat je precies weet waar je aan toe bent. Ter vergelijking: in de zoekresultaten die wij bekeken, noemt een aanbieder €30 tot €100 per maand voor beheerde hosting. Bij ons is het per maand opzegbaar, en de site blijft van jou.",
+        a: "Een klein maandbedrag, los van de bouwprijs. Wat het voor jouw site wordt, hoor je vooraf, zodat je precies weet waar je aan toe bent. Het is per maand opzegbaar, en de site blijft van jou.",
       },
       {
         // bron: WERKWIJZE faq r166-167 (CMS waar zinvol; teksten, foto's en projecten zelf; bij de oplevering

@@ -42,7 +42,7 @@ const oorzaken = [
   {
     nr: "01",
     title: "Eén pagina voor een stad met acht gezichten",
-    body: "De meeste Haagse sites hebben één pagina waarop 'Den Haag' staat. Iemand die zoekt vanuit Loosduinen of Ypenburg krijgt daardoor een bedrijf te zien dat overal en nergens zit - en klikt door naar de concurrent die wel in de buurt lijkt te zitten.",
+    body: "De meeste Haagse sites hebben één pagina waarop 'Den Haag' staat. Iemand die zoekt vanuit Loosduinen of Ypenburg krijgt daardoor een bedrijf te zien dat overal en nergens zit, en klikt door naar de concurrent die wel in de buurt lijkt te zitten.",
     gevolg: "Je valt buiten de lokale resultaten",
   },
   {
@@ -75,7 +75,7 @@ const aanpak = [
   {
     icon: "pin",
     title: "Google Bedrijfsprofiel als volwaardig kanaal",
-    body: "Diensten, servicegebied, foto's, openingstijden en reacties op reviews. Voor lokale zoekopdrachten is je profiel vaak belangrijker dan je homepage - wij behandelen het ook zo.",
+    body: "Diensten, servicegebied, foto's, openingstijden en reacties op reviews. Voor lokale zoekopdrachten is je profiel vaak belangrijker dan je homepage, wij behandelen het ook zo.",
   },
   {
     icon: "code",
@@ -111,11 +111,11 @@ const seoCheck = {
 const faqs = [
   {
     q: "Wat kost SEO in Den Haag?",
-    a: "Een lokale SEO-basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je doorlopend werken aan je vindbaarheid, dan kan dat met een maandelijks retainer waarvan we de omvang afstemmen op je markt en je ambitie. In het groeigesprek hoor je meteen wat in jouw geval zinvol is - en wanneer het dat niet is.",
+    a: "Een lokale SEO-basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je doorlopend werken aan je vindbaarheid, dan kan dat met een maandelijks retainer waarvan we de omvang afstemmen op je markt en je ambitie. In het groeigesprek hoor je meteen wat in jouw geval zinvol is, en wanneer het dat niet is.",
   },
   {
     q: "Hoe lang duurt het voordat ik resultaat zie in Den Haag?",
-    a: "Lokale SEO is geen knop die je omzet. Aanpassingen aan je Google Bedrijfsprofiel kunnen relatief snel zichtbaar worden, terwijl nieuwe dienst- en gebiedspagina's tijd nodig hebben om opgepikt te worden. We beloven geen termijn en geen positie - wie dat wel doet, verkoopt je iets wat hij niet in de hand heeft.",
+    a: "Lokale SEO is geen knop die je omzet. Aanpassingen aan je Google Bedrijfsprofiel kunnen relatief snel zichtbaar worden, terwijl nieuwe dienst- en gebiedspagina's tijd nodig hebben om opgepikt te worden. We beloven geen termijn en geen positie: wie dat wel doet, verkoopt je iets wat hij niet in de hand heeft.",
   },
   {
     q: "Moet ik een nieuwe website hebben om met SEO te beginnen?",
@@ -123,7 +123,7 @@ const faqs = [
   },
   {
     q: "Werken jullie alleen in Den Haag?",
-    a: "We zitten in Den Haag en kennen de stad het best, maar we werken door heel Nederland - onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. De aanpak is overal hetzelfde; alleen de markt eromheen verschilt.",
+    a: "We zitten in Den Haag en kennen de stad het best, maar we werken door heel Nederland, onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. De aanpak is overal hetzelfde; alleen de markt eromheen verschilt.",
   },
   {
     q: "Kunnen jullie mij een plek nummer 1 in Google garanderen?",
@@ -131,7 +131,7 @@ const faqs = [
   },
   {
     q: "Wat is het verschil tussen jullie en een SEO-bureau met maandrapportages?",
-    a: "Een rapportage is geen resultaat. Wij sturen op wat je bedrijf ervan merkt - telefoontjes, offerteaanvragen en formulieren - en niet op een lijst met posities die goed oogt maar niets oplevert. Je hoort van ons wat we hebben gedaan en waarom, in gewone taal.",
+    a: "Een rapportage is geen resultaat. Wij sturen op wat je bedrijf ervan merkt: telefoontjes, offerteaanvragen en formulieren. Niet op een lijst met posities die goed oogt maar niets oplevert. Je hoort van ons wat we hebben gedaan en waarom, in gewone taal.",
   },
   {
     q: "Werken jullie ook voor bedrijven buiten de vakbranche?",
@@ -233,7 +233,7 @@ export default function Page() {
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
                   Je website staat er al. Je levert goed werk. En toch bellen de Haagse klanten de
                   buurman. Wij zorgen dat je gevonden wordt op de klus die je wilt, in de wijken waar je
-                  werkt - en sturen op aanvragen, niet op een rapport met groene vinkjes.
+                  werkt, en sturen op aanvragen, niet op een rapport met groene vinkjes.
                 </p>
               </Reveal>
               <Reveal delay={0.2}>
@@ -463,7 +463,7 @@ export default function Page() {
             />
             <Reveal delay={0.12}>
               <p className="mt-6 text-lg leading-relaxed text-g300">
-                Op de volgorde van Google heb je geen knop. Op deze vier dingen wel - en in de praktijk
+                Op de volgorde van Google heb je geen knop. Op deze vier dingen wel, en in de praktijk
                 is dit waar lokale posities vandaan komen.
               </p>
             </Reveal>
@@ -569,7 +569,7 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.24}>
               <p className="mt-5 max-w-xl text-sm leading-relaxed text-g600">
-                Dit resultaat komt uit het complete traject - branding, website én lokale SEO samen.
+                Dit resultaat komt uit het complete traject: branding, website én lokale SEO samen.
                 Het is niet toe te schrijven aan SEO alleen, en we doen ook niet alsof.
               </p>
             </Reveal>
@@ -629,7 +629,7 @@ export default function Page() {
             <Reveal delay={0.12}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
                 Veel Haagse bedrijven werken niet alleen binnen de gemeentegrens. Rijswijk, Voorburg,
-                Leidschendam, Wassenaar en Delft horen er in de praktijk gewoon bij - en die gebieden
+                Leidschendam, Wassenaar en Delft horen er in de praktijk gewoon bij, en die gebieden
                 nemen we mee in je vindbaarheid als je er ook echt komt.
               </p>
             </Reveal>
@@ -673,7 +673,7 @@ export default function Page() {
                 ))}
               </div>
               <p className="mt-6 border-t border-[var(--color-line)] pt-5 text-sm leading-relaxed text-g500">
-                Sta je hier niet tussen? Dat zegt niets - we werken in de hele stad. Deze lijst laat
+                Sta je hier niet tussen? Dat zegt niets: we werken in de hele stad. Deze lijst laat
                 vooral zien hoe fijnmazig lokale vindbaarheid in Den Haag werkt.
               </p>
             </div>

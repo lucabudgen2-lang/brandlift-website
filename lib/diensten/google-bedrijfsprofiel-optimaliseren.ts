@@ -58,7 +58,7 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
     kop: ["Het kaartblok kiest", "uit wat je profiel zegt."],
     // bron: seo-den-haag r35-38 ("ingevuld bij de oprichting en daarna nooit meer aangeraakt")
     inleiding:
-      "Je Google Bedrijfsprofiel laten optimaliseren betekent dat elk veld een reden krijgt, in plaats van wat er bij het aanmaken toevallig in kwam.",
+      "Je Google Bedrijfsprofiel laten optimaliseren betekent dat elk veld in je profiel een reden krijgt.",
     alineas: [
       // bron: C30 ref 01 (afstand vanaf de pin, relevantie, vertrouwen); GBP UITVOERING B8 (afstand meet vanaf de pin)
       "Google kiest de bedrijven in het kaartblok op drie dingen: hoe goed je profiel past bij de zoekopdracht, hoe dicht je zit bij wie zoekt, en hoeveel vertrouwen andere bronnen in je hebben. Aan de afstand verander je weinig, want Google meet die vanaf je adres. De andere twee kun je wel sturen, en daar begint ons werk.",
@@ -68,8 +68,6 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
       "Daarna komen je diensten erin: minstens twintig, elk met een korte beschrijving in dezelfde woorden als op je website. Elke dienst krijgt op je site een eigen pagina of een eigen kop, zodat profiel en site hetzelfde vertellen. Dat is ook de reden dat we een profiel nooit los van je website bekijken.",
       // bron: G9 (reviewvraag zonder beloning, die beschrijvingen oplevert); GBP UITVOERING (wekelijkse posts met een foto)
       "Vertrouwen groeit met reviews en met een profiel dat leeft. We helpen je om reviews te vragen zoals Google het toestaat: zonder beloning, en met een vraag waarop je klant vanzelf vertelt wat je deed. En we plaatsen berichten met een foto van je werk, zodat een klant ziet dat je bedrijf in beweging is.",
-      // bron: lib/site.ts aboutFaqs ("Ons kantoor staat in Den Haag ... De meeste samenwerking verloopt online")
-      "Ons kantoor staat in Den Haag, maar we richten profielen in voor bedrijven door heel Nederland. De samenwerking verloopt grotendeels online, dus waar je zit maakt voor dit werk niet uit.",
     ],
     voorWie: {
       kop: "Dit past bij jou als",
@@ -207,7 +205,7 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
       ],
     },
     // bron: lib/calculator.ts kop ("Altijd een INDICATIE")
-    noot: "Dit is een indicatie. De exacte prijs hoor je in een gesprek, voordat je ergens aan vastzit.",
+    noot: "Het inrichten zit in de bouwprijs. Kies je voor bijhouden, dan hoor je het maandbedrag voordat je ergens aan vastzit.",
   },
 
   // bron: lib/site.ts reviews (ons eigen profiel); startBij 3 = Rudy van Esch, die zijn profiel noemt
@@ -235,7 +233,7 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
       {
         // bron: lib/calculator.ts (Lokale SEO-basis met Google Bedrijfsprofiel inbegrepen); werkwijze r171 (doorlopende lokale SEO is een losse keuze)
         q: "Zit het inrichten van mijn profiel in een nieuwe website?",
-        a: "Ja. Bij elke website die we bouwen hoort de lokale SEO-basis, en daar valt je Google Bedrijfsprofiel onder: categorieën, diensten, omschrijving, foto's en kenmerken. Het bijhouden daarna, met berichten en nieuwe foto's, hoort bij doorlopende SEO. Dat is een losse keuze die je maakt als je hem wilt, en niet iets waar je na de livegang automatisch in rolt.",
+        a: "Ja. Bij elke website die we bouwen hoort de lokale SEO-basis, en daar valt je Google Bedrijfsprofiel onder: categorieën, diensten, omschrijving, foto's en kenmerken. Het bijhouden daarna, met berichten en nieuwe foto's, hoort bij doorlopende SEO. Dat is een losse keuze die je maakt als je hem wilt.",
       },
       {
         // bron: lokale-seo versus r58 ("Jij bent en blijft eigenaar van alles"); GBP UITVOERING (werken in het bestaande profiel)
@@ -253,8 +251,7 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
     items: [
       // anker: PAGINAS ("complete lokale SEO-aanpak"); bron zin: lokale-seo r19-25
       { titel: "Complete lokale SEO-aanpak", zin: "Het profiel, de pagina's per dienst, de techniek en de vermeldingen, als één geheel.", href: LOKALE_SEO },
-      // anker: PAGINAS; bron zin: CASE fase 3
-      { titel: "Bedrijfsprofiel en site van Eykelenboom", zin: "Hoe het profiel en de website van een Haagse hovenier elkaar spiegelen.", href: CASE },
+      // De case staat al als bewijs.link op deze pagina (anker "Bedrijfsprofiel en site van Eykelenboom"): één anker per doel.
     ],
   },
 
@@ -265,6 +262,6 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
     eyebrow: "Gratis groei-analyse",
     kop: ["Hoe staat jouw profiel", "er nu voor?"],
     tekst:
-      "Je profiel is vaak de eerste plek waar een klant je ziet. In een gratis gesprek van 30 minuten hoor je waar de grootste lekken zitten.",
+      "Je profiel is vaak de eerste plek waar een klant je ziet. In de gratis groei-analyse bekijken we het, samen met je website, en hoor je waar aanvragen nu blijven liggen.",
   },
 };

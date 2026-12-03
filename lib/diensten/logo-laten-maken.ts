@@ -62,18 +62,16 @@ export const logoLatenMaken: DienstData = {
     kop: ["Een logo dat je vak draagt,", "op elk formaat."],
     // bron: BRAND probleem 01 ("Het werkt niet tegen je, maar het werkt ook nergens voor je")
     inleiding:
-      "Een logo dat ooit snel is gemaakt, werkt niet tegen je, maar het werkt ook nergens voor je.",
+      "Een ontworpen logo werkt voor je: het draagt je vak uit en houdt overal dezelfde vorm.",
     alineas: [
       // bron: BRAND probleem 01 (busje anders dan offerte, niet leesbaar op een telefoon)
       "Vaak zie je het pas als je bus, je offerte en je website naast elkaar ziet. Op het busje ziet het er anders uit dan op de offerte, en op een telefoon is de naam niet meer te lezen. Los valt dat niet op, maar een klant onthoudt je er minder door. Een ontworpen logo houdt overal dezelfde vorm, van de zijkant van een bus tot een klein telefoonscherm.",
-      // bron: BRAND r72 (merkstrategie: "waarom een klant voor jou kiest"), r76; VANESCH r66 (logo uit 2016 ontleed)
-      "We beginnen bij de vraag waarom een klant voor jou kiest, want daar volgt elke ontwerpkeuze uit. Een hovenier die op vakmanschap wint, vraagt om een ander logo dan een bedrijf dat op snelheid wint. Heb je al een logo dat goed is, dan bouwen we daaromheen. Bij een gevelrestaurateur hebben we zijn logo uit 2016 ontleed en gemeten, in plaats van het te vervangen.",
+      // bron: BRAND r72 (merkstrategie, positionering), r76; VANESCH r66 ("Het logo uit 2016 ontleed, gemeten en vastgelegd")
+      "We beginnen bij je positionering, want daar volgt elke ontwerpkeuze uit. Een hovenier die op vakmanschap wint, vraagt om een ander logo dan een bedrijf dat op snelheid wint. Heb je al een logo dat goed is, dan bouwen we daaromheen. Bij een gevelrestaurateur hebben we zijn bestaande logo uit 2016 ontleed, gemeten en vastgelegd.",
       // bron: BRAND FAQ "Krijg ik de bestanden" (druk, web, bedrijfswagen; eigenaar); GIORGI r551 (vier kleurvarianten op merkboek-05)
       "Een logo bestaat bij ons niet uit één bestand. Je krijgt de varianten die je nodig hebt, zoals een versie in kleur en een witte versie voor een donkere achtergrond, want een bus, een offerte en een telefoonscherm vragen elk iets anders. Het logo is van jou, dus je kunt er later altijd zelf mee verder.",
       // bron: BRAND FAQ "Doen jullie ook alleen een logo?" (letterlijk: "Dat kan, maar we raden het zelden aan"), probleem 04 ("Het merk stopt bij het logo")
       "Met alleen een nieuw logo ben je er zelden, want zonder vast kleurpalet, vaste letters en afspraken over het gebruik blijft je bedrijf overal net iets anders ogen. Meestal groeit het dus uit tot een complete huisstijl, met een merkgids waarin staat hoe je het logo gebruikt.",
-      // bron: WERK r175
-      "We zitten in Den Haag en werken voor bedrijven door heel Nederland. Het meeste doen we online, en een gesprek op locatie kan als dat zinvol is, zeker als we willen zien waar je logo straks op komt te staan.",
     ],
     voorWie: {
       kop: "Dit past bij jou als",
@@ -114,12 +112,14 @@ export const logoLatenMaken: DienstData = {
     },
   },
 
-  // bron: EYK r406-425 (rebrand vóór de eerste pagina; Gloock en Inter Tight; bus, werkshirt, pet, visitekaartje), r50-56 (34 pagina's); citaat letterlijk uit lib/site.ts reviews.items[0]
+  // bron: EYK r406-425 (rebrand vóór de eerste pagina; Gloock en Inter Tight; "Doorgevoerd tot op de bus, het
+  // werkshirt, de pet en het visitekaartje": de woorden van de case, dus geen bewering dat het logo nu echt op de
+  // bus staat), r50-56 (34 pagina's); citaat letterlijk uit lib/site.ts reviews.items[0]
   bewijs: {
     eyebrow: "Uit eigen werk",
-    kop: ["Hovenier Eykelenboom:", "een merk dat op de bus begint."],
+    kop: ["Hovenier Eykelenboom:", "eerst het merk, dan de site."],
     tekst:
-      "Voordat er één pagina werd ontworpen, kreeg Hovenier Eykelenboom uit Den Haag een nieuw merk: logo, kleuren en letters, met Gloock als karaktervolle kopletter en Inter Tight als nuchtere tekstletter. Het logo staat nu op de bus, het werkshirt, de pet en het visitekaartje, zodat het merk op de oprit hetzelfde zegt als online.",
+      "Voordat er één pagina werd ontworpen, kreeg Hovenier Eykelenboom uit Den Haag een nieuw merk: logo, kleuren en letters, met Gloock als karaktervolle kopletter en Inter Tight als nuchtere tekstletter. Het merk is doorgevoerd tot op de bus, het werkshirt, de pet en het visitekaartje, zodat het op de oprit hetzelfde zegt als online.",
     klant: "Hovenier Eykelenboom",
     domein: "hoveniereykelenboom.nl",
     beeld: {
@@ -129,7 +129,7 @@ export const logoLatenMaken: DienstData = {
       hoogte: 1024,
     },
     feiten: [
-      { waarde: "4", label: "merkdragers: bus, werkshirt, pet en visitekaartje" },
+      { waarde: "4", label: "merkdragers waarop het merk is doorgevoerd: bus, werkshirt, pet en visitekaartje" },
       { waarde: "2", label: "vaste letters: Gloock en Inter Tight" },
       { waarde: "34", label: "pagina's website in hetzelfde merk" },
     ],
@@ -146,13 +146,13 @@ export const logoLatenMaken: DienstData = {
   // bron: BRAND r72-86; EYK (mockups op bus en drukwerk); BRAND FAQ bestanden; GIORGI r553
   werkwijze: {
     eyebrow: "Werkwijze",
-    kop: ["Van waarom een klant kiest", "tot het laatste bestand."],
+    kop: ["Van je positie", "tot het laatste bestand."],
     intro: "Per stap zie je wat wij doen en wat we van jou nodig hebben. Het ontwerpwerk ligt bij ons, de keuzes maken we samen.",
     kolommen: { wij: "Wat wij doen", jij: "Wat we van jou nodig hebben" },
     stappen: [
       {
         titel: "Positie",
-        wij: "We bepalen waarom een klant voor jou kiest en hoe je dat uitdraagt. Daar volgt elke ontwerpkeuze uit.",
+        wij: "We zetten op papier wat jou onderscheidt en hoe je dat uitdraagt. Daar volgt elke ontwerpkeuze uit.",
         jij: "Vertellen wat je doet, voor wie, en wat je van je huidige logo vindt.",
       },
       {
@@ -180,7 +180,7 @@ export const logoLatenMaken: DienstData = {
     kop: ["Logo en website,", "in één project."],
     // bron: BRAND FAQ "Wat kost een huisstijl laten maken?" (letterlijk: onderdeel van een websiteproject vanaf 1.500 euro; afhankelijk van hoe ver je wilt gaan)
     intro:
-      "Branding doen we meestal als onderdeel van een websiteproject, dat begint vanaf 1.500 euro. Wat het logo daarin kost, hangt af van hoe ver je wilt gaan: alleen een logo en kleurpalet, of een compleet merk met merkgids.",
+      "Branding doen we meestal als onderdeel van een websiteproject, dat begint vanaf €1.500. Wat het logo daarin kost, hangt af van hoe ver je wilt gaan: alleen een logo en kleurpalet, of een compleet merk met merkgids.",
     bladTitel: "Indicatie",
     regels: [
       { soort: "calculator", type: "eenvoudig", toelichting: "Het logo komt erbij, afhankelijk van hoe ver je wilt gaan." },
@@ -191,7 +191,8 @@ export const logoLatenMaken: DienstData = {
         bedrag: "in overleg",
       },
     ],
-    noot: "Een indicatie. De exacte prijs hoor je in een gesprek, voordat je iets tekent.",
+    // bron: BRAND FAQ "Wat kost een huisstijl laten maken?" (hangt af van hoe ver je wilt gaan); app/voor-wie/vakbedrijven FAQ ("Je krijgt een vaste prijs voordat we beginnen")
+    noot: "Wat je logo kost, hangt af van hoe ver je wilt gaan. Je hoort het bedrag voordat we beginnen.",
   },
 
   // bron: lib/site.ts reviews; startBij 5 = Joackim Bovyn (website en volledige rebranding)
@@ -203,7 +204,7 @@ export const logoLatenMaken: DienstData = {
       {
         // bron: BRAND FAQ "Wat kost een huisstijl laten maken?"; F2 open, dus geen bedrag voor een los logo
         q: "Wat kost een logo laten ontwerpen?",
-        a: "Een vast bedrag voor een los logo noemen we hier niet, omdat het per merk verschilt. Meestal ontwerpen we het logo als onderdeel van een websiteproject, en dat begint vanaf 1.500 euro. Wat het logo daarin kost, hangt af van hoe ver je wilt gaan. In een gratis gesprek hoor je wat het in jouw geval kost, voordat je ergens aan vastzit.",
+        a: "Een vast bedrag voor een los logo noemen we hier niet, omdat het per merk verschilt. Meestal ontwerpen we het logo als onderdeel van een websiteproject, en dat begint vanaf €1.500. Wat het logo daarin kost, hangt af van hoe ver je wilt gaan. In een gratis gesprek hoor je wat het in jouw geval kost, voordat je ergens aan vastzit.",
       },
       {
         // bron: BRAND FAQ "Krijg ik de bestanden en ben ik eigenaar van mijn logo?"; GBP "Logo laten maken" ("Je krijgt alle bestanden")
@@ -230,18 +231,29 @@ export const logoLatenMaken: DienstData = {
     items: [
       // anker: PAGINAS ("branding voor je hele bedrijf"); bron zin: BRAND r70-96
       { titel: "Branding voor je hele bedrijf", zin: "Logo, kleur, letters, beeldtaal en een merkgids, doorgevoerd tot in je website.", href: BRANDING },
-      // anker: PAGINAS ("logo en merkgids van Eykelenboom"); bron zin: EYK r406-425
-      { titel: "Logo en merkgids van Eykelenboom", zin: "Hoe een Haagse hovenier een merk kreeg dat op de bus begint.", href: CASE },
+      // De case staat al als bewijs.link op deze pagina (anker "Logo en merkgids van Eykelenboom"): één anker per doel.
     ],
   },
 
   aanbod: { ...AANBOD_GROEI_ANALYSE, toonEykelenboom: true },
 
-  // bron: ARCHITECTUUR besluit 7; BOUWBRIEF regel 6
+  // Schema: plaats in title en H1 (afwijking A-1), dus areaServed Den Haag.
+  werkgebied: "Den Haag",
+
+  // Band Vestiging en werkgebied, eigen zin. bron: WERK r175 (grotendeels online, Den Haag, heel Nederland, op
+  // locatie als dat zinvol is)
+  vestiging: {
+    kop: "Vanuit Den Haag, en op locatie als dat helpt",
+    tekst:
+      "Ons kantoor staat in Den Haag, en we werken voor bedrijven door heel Nederland. Het meeste doen we online. Een gesprek op locatie kan als dat zinvol is, zeker als we willen zien waar je logo straks op komt te staan.",
+  },
+
+  // bron: ARCHITECTUUR besluit 7; BOUWBRIEF regel 6; lib/sjablonen/aanbod.ts (website, Google-profiel, waar
+  // aanvragen blijven liggen)
   slot: {
     eyebrow: "Gratis groei-analyse",
     kop: ["Werkt je logo", "al voor je?"],
     tekst:
-      "Een logo werkt het best als je ook gevonden wordt. In een gratis gesprek van 30 minuten hoor je waar de grootste lekken in je website en je Google-profiel zitten.",
+      "Een logo werkt het best als je ook gevonden wordt. Vraag de gratis groei-analyse aan: we bekijken je website en je Google-profiel, en je hoort waar aanvragen nu blijven liggen.",
   },
 };

@@ -66,8 +66,6 @@ export const technischeSeo: DienstData = {
       "Gestructureerde data is een stukje code op elke pagina dat Google in vaste velden vertelt wie je bent: je naam, je adres, je diensten, je werkgebied en je vragen met antwoorden. Een bezoeker ziet het niet, maar Google en AI-assistenten lezen het wel. Wij zorgen dat die gegevens precies gelijk zijn aan je Google Bedrijfsprofiel, want twee verschillende adressen kosten vertrouwen.",
       // bron: GBP dienst "Website vernieuwen" (doorverwijzing, niets kwijtraken); VANESCH pijlers ("Elk adres uit de oude sitemap stuurt door naar een nieuwe pagina"), eigenElementen (foutpagina)
       "Vernieuw je je website, dan gaat het vaak mis met de oude adressen. Een pagina die Google al kende verdwijnt, en wie via een oude link komt, belandt op een foutmelding. Wij geven elk oud adres een doorverwijzing naar de nieuwe pagina die erbij hoort, zodat je niets kwijtraakt van wat in Google al werkte.",
-      // bron: lib/site.ts aboutFaqs (kantoor in Den Haag, heel Nederland, grotendeels online)
-      "We werken vanuit Den Haag voor bedrijven door heel Nederland. Technisch werk doen we op afstand, dus je hoeft er niets voor te regelen behalve toegang.",
     ],
     voorWie: {
       kop: "Dit past bij jou als",
@@ -181,7 +179,7 @@ export const technischeSeo: DienstData = {
         "Alle teksten, door ons geschreven",
       ],
     },
-    noot: "Een indicatie. De exacte prijs hoor je in een gesprek, voordat je iets tekent.",
+    noot: "De techniek zit in de bouwprijs van elke website. Wat jouw site kost, hoor je voordat we beginnen.",
   },
 
   // bron: lib/site.ts reviews; startBij 13 = Josie Jackson (SEO, structuur van de website)
@@ -229,18 +227,24 @@ export const technischeSeo: DienstData = {
     items: [
       // anker: PAGINAS ("lokale SEO als geheel"); bron zin: lokale-seo r19-25
       { titel: "Lokale SEO als geheel", zin: "Hoe techniek, pagina's, je profiel en vermeldingen samen bepalen of je in je regio gevonden wordt.", href: LOKALE_SEO },
-      // anker: PAGINAS ("overstap van de Van Esch-site"); bron zin: VANESCH fases
-      { titel: "Overstap van de Van Esch-site", zin: "De hele case, van de oude sitemap tot de livegang.", href: CASE },
+      // De case staat al als bewijs.link op deze pagina (anker "Overstap van de Van Esch-site"): één anker per doel.
     ],
   },
 
   aanbod: { ...AANBOD_GROEI_ANALYSE, toonEykelenboom: true },
+
+  // Band Vestiging en werkgebied, eigen zin. bron: lib/site.ts aboutFaqs (kantoor in Den Haag, heel Nederland,
+  // grotendeels online); de toegang die je regelt: app/werkwijze/page.tsx nodig r143-144
+  vestiging: {
+    tekst:
+      "Ons kantoor staat in Den Haag, en we werken voor bedrijven door heel Nederland. Technisch werk doen we op afstand, dus je hoeft er niets voor te regelen behalve toegang.",
+  },
 
   // bron: ARCHITECTUUR besluit 7; BOUWBRIEF regel 6
   slot: {
     eyebrow: "Gratis groei-analyse",
     kop: ["Benieuwd hoe Google", "jouw site nu leest?"],
     tekst:
-      "Wat Google van je site leest, zie je zelf niet. In een gratis gesprek van 30 minuten hoor je waar de grootste lekken in je website en je Google-profiel zitten.",
+      "Wat Google van je site leest, zie je zelf niet. In de gratis groei-analyse kijken we ernaar, en lopen we in een half uur met je door wat wij eraan zouden doen.",
   },
 };

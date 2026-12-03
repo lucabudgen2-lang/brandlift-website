@@ -359,7 +359,7 @@ function SecKosten({ city }: SectionProps) {
                   <div>
                     <p className="font-display text-base font-extrabold text-paper">We werken door totdat je tevreden bent.</p>
                     <p className="mt-1 text-sm leading-relaxed text-g500">
-                      Nog niet tevreden met het resultaat? Dan werken we door - zonder extra kosten - tot het wel klopt.
+                      Nog niet tevreden met het resultaat? Dan werken we door, zonder extra kosten, tot het wel klopt.
                     </p>
                   </div>
                 </div>

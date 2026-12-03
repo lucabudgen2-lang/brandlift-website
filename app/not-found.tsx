@@ -6,7 +6,7 @@ import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
   title: "Pagina niet gevonden",
-  description: "Deze pagina bestaat niet - of niet meer. Ga terug naar de homepage van Brandlift.",
+  description: "Deze pagina bestaat niet, of niet meer. Ga terug naar de homepage van Brandlift.",
   robots: { index: false, follow: true },
 };
 

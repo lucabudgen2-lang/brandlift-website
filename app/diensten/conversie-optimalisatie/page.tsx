@@ -41,19 +41,19 @@ const problemen = [
   {
     nr: "01",
     title: "Je betaalt voor bezoekers die weer weggaan",
-    body: "Elke bezoeker kost je iets - aan advertenties, aan SEO of gewoon aan tijd. Wie afhaakt zonder contact op te nemen, is dat volledig kwijt.",
+    body: "Elke bezoeker kost je iets: aan advertenties, aan SEO of gewoon aan tijd. Wie afhaakt zonder contact op te nemen, is dat volledig kwijt.",
     gevolg: "Je verkeer levert niets op",
   },
   {
     nr: "02",
     title: "Meer bezoekers lost het niet op",
-    body: "Als van de honderd bezoekers niemand belt, verandert tweehonderd bezoekers daar weinig aan. Je verdubbelt dan vooral je kosten.",
+    body: "Als van de honderd bezoekers niemand belt, helpen tweehonderd bezoekers je meestal niet veel verder. Dan loont het om eerst de site te verbeteren.",
     gevolg: "Groeien wordt onnodig duur",
   },
   {
     nr: "03",
     title: "Je site is bekeken, niet overtuigend",
-    body: "Mooi ontworpen, maar zonder heldere belofte, zichtbaar bewijs of duidelijke volgende stap. De bezoeker weet niet wat hij moet doen - dus doet hij niets.",
+    body: "Mooi ontworpen, maar zonder heldere belofte, zichtbaar bewijs of duidelijke volgende stap. De bezoeker weet niet wat hij moet doen, dus doet hij niets.",
     gevolg: "Twijfel wint van actie",
   },
   {
@@ -74,7 +74,7 @@ const aanpak = [
   {
     icon: "shield",
     title: "Bewijs en vertrouwen",
-    body: "Reviews, echt werk en concrete resultaten - precies op de plek waar de twijfel ontstaat. Vertrouwen is de grootste conversiehefboom die er is.",
+    body: "Reviews, echt werk en concrete resultaten, precies op de plek waar de twijfel ontstaat. Vertrouwen is de grootste conversiehefboom die er is.",
   },
   {
     icon: "route",
@@ -94,7 +94,7 @@ const aanpak = [
   {
     icon: "chart",
     title: "Meten en verbeteren",
-    body: "We maken meetbaar wat er gebeurt, zodat je ziet welke pagina's aanvragen opleveren en waar bezoekers afhaken. Verbeteren op cijfers, niet op smaak.",
+    body: "We maken meetbaar wat er gebeurt, zodat je ziet welke pagina's aanvragen opleveren en waar bezoekers afhaken. Zo verbeter je op cijfers.",
   },
 ];
 
@@ -121,14 +121,14 @@ const verdiepingen: Verdieping[] = [
     bordje: "Meten",
     titel: "Website meten en verbeteren",
     // bron: gbp/inhoud.json "Website meten en verbeteren"; `problemen` nr 04; FAQ "Hoe meten jullie of het werkt?"
-    voor: "Zonder meting is elke aanpassing een gok. Je hoort wel dat er weinig aanvragen binnenkomen, maar niet op welke pagina de bezoeker afhaakt. Daarom maken we meetbaar wat er op je site gebeurt: welke pagina's bezoekers binnenhalen, waar ze afhaken en welke pagina's aanvragen opleveren. Zo weet je waar de winst zit en of een aanpassing echt iets doet. Je verbetert dan op cijfers, niet op smaak.",
+    voor: "Zonder meting is elke aanpassing een gok. Je hoort wel dat er weinig aanvragen binnenkomen, maar niet op welke pagina de bezoeker afhaakt. Daarom maken we meetbaar wat er op je site gebeurt: welke pagina's bezoekers binnenhalen, waar ze afhaken en welke pagina's aanvragen opleveren. Zo weet je waar de winst zit en of een aanpassing echt iets doet. Je verbetert dan op cijfers.",
   },
   {
     id: "merkstrategie",
     bordje: "Strategie",
     titel: "Merkstrategie en positionering",
     // bron: gbp/inhoud.json "Merkstrategie en positionering"; `aanpak` "Heldere boodschap"
-    voor: "Een pagina kan pas overtuigen als duidelijk is waarom een klant voor jou kiest en niet voor een ander. Daarom bepalen we dat eerst, en ook hoe je het consequent uitdraagt. Die positionering is de basis waar elke keuze uit volgt: de belofte bovenaan je pagina, het bewijs dat je laat zien en de volgorde waarin een bezoeker het leest. Zonder die basis verbeter je losse onderdelen, maar niet het verhaal.",
+    voor: "Een pagina kan pas overtuigen als duidelijk is wat jou onderscheidt van de bedrijven om je heen. Daarom bepalen we dat eerst, en ook hoe je het consequent uitdraagt. Die positionering is de basis waar elke keuze uit volgt: de belofte bovenaan je pagina, het bewijs dat je laat zien en de volgorde waarin een bezoeker het leest. Met die basis verbeter je het hele verhaal in één keer.",
   },
 ];
 
@@ -136,15 +136,15 @@ const faqs = [
   {
     // bron: `problemen` nr 02; groei-analyse volgens lib/sjablonen/aanbod.ts
     q: "Heb ik meer bezoekers nodig of een betere website?",
-    a: "Kijk eerst of je huidige bezoekers contact opnemen. Als van de honderd bezoekers niemand belt, verandert tweehonderd bezoekers daar weinig aan: je verdubbelt dan vooral je kosten. In de gratis groei-analyse bekijken we je website en je Google-profiel en zie je waar de grootste lekken zitten.",
+    a: "Kijk eerst of je huidige bezoekers contact opnemen. Als van de honderd bezoekers niemand belt, helpen tweehonderd bezoekers je meestal niet veel verder. Dan loont het om eerst de site te verbeteren. In de gratis groei-analyse bekijken we je website en je Google-profiel en zie je waar de grootste lekken zitten.",
   },
   {
     q: "Wat is conversie-optimalisatie precies?",
-    a: "Conversie-optimalisatie is het verbeteren van je website zodat een groter deel van je bezoekers de stap naar contact zet. Voor een vakbedrijf is die conversie meestal een offerteaanvraag, een contactformulier of een telefoontje - niet een online aankoop. Het draait om een heldere boodschap, zichtbaar bewijs, een duidelijke route naar contact en een site die snel en scanbaar is.",
+    a: "Conversie-optimalisatie is het verbeteren van je website zodat een groter deel van je bezoekers de stap naar contact zet. Voor een vakbedrijf is die conversie meestal een offerteaanvraag, een contactformulier of een telefoontje. Het draait om een heldere boodschap, zichtbaar bewijs, een duidelijke route naar contact en een site die snel en scanbaar is.",
   },
   {
     q: "Wat is een goed conversiepercentage?",
-    a: "Dat verschilt sterk per branche, per type dienst en per soort verkeer, en wij noemen daarom bewust geen universeel getal - iedereen die dat wel doet, gokt. Wat je wel kunt doen is jezelf met jezelf vergelijken: we maken je huidige situatie meetbaar en kijken vanaf daar wat de verbeteringen opleveren.",
+    a: "Dat verschilt sterk per branche, per type dienst en per soort verkeer, en wij noemen daarom bewust geen universeel getal: iedereen die dat wel doet, gokt. Wat je wel kunt doen is jezelf met jezelf vergelijken: we maken je huidige situatie meetbaar en kijken vanaf daar wat de verbeteringen opleveren.",
   },
   {
     q: "Zit conversie al in een nieuwe website van Brandlift?",
@@ -152,11 +152,11 @@ const faqs = [
   },
   {
     q: "Kunnen jullie mijn bestaande website optimaliseren?",
-    a: "Zeker. We kijken eerst waar bezoekers afhaken en wat er structureel mist. Soms is dat met gerichte aanpassingen op te lossen; soms zit het probleem zo diep in de structuur dat een herbouw voordeliger is. Je krijgt daar een eerlijk advies over - ook als dat betekent dat je bij je huidige site blijft.",
+    a: "Zeker. We kijken eerst waar bezoekers afhaken en wat er structureel mist. Soms is dat met gerichte aanpassingen op te lossen; soms zit het probleem zo diep in de structuur dat een herbouw voordeliger is. Je krijgt daar een eerlijk advies over, ook als dat betekent dat je bij je huidige site blijft.",
   },
   {
     q: "Hoe snel zie ik resultaat?",
-    a: "Verbeteringen aan je boodschap, bewijs en route naar contact werken direct: elke bezoeker die daarna komt, krijgt de betere versie te zien. Hoe snel dat zichtbaar wordt in je aantallen hangt af van hoeveel verkeer je hebt - bij weinig bezoekers duurt het simpelweg langer voordat een verschil betrouwbaar te zien is.",
+    a: "Verbeteringen aan je boodschap, bewijs en route naar contact werken direct: elke bezoeker die daarna komt, krijgt de betere versie te zien. Hoe snel dat zichtbaar wordt in je aantallen hangt af van hoeveel verkeer je hebt: bij weinig bezoekers duurt het simpelweg langer voordat een verschil betrouwbaar te zien is.",
   },
   {
     q: "Hoe meten jullie of het werkt?",
@@ -164,7 +164,7 @@ const faqs = [
   },
   {
     q: "Verandert mijn huisstijl door conversie-optimalisatie?",
-    a: "Niet noodzakelijk. Conversie en uitstraling bijten elkaar niet - een site kan tegelijk mooi en overtuigend zijn. Blijkt je uitstraling wel het probleem, bijvoorbeeld omdat je online kleiner oogt dan je bent, dan pakken we dat via branding aan.",
+    a: "Niet noodzakelijk. Conversie en uitstraling bijten elkaar niet: een site kan tegelijk mooi en overtuigend zijn. Blijkt je uitstraling wel het probleem, bijvoorbeeld omdat je online kleiner oogt dan je bent, dan pakken we dat via branding aan.",
   },
   {
     q: "Garanderen jullie meer aanvragen?",
@@ -380,7 +380,7 @@ export default function Page() {
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
                 Conversie optimalisatie (ook wel CRO of conversie-optimalisatie) is het verbeteren van je
                 website zodat een groter deel van je bezoekers de stap naar contact zet. Je verandert
-                niets aan hoeveel mensen er komen - je zorgt dat er meer van hen iets doen.
+                niets aan hoeveel mensen er komen, je zorgt dat er meer van hen iets doen.
               </p>
             </Reveal>
             <Reveal delay={0.18}>
@@ -417,8 +417,8 @@ export default function Page() {
                 ))}
               </div>
               <p className="mt-6 border-t border-ink/10 pt-5 text-sm leading-relaxed text-g600">
-                Alles wat daarvoor nodig is - duidelijkheid, vertrouwen en een makkelijke route - is
-                waar conversie-optimalisatie over gaat.
+                Duidelijkheid, vertrouwen en een makkelijke route: daar gaat conversie-optimalisatie
+                over.
               </p>
             </div>
           </Reveal>
@@ -563,7 +563,7 @@ export default function Page() {
                   <span className="text-sm font-semibold text-white/85">{caseEykelenboom.stat.unit}</span>
                 </div>
                 <p className="mt-2 max-w-md text-sm leading-relaxed text-g500">
-                  Resultaat van het complete traject - branding, website en lokale SEO samen.
+                  Resultaat van het complete traject: branding, website en lokale SEO samen.
                 </p>
               </Reveal>
               <Reveal delay={0.26}>
@@ -628,7 +628,7 @@ export default function Page() {
             {[
               {
                 title: "Je haalt meer uit hetzelfde verkeer",
-                body: "Dezelfde bezoekers, dezelfde advertentiekosten - alleen zetten er meer de stap naar contact. Dat is de goedkoopste groei die er is.",
+                body: "Dezelfde bezoekers, dezelfde advertentiekosten, alleen zetten er meer de stap naar contact. Dat is de goedkoopste groei die er is.",
               },
               {
                 title: "Elke verbetering blijft renderen",
@@ -636,7 +636,7 @@ export default function Page() {
               },
               {
                 title: "Je weet waar de winst zit",
-                body: "Omdat we meetbaar maken wat er gebeurt, zie je welke pagina's aanvragen opleveren - en waar nog ruimte zit.",
+                body: "Omdat we meetbaar maken wat er gebeurt, zie je welke pagina's aanvragen opleveren, en waar nog ruimte zit.",
               },
             ].map((b, i) => (
               <Reveal key={b.title} delay={i * 0.08}>
@@ -678,9 +678,9 @@ export default function Page() {
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
                 Bij een nieuwe website kost het je niets extra: conversie zit standaard in elk
                 websiteproject, <span className="font-semibold text-paper">vanaf €1.500</span>. Wil je
-                een bestaande site laten optimaliseren, dan hangt de prijs af van wat er nodig is - soms
+                een bestaande site laten optimaliseren, dan hangt de prijs af van wat er nodig is. Soms
                 zijn dat gerichte aanpassingen, soms is een herbouw voordeliger. Je krijgt daar een
-                eerlijk advies over in het groeigesprek.
+                eerlijk advies over in de gratis groei-analyse.
               </p>
             </Reveal>
             <Reveal delay={0.2}>
@@ -728,7 +728,7 @@ export default function Page() {
                 We werken door totdat je tevreden bent.
               </p>
               <p className="relative mt-3 text-base leading-relaxed text-white/85">
-                Zit het resultaat er nog niet in, dan werken we door - zonder extra kosten - tot het wel
+                Zit het resultaat er nog niet in, dan werken we zonder extra kosten door tot het wel
                 klopt. Wat we niet doen: beloven hoeveel aanvragen je krijgt. Dat bepaalt je markt mee.
               </p>
               <Link

@@ -19,7 +19,7 @@ const PATH = "/voorbeelden";
 export const metadata = buildPageMetadata({
   title: "Voorbeelden van websites die we bouwden",
   description:
-    "Bekijk echte websites die we bouwden voor een hovenier, een schildersbedrijf en een HVAC-bedrijf. Open ze zelf en klik erdoorheen - geen mockups, maar live sites.",
+    "Bekijk echte websites die we bouwden voor een hovenier, een schildersbedrijf en een HVAC-bedrijf. Open ze zelf en klik erdoorheen, geen mockups, maar live sites.",
   path: PATH,
 });
 
@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "Werken jullie ook buiten Den Haag?",
-    a: "Ja. We zitten in Den Haag en werken door heel Nederland - en zoals de site van Climatisation ACG laat zien ook internationaal. De samenwerking verloopt grotendeels online, met een gesprek op locatie wanneer dat zinvol is.",
+    a: "Ja. We zitten in Den Haag en werken door heel Nederland, en zoals de site van Climatisation ACG laat zien ook internationaal. De samenwerking verloopt grotendeels online, met een gesprek op locatie wanneer dat zinvol is.",
   },
   {
     q: "Bouwen jullie ook meertalige websites?",
@@ -130,7 +130,7 @@ export default function Page() {
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-g200">
                 De meeste bureaus laten je plaatjes zien. Wij laten je de sites zelf openen. Hieronder
                 staan drie websites die op dit moment draaien voor een hovenier, een schildersbedrijf
-                en een HVAC-bedrijf - klik erdoorheen alsof je hun klant bent.
+                en een HVAC-bedrijf, klik erdoorheen alsof je hun klant bent.
               </p>
             </Reveal>
             <Reveal delay={0.2}>

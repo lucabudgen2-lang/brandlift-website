@@ -48,7 +48,7 @@ const problemen = [
   {
     nr: "02",
     title: "Elk document ziet er anders uit",
-    body: "Een andere kleur op de website dan op de factuur, drie verschillende lettertypes en foto's in wisselende stijl. Los is het niet erg - samen oogt het rommelig.",
+    body: "Een andere kleur op de website dan op de factuur, drie verschillende lettertypes en foto's in wisselende stijl. Los is het niet erg, samen oogt het rommelig.",
     gevolg: "Je oogt kleiner dan je bent",
   },
   {
@@ -68,19 +68,13 @@ const problemen = [
 /* ── SEO ronde 2: hub van de GBP-categorieën Grafisch ontwerp en Reclamebureau ──
    Eén H2 per dienst. Logo en huisstijl hebben een eigen pagina (link omlaag,
    ankers letterlijk uit seo-ronde-2/paginas.json). Beeldtaal en
-   fotografie-advies blijft een kop op deze pagina. Merkstrategie blijft kort
-   en zonder link: die dienst hangt onder een andere categorie. */
+   fotografie-advies blijft een kop op deze pagina. Merkstrategie krijgt hier
+   geen kop en geen link (review ronde 2, punt 2): die dienst hangt onder een
+   andere categorie, en staat alleen als gewone zin in de intro. */
 const hubIntro =
-  // bron: de zes onderdelen die hier eerder als "Wat je krijgt" stonden
-  "Je krijgt alles wat nodig is om overal hetzelfde over te komen, en om er zelf mee verder te kunnen. Branding bestaat bij ons uit vier onderdelen. Het logo en de huisstijl hebben een eigen pagina: daar brengt de lift je een verdieping lager.";
+  // bron: de zes onderdelen die hier eerder als "Wat je krijgt" stonden; gbp/inhoud.json "Merkstrategie en positionering"
+  "Je krijgt alles wat nodig is om overal hetzelfde over te komen, en om er zelf mee verder te kunnen. Elk ontwerp begint bij je positionering: wat jou onderscheidt, en hoe je dat consequent uitdraagt. Daarna volgen drie onderdelen. Het logo en de huisstijl hebben een eigen pagina: daar brengt de lift je een verdieping lager.";
 const verdiepingen: Verdieping[] = [
-  {
-    id: "merkstrategie",
-    bordje: "Strategie",
-    titel: "Merkstrategie en positionering",
-    // bron: gbp/inhoud.json "Merkstrategie en positionering" (was deliverables[0])
-    voor: "We bepalen eerst waarom een klant voor jou kiest en hoe je dat consequent uitdraagt. Dat is de basis waar elke ontwerpkeuze uit volgt.",
-  },
   {
     id: "logo",
     bordje: "Logo",
@@ -111,20 +105,20 @@ const verdiepingen: Verdieping[] = [
 const faqs = [
   {
     q: "Wat kost een huisstijl laten maken?",
-    a: "Branding doen we meestal als onderdeel van een websiteproject, dat begint vanaf 1.500 euro. Wat de branding daarin kost hangt af van hoe ver je wilt gaan: alleen een logo en kleurpalet, of een compleet merk met merkgids en beeldtaal. Een los huisstijltraject zonder website kan ook. In een gratis groeigesprek geven we een eerlijke indicatie voor jouw situatie.",
+    a: "Branding doen we meestal als onderdeel van een websiteproject, dat begint vanaf €1.500. Wat de branding daarin kost hangt af van hoe ver je wilt gaan: alleen een logo en kleurpalet, of een compleet merk met merkgids en beeldtaal. Een los huisstijltraject zonder website kan ook. In een gratis groeigesprek geven we een eerlijke indicatie voor jouw situatie.",
     link: { label: "Lees wat een website kost", href: "/kennisbank/wat-kost-een-website-laten-maken" },
   },
   {
     q: "Hoe lang duurt een brandingtraject?",
-    a: "Als de branding onderdeel is van je website, loopt het mee in dezelfde doorlooptijd - meestal 3 tot 4 weken. Een los merktraject is korter. In het groeigesprek koppelen we een concrete planning aan jouw project.",
+    a: "Als de branding onderdeel is van je website, loopt het mee in dezelfde doorlooptijd: meestal 3 tot 4 weken. Een los merktraject is korter. In het groeigesprek koppelen we een concrete planning aan jouw project.",
   },
   {
     q: "Krijg ik de bestanden en ben ik eigenaar van mijn logo?",
-    a: "Ja. Je krijgt alle bestanden in de formaten die je nodig hebt - voor druk, voor web en voor je bedrijfswagen - en je bent en blijft eigenaar van je merk. Je zit nergens aan vast en kunt er altijd zelf mee verder.",
+    a: "Ja. Je krijgt alle bestanden in de formaten die je nodig hebt: voor druk, voor web en voor je bedrijfswagen. En je bent en blijft eigenaar van je merk. Je zit nergens aan vast en kunt er altijd zelf mee verder.",
   },
   {
     q: "Kunnen jullie mijn bestaande logo behouden?",
-    a: "Zeker. Soms is een logo prima en ontbreekt alleen de rest: kleuren, letters, beeldtaal en afspraken over gebruik. Dan bouwen we daaromheen. Werkt het logo je tegen, dan zeggen we dat eerlijk - maar we vervangen nooit iets alleen om iets te vervangen.",
+    a: "Zeker. Soms is een logo prima en ontbreekt alleen de rest: kleuren, letters, beeldtaal en afspraken over gebruik. Dan bouwen we daaromheen. Werkt het logo je tegen, dan zeggen we dat eerlijk. Maar we vervangen nooit iets alleen om iets te vervangen.",
   },
   {
     q: "Wat zit er precies in een merkgids?",
@@ -136,7 +130,7 @@ const faqs = [
   },
   {
     q: "Kan ik branding afnemen zonder website?",
-    a: "Ja. We werken vooral aan merken die daarna in een website landen - daar komt het sterkste resultaat uit - maar een los huisstijltraject is mogelijk. Vertel in het groeigesprek wat je van plan bent, dan zeggen we eerlijk wat in jouw geval het meeste oplevert.",
+    a: "Ja. We werken vooral aan merken die daarna in een website landen, want daar komt het sterkste resultaat uit. Maar een los huisstijltraject is mogelijk. Vertel in het groeigesprek wat je van plan bent, dan zeggen we eerlijk wat in jouw geval het meeste oplevert.",
   },
 ];
 
@@ -193,7 +187,7 @@ export default function Page() {
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-g200">
                   Branding die je bedrijf herkenbaar en geloofwaardig maakt. Online lijken goede bedrijven
                   vaak kleiner dan ze zijn. Wij vertalen de kwaliteit van je werk naar een merk dat klopt:
-                  logo, kleur, typografie en merkgids - en zetten dat door in een website die klanten
+                  logo, kleur, typografie en merkgids. Dat zetten we door in een website die klanten
                   oplevert.
                 </p>
               </Reveal>
@@ -281,7 +275,7 @@ export default function Page() {
             <Reveal delay={0.12}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
                 Branding is het geheel van keuzes dat bepaalt hoe je bedrijf overkomt: je positionering
-                en je visuele identiteit - logo, kleuren, typografie en beeldtaal. Goed gedaan zorgt die
+                en je visuele identiteit: logo, kleuren, typografie en beeldtaal. Goed gedaan zorgt die
                 merkidentiteit ervoor dat je herkenbaar bent, betrouwbaar oogt en niet op prijs hoeft te
                 concurreren.
               </p>
@@ -289,7 +283,7 @@ export default function Page() {
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
                 Voor ons is branding geen kunst maar een vertrouwenslaag. Het is het verschil tussen een
-                bezoeker die twijfelt en een bezoeker die contact opneemt - en daarom staat het bij ons
+                bezoeker die twijfelt en een bezoeker die contact opneemt. Daarom staat het bij ons
                 nooit los van de website waarin het moet landen.
               </p>
             </Reveal>
@@ -302,7 +296,7 @@ export default function Page() {
               </p>
               <div className="mt-5 space-y-4">
                 {[
-                  { k: "Herkenbaar", v: "Klanten weten meteen dat jij het bent - op elk kanaal" },
+                  { k: "Herkenbaar", v: "Klanten weten meteen dat jij het bent, op elk kanaal" },
                   { k: "Geloofwaardig", v: "Je oogt zoals je werkt: verzorgd en vakkundig" },
                   { k: "Overtuigend", v: "Twijfel verdwijnt, de stap naar contact wordt kleiner" },
                 ].map((row, i) => (
@@ -426,7 +420,7 @@ export default function Page() {
                   <span className="text-sm font-semibold text-white/85">{caseEykelenboom.stat.unit}</span>
                 </div>
                 <p className="mt-2 max-w-md text-sm leading-relaxed text-g500">
-                  Resultaat van het complete traject - rebranding, website en lokale SEO samen.
+                  Resultaat van het complete traject: rebranding, website en lokale SEO samen.
                 </p>
               </Reveal>
               <Reveal delay={0.26}>
@@ -545,7 +539,7 @@ export default function Page() {
             />
             <Reveal delay={0.14}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
-                Meestal doen we branding als onderdeel van een websiteproject - dat begint{" "}
+                Meestal doen we branding als onderdeel van een websiteproject, dat begint{" "}
                 <span className="font-semibold text-paper">vanaf €1.500</span>. Wat de branding daarin
                 kost hangt af van hoe ver je wilt gaan: alleen een logo en kleurpalet, of een compleet
                 merk met merkgids en beeldtaal. Een los huisstijltraject kan ook. Je krijgt altijd een
@@ -584,7 +578,7 @@ export default function Page() {
                 We werken door totdat je tevreden bent.
               </p>
               <p className="relative mt-3 text-base leading-relaxed text-white/85">
-                Een merk moet kloppen - voor jou, en voor je klanten. Zit het er nog niet in, dan werken
+                Een merk moet kloppen, voor jou en voor je klanten. Zit het er nog niet in, dan werken
                 we door zonder extra kosten tot het wel klopt.
               </p>
               <Link

@@ -122,7 +122,7 @@ export const problem = {
   eyebrow: "Herken je dit?",
   h2: "Je levert goed werk. Online zie je dat niet terug.",
   intro:
-    "De meeste bedrijven die vakwerk leveren, komen online te zwak over. Niet omdat het werk niet klopt - maar omdat de website niet is gebouwd om te overtuigen en gevonden te worden.",
+    "De meeste bedrijven die vakwerk leveren, komen online te zwak over. Niet omdat het werk niet klopt, maar omdat de website niet is gebouwd om te overtuigen en gevonden te worden.",
   items: [
     {
       title: "De site oogt prima, maar de telefoon blijft stil.",
@@ -130,7 +130,7 @@ export const problem = {
     },
     {
       title: "Klanten vinden je niet in Google.",
-      body: "Op de zoekopdrachten die ze gebruiken sta je niet - of onder je concurrent.",
+      body: "Op de zoekopdrachten die ze gebruiken sta je niet, of onder je concurrent.",
     },
     {
       title: "Je diensten zijn niet meteen duidelijk.",
@@ -147,10 +147,10 @@ export const problem = {
 /* ── 04 Voor wie · twee werelden, één methode ── */
 export const voorWie = {
   eyebrow: "Voor wie",
-  h2: "Voor bedrijven die al goed werk leveren - en online willen groeien.",
+  h2: "Voor bedrijven die al goed werk leveren, en online willen groeien.",
   intro:
     "Brandlift begrijpt vakbedrijven en servicebedrijven als geen ander. Maar we bouwen net zo graag voor visuele en premium bedrijven die professioneel en betrouwbaar willen overkomen.",
-  bridgeLead: "Dezelfde beproefde methode - elke keer op maat voor jouw bedrijf.",
+  bridgeLead: "Dezelfde beproefde methode, elke keer op maat voor jouw bedrijf.",
   bridge: "Ontdek De Brandlift Methode",
   panels: [
     {
@@ -224,9 +224,9 @@ export const webdesignHub = {
       bordje: "Nieuw",
       titel: "Website laten maken",
       // bron: gbp/inhoud.json "Website laten maken"; company-facts (3 tot 4 weken, teksten en lokale SEO inbegrepen)
-      voor: "Een nieuwe website begint bij ons niet bij het ontwerp, maar bij de vraag waarom een klant voor jou kiest. Die positionering bepaalt de structuur, de boodschap en de route naar contact, nog voor er iets ontworpen wordt. Daarna ontwerpen en bouwen we zelf. De teksten en de lokale SEO zitten er standaard in, en meestal staat je site er binnen 3 tot 4 weken. Lees verder over een ",
+      voor: "Een nieuwe website begint bij ons met je positionering: wat jou onderscheidt van de bedrijven om je heen. Die bepaalt de structuur, de boodschap en de route naar contact, nog voor er iets ontworpen wordt. Daarna ontwerpen en bouwen we zelf. De teksten en de lokale SEO zitten er standaard in, en meestal staat je site er binnen 3 tot 4 weken. Alles over een ",
       link: { anker: "strategische website laten maken", href: "/diensten/website-laten-maken" },
-      na: ".",
+      na: " lees je op de pagina van die dienst.",
     },
     {
       id: "website-vernieuwen",
@@ -242,7 +242,7 @@ export const webdesignHub = {
       bordje: "Eén pagina",
       titel: "Landingspagina laten maken",
       // bron: gbp/inhoud.json "Landingspagina laten maken"
-      voor: "Een landingspagina is een losse pagina voor één dienst of één campagne. Ze heeft maar één doel, en dus één duidelijke actie die overal binnen handbereik is. Het formulier vraagt niet meer dan nodig, zodat invullen weinig moeite kost. Daardoor weet een bezoeker meteen wat hij bij jou kan doen. Bekijk wat een ",
+      voor: "Een landingspagina is een losse pagina voor één dienst of één campagne. Hij heeft maar één doel, en dus één duidelijke actie die overal binnen handbereik is. Het formulier vraagt niet meer dan nodig, zodat invullen weinig moeite kost. Daardoor weet een bezoeker meteen wat hij bij jou kan doen. Bekijk wat een ",
       link: { anker: "losse landingspagina voor een campagne", href: "/diensten/landingspagina-laten-maken" },
       na: " inhoudt.",
     },
@@ -292,7 +292,7 @@ export const categorieHubs = {
       id: "conversie",
       h2: "Conversie en advies",
       // bron: gbp/inhoud.json "Conversie-optimalisatie" en "Website meten en verbeteren"
-      voor: "Bezoekers heb je vaak al. De vraag is waarom ze geen contact opnemen. Conversie-optimalisatie geeft je site een heldere belofte, zichtbaar bewijs op de plek waar de twijfel ontstaat en een duidelijke route naar contact. We maken ook meetbaar wat er gebeurt, zodat je verbetert op cijfers en niet op smaak. Lees hoe je ",
+      voor: "Bezoekers heb je vaak al. De vraag is waarom ze geen contact opnemen. Conversie-optimalisatie geeft je site een heldere belofte, zichtbaar bewijs op de plek waar de twijfel ontstaat en een duidelijke route naar contact. We maken ook meetbaar wat er gebeurt, zodat je elke verbetering op cijfers kunt baseren. Lees hoe je ",
       link: { anker: "meer aanvragen uit bestaande bezoekers", href: "/diensten/conversie-optimalisatie" },
       na: " haalt.",
     },
@@ -320,7 +320,7 @@ export const waarom = {
     },
     {
       title: "Eigen AI-systemen",
-      body: "Sneller en scherper werken met eigen workflows voor research en kwaliteit - nooit als vervanging van strategie.",
+      body: "Sneller en scherper werken met eigen workflows voor research en kwaliteit, nooit als vervanging van strategie.",
       wide: false,
       icon: "chip",
     },
@@ -449,9 +449,9 @@ export const ctaBand = {
 /* ── 10 Over Brandlift ── */
 export const founder = {
   eyebrow: "Achter Brandlift",
-  h2: "Geen anoniem bureau. Gewoon Luca - die je site zelf bouwt.",
+  h2: "Geen anoniem bureau. Gewoon Luca, die je site zelf bouwt.",
   body: [
-    "Brandlift is ontstaan uit ergernis. Te veel Nederlandse bureaus behandelen je als klantnummer 147: je praat met een accountmanager, je site verdwijnt in een wachtrij, en \"SEO\" betekent een rapportje met groene vinkjes dat niemand snapt - en dat je geen enkele klant oplevert.",
+    "Brandlift is ontstaan uit ergernis. Te veel Nederlandse bureaus behandelen je als klantnummer 147: je praat met een accountmanager, je site verdwijnt in een wachtrij, en \"SEO\" betekent een rapportje met groene vinkjes dat niemand snapt, en dat je geen enkele klant oplevert.",
     "Bij ons is dat anders. Je praat direct met de persoon die je site ook echt ontwerpt, bouwt en oplevert. We leerden het vak in de Amerikaanse markt, waar je online meteen opvalt of verdwijnt, en combineren dat met een achtergrond in fotografie, branding en development. Geen vinkjes, maar SEO die er echt voor zorgt dat je gevonden wordt door mensen die klaar zijn om te bellen.",
     "Kort lijntje, eerlijk advies, en iemand die net zo graag wil dat het werkt als jij.",
   ],
@@ -556,7 +556,7 @@ export const finalCta = {
 export const articles = [
   {
     title: "Wat kost een website laten maken?",
-    lead: "Welke keuzes de prijs bepalen - van strategie en design tot SEO, techniek en maatwerk.",
+    lead: "Welke keuzes de prijs bepalen: van strategie en design tot SEO, techniek en maatwerk.",
     href: "/kennisbank/wat-kost-een-website-laten-maken",
     tag: "Kosten",
   },
@@ -568,7 +568,7 @@ export const articles = [
   },
   {
     title: "Onze werkwijze",
-    lead: "Van groeigesprek tot livegang - wat er in welke volgorde gebeurt.",
+    lead: "Van groeigesprek tot livegang: wat er in welke volgorde gebeurt.",
     href: "/werkwijze",
     tag: "Proces",
   },
@@ -579,14 +579,14 @@ export const aboutPage = {
   hero: {
     eyebrow: "Over Brandlift",
     h1Lines: ["Geen anoniem bureau.", "Wel het bureau dat je", "site zelf bouwt."],
-    sub: "Achter elke Brandlift-website zit Luca Budgen - die je project persoonlijk ontwerpt, bouwt en oplevert. Kort lijntje, eerlijk advies, en iemand die net zo graag wil dat het werkt als jij.",
+    sub: "Achter elke Brandlift-website zit Luca Budgen, die je project persoonlijk ontwerpt, bouwt en oplevert. Kort lijntje, eerlijk advies, en iemand die net zo graag wil dat het werkt als jij.",
     cta: "Vraag je gratis groei-analyse aan",
   },
   origin: {
     eyebrow: "Waarom we bestaan",
     h2: "Ontstaan uit ergernis.",
     paras: [
-      "Te veel Nederlandse bureaus behandelen je als klantnummer 147. Je praat met een accountmanager die je site nooit aanraakt, je project verdwijnt in een wachtrij, en na drie weken krijg je een SEO-rapportje met groene vinkjes dat niemand snapt - en dat geen enkele klant oplevert.",
+      "Te veel Nederlandse bureaus behandelen je als klantnummer 147. Je praat met een accountmanager die je site nooit aanraakt, je project verdwijnt in een wachtrij, en na drie weken krijg je een SEO-rapportje met groene vinkjes dat niemand snapt, en dat geen enkele klant oplevert.",
       "Wij besloten het tegenovergestelde te bouwen. Geen tussenlagen, geen wachtrijen, geen rapportjes voor de vorm. Gewoon een bureau waar de persoon die je spreekt ook de persoon is die je site ontwerpt, bouwt en oplevert.",
     ],
     payoff: "Bij ons praat je direct met de bouwer. Geen vinkjes, wel resultaat.",
@@ -598,7 +598,7 @@ export const aboutPage = {
       {
         n: "01",
         title: "Aangescherpt in de Amerikaanse markt",
-        body: "Luca leerde het vak in een van de meest competitieve online markten ter wereld - waar je meteen opvalt of verdwijnt. Die lat gaat mee naar elk Nederlands project.",
+        body: "Luca leerde het vak in een van de meest competitieve online markten ter wereld, waar je meteen opvalt of verdwijnt. Die lat gaat mee naar elk Nederlands project.",
       },
       {
         n: "02",
@@ -608,7 +608,7 @@ export const aboutPage = {
       {
         n: "03",
         title: "Founder-led, van begin tot eind",
-        body: "Je spreekt geen accountmanager maar de bouwer zelf. Eén aanspreekpunt dat elk detail van je project kent - van het eerste gesprek tot livegang.",
+        body: "Je spreekt geen accountmanager maar de bouwer zelf. Eén aanspreekpunt dat elk detail van je project kent, van het eerste gesprek tot livegang.",
       },
     ],
   },
@@ -619,7 +619,7 @@ export const aboutPage = {
       {
         title: "Strategie voor mooi",
         believe: "Een site die er goed uitziet maar niets oplevert, is een dure brochure.",
-        get: "Elke pagina begint bij een doel - en levert daaraan af.",
+        get: "Elke pagina begint bij een doel, en levert daaraan af.",
       },
       {
         title: "Eerlijk boven verkopen",
@@ -640,7 +640,7 @@ export const aboutPage = {
   },
   contrast: {
     eyebrow: "Wat ons anders maakt",
-    h2: "Een typisch bureau - en hoe wij het doen.",
+    h2: "Een typisch bureau, en hoe wij het doen.",
     themLabel: "Een typisch bureau",
     usLabel: "Brandlift",
     rows: [
@@ -657,25 +657,25 @@ export const aboutPage = {
       from: "2",
       to: "24",
       unit: "aanvragen p/m",
-      caption: "Hovenier Eykelenboom - na de nieuwe site met lokale SEO-structuur",
+      caption: "Hovenier Eykelenboom, na de nieuwe site met lokale SEO-structuur",
     },
     ctaLabel: "Bekijk alle cases",
   },
   process: {
     eyebrow: "Zo werken we",
-    line: "Elke site doorloopt dezelfde zeven stappen - van positionering tot groei. Geen improvisatie, wel een methode die zich bewezen heeft.",
+    line: "Elke site doorloopt dezelfde zeven stappen: van positionering tot groei. Geen improvisatie, wel een methode die zich bewezen heeft.",
     ctaLabel: "Ontdek de volledige werkwijze",
   },
   audience: {
     eyebrow: "Voor wie we bouwen",
-    line: "Van hoveniers en installateurs tot jachttechniek en interieurdesign - we bouwen voor bedrijven die goed werk leveren en daar online sterker mee willen overkomen.",
+    line: "Van hoveniers en installateurs tot jachttechniek en interieurdesign: we bouwen voor bedrijven die goed werk leveren en daar online sterker mee willen overkomen.",
     groups: ["Vakbedrijven & servicebedrijven", "Premium & visuele bedrijven", "Overige bedrijven"],
     ctaLabel: "Bekijk voor wie",
   },
   practical: {
     eyebrow: "Praktisch",
     h2: "Gevestigd in Den Haag. Werkt door heel Nederland.",
-    body: "Ons kantoor staat in Den Haag, maar afstand speelt geen rol: de meeste samenwerking verloopt online - snel en zonder reistijd.",
+    body: "Ons kantoor staat in Den Haag, maar afstand speelt geen rol: de meeste samenwerking verloopt online, snel en zonder reistijd.",
   },
   slotCta: {
     h2: "Benieuwd wat we voor jouw bedrijf kunnen betekenen?",
@@ -692,7 +692,7 @@ export const aboutFaqs = [
   },
   {
     q: "Waar zit Brandlift?",
-    a: "Ons kantoor staat in Den Haag, maar we bouwen voor bedrijven door heel Nederland. De meeste samenwerking verloopt online - snel en zonder reistijd.",
+    a: "Ons kantoor staat in Den Haag, maar we bouwen voor bedrijven door heel Nederland. De meeste samenwerking verloopt online, snel en zonder reistijd.",
   },
   {
     q: "Is een klein bureau geen nadeel?",
@@ -705,7 +705,7 @@ export const aboutFaqs = [
   },
   {
     q: "Wat kost het om te starten?",
-    a: "Dat hangt af van je doel en de omvang van het project. In een gratis groeigesprek van 30 minuten geven we een eerlijke indicatie - zonder verplichtingen.",
+    a: "Dat hangt af van je doel en de omvang van het project. In een gratis groeigesprek van 30 minuten geven we een eerlijke indicatie, zonder verplichtingen.",
     link: { label: "Plan een groeigesprek van 30 minuten", href: "/contact" },
   },
 ] as const;
@@ -829,7 +829,7 @@ export const websiteHub = {
   eyebrow: "Website laten maken",
   h1: "Website laten maken die vertrouwen wekt en aanvragen oplevert",
   intro:
-    "Een goedkope website is zo gemaakt. Een website die klanten oplevert vraagt om strategie, vindbaarheid en conversie. Wij bouwen websites als groeifundament - voor Nederlandse bedrijven die serieus online willen groeien.",
+    "Een goedkope website is zo gemaakt. Een website die klanten oplevert vraagt om strategie, vindbaarheid en conversie. Wij bouwen websites als groeifundament, voor Nederlandse bedrijven die serieus online willen groeien.",
   updated: "2026-07-10",
   sections: [
     {
@@ -840,7 +840,7 @@ export const websiteHub = {
       h2: "Wat je krijgt bij een website van Brandlift",
       body: "Geen los ontwerp, maar een compleet groeifundament. Elke pagina is gebouwd op een doel en afgestemd op hoe jouw klant zoekt, twijfelt en beslist.",
       points: [
-        "Strategie en positionering - eerst het doel, dan het ontwerp",
+        "Strategie en positionering: eerst het doel, dan het ontwerp",
         "Webdesign dat past bij de kwaliteit van je werk",
         "Copy en een heldere paginastructuur",
         "Lokale SEO-basis vanaf de fundering",
@@ -851,22 +851,22 @@ export const websiteHub = {
     },
     {
       h2: "Maatwerk website voor jouw bedrijf",
-      body: "Maatwerk gaat bij ons niet alleen over code, maar over structuur, boodschap en de route die je bezoeker aflegt. Een zakelijke website op maat die klopt bij jouw markt, doelgroep en gewenste positie - in plaats van een sjabloon met jouw logo erop.",
+      body: "Maatwerk gaat bij ons niet alleen over code, maar over structuur, boodschap en de route die je bezoeker aflegt. Een zakelijke website op maat die klopt bij jouw markt, doelgroep en gewenste positie, in plaats van een sjabloon met jouw logo erop.",
     },
     {
       h2: "Lokale SEO vanaf de basis",
-      body: "Beter gevonden worden begint bij je eigen website. We bouwen een sterke lokale basis met dienst- en locatiepagina's, interne links, schema en een scherp Google Bedrijfsprofiel - zodat de juiste klanten je vinden op het moment dat ze zoeken.",
+      body: "Beter gevonden worden begint bij je eigen website. We bouwen een sterke lokale basis met dienst- en locatiepagina's, interne links, schema en een scherp Google Bedrijfsprofiel, zodat de juiste klanten je vinden op het moment dat ze zoeken.",
       link: { label: "Meer over lokale SEO", href: "/diensten/lokale-seo" },
     },
     {
       h2: "Ontworpen voor meer aanvragen",
-      body: "Vertrouwen, duidelijkheid en een logische route naar contact. Met bewijs, heldere diensten en conversiegerichte pagina's zetten we bezoekers om in aanvragen - niet alleen in bezoekers die weer wegklikken.",
+      body: "Vertrouwen, duidelijkheid en een logische route naar contact. Met bewijs, heldere diensten en conversiegerichte pagina's zetten we bezoekers om in aanvragen, niet alleen in bezoekers die weer wegklikken.",
     },
   ],
   faqs: [
     {
       q: "Wat kost een website laten maken?",
-      a: "Dat hangt af van je doel, omvang en de mate van maatwerk. In een gratis groeigesprek geven we een eerlijke indicatie - zonder verplichtingen.",
+      a: "Dat hangt af van je doel, omvang en de mate van maatwerk. In een gratis groeigesprek geven we een eerlijke indicatie, zonder verplichtingen.",
       link: { label: "Lees wat een website kost", href: "/kennisbank/wat-kost-een-website-laten-maken" },
     },
     {
@@ -883,7 +883,7 @@ export const websiteHub = {
     },
     {
       q: "Kan Brandlift mijn bestaande website vernieuwen?",
-      a: "Zeker. We kijken naar wat er staat, wat werkt en wat beter kan - en bouwen daarop verder of opnieuw, afhankelijk van wat het meeste oplevert.",
+      a: "Zeker. We kijken naar wat er staat, wat werkt en wat beter kan, en bouwen daarop verder of opnieuw, afhankelijk van wat het meeste oplevert.",
     },
   ],
 } as const;
@@ -901,7 +901,7 @@ export const caseEykelenboom = {
     "Hoe Hovenier Eykelenboom uit Den Haag van 2 naar 24 aanvragen per maand ging met een complete website en lokale SEO-structuur per dienst en werkgebied.",
   h1: "Hovenier Eykelenboom: van 2 naar 24 aanvragen per maand",
   intro:
-    "Vakwerk dat lokaal te weinig werd gevonden - opnieuw opgebouwd tot een website die per dienst en werkgebied vindbaar is, en het vakmanschap eindelijk laat zien.",
+    "Vakwerk dat lokaal te weinig werd gevonden, opnieuw opgebouwd tot een website die per dienst en werkgebied vindbaar is, en het vakmanschap eindelijk laat zien.",
   image: "/images/macbook-only-bigger.jpg",
   imageAlt: "De website die Brandlift bouwde voor Hovenier Eykelenboom, getoond op een laptop",
   stat: { from: "2", to: "24", unit: "aanvragen p/m", label: "sinds livegang" },
@@ -919,7 +919,7 @@ export const caseEykelenboom = {
     {
       label: "Het resultaat",
       title: "Van 2 naar 24 aanvragen per maand",
-      body: "Sinds livegang stroomt het aantal aanvragen structureel binnen: van 2 naar 24 per maand. De website wordt lokaal beter gevonden, oogt professioneler en zet bezoekers om in concrete aanvragen - precies het groeifundament dat het vakwerk verdient.",
+      body: "Sinds livegang stroomt het aantal aanvragen structureel binnen: van 2 naar 24 per maand. De website wordt lokaal beter gevonden, oogt professioneler en zet bezoekers om in concrete aanvragen, precies het groeifundament dat het vakwerk verdient.",
     },
   ],
 } as const;
@@ -974,8 +974,8 @@ export const faqs = [
     a: "We kijken verder dan mooi design. Elke pagina is gebouwd op strategie, vindbaarheid en conversie, zodat je website meer aanvragen ondersteunt in plaats van alleen goed oogt.",
   },
   {
-    // bron: ARCHITECTUUR besluit 7 (groei-analyse: website en Google-profiel bekeken, grootste lekken, samen doorgelopen in 30 minuten, gratis). Geen levertermijn (F1 open).
+    // bron: lib/sjablonen/aanbod.ts AANBOD_GROEI_ANALYSE (punten, ondertitel, tweede). Geen levertermijn (F1 open).
     q: "Hoe start een traject?",
-    a: "Met een gratis groei-analyse. We bekijken je website en je Google-profiel, en lopen de grootste lekken samen met je door in een gesprek van 30 minuten. Geen salespitch. Wil je liever eerst even praten, dan plan je een groeigesprek.",
+    a: "Met een gratis groei-analyse. We bekijken je website, je Google-profiel en wie er in je regio boven je staat. Je hoort waar aanvragen blijven liggen en wat wij eraan zouden doen, en we lopen het samen met je door in een gesprek van een half uur. Gratis en vrijblijvend. Wil je liever eerst even praten, dan plan je een groeigesprek.",
   },
 ] as const;

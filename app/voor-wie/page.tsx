@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "Mijn branche staat er niet bij. Kunnen jullie dan wel iets voor mij doen?",
-    a: "Vrijwel altijd. De methode is hetzelfde - merk, website, vindbaarheid en conversie - alleen de nadruk verschilt per markt. In een gratis groeigesprek kijken we naar jouw situatie en zeggen we eerlijk of we de juiste partij zijn.",
+    a: "Vrijwel altijd. De methode is hetzelfde: merk, website, vindbaarheid en conversie. Alleen de nadruk verschilt per markt. In een gratis groeigesprek kijken we naar jouw situatie en zeggen we eerlijk of we de juiste partij zijn.",
   },
   {
     q: "Verschilt de aanpak per type bedrijf?",
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "Werken jullie ook buiten Den Haag?",
-    a: "Ja. We zitten in Den Haag en werken door heel Nederland - onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. Een deel van het werk is bovendien internationaal gericht. De samenwerking verloopt grotendeels online, met een gesprek op locatie wanneer dat zinvol is.",
+    a: "Ja. We zitten in Den Haag en werken door heel Nederland, onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. Een deel van het werk is bovendien internationaal gericht. De samenwerking verloopt grotendeels online, met een gesprek op locatie wanneer dat zinvol is.",
   },
   {
     q: "Zijn jullie te klein voor mijn bedrijf, of juist te groot?",
@@ -123,7 +123,7 @@ export default function Page() {
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-g200">
                 Voor ondernemers die al goed werk leveren en online willen groeien. Van hoveniers en
-                installateurs tot jachtbouwers en klinieken - de methode blijft hetzelfde, de invulling
+                installateurs tot jachtbouwers en klinieken: de methode blijft hetzelfde, de invulling
                 niet. Kies hieronder wat het dichtst bij jou ligt.
               </p>
             </Reveal>
@@ -216,7 +216,7 @@ export default function Page() {
                   Brandlift werkt voor Nederlandse bedrijven die op kwaliteit concurreren en niet op
                   prijs. In de praktijk zijn dat vakbedrijven en servicebedrijven, premium en visuele
                   merken, en een lange staart aan bedrijven die in geen hokje past. Wat ze delen is niet
-                  hun sector - het zijn deze drie dingen.
+                  hun sector, maar deze drie dingen.
                 </p>
               </Reveal>
             </div>
@@ -340,7 +340,7 @@ export default function Page() {
             <Reveal delay={0.12}>
               <p className="mt-6 text-lg leading-relaxed text-g300">
                 Hier is de aankoop groot en het besluit traag. Men vergelijkt, komt terug, kijkt nog
-                eens - en beslist op indruk voordat er iemand belt. Lokale vindbaarheid is niet het
+                eens, en beslist op indruk voordat er iemand belt. Lokale vindbaarheid is niet het
                 startpunt: positionering, beeld en rust zijn dat wel. En de koper komt net zo vaak uit
                 het buitenland, dus meertaligheid is geen extraatje.
               </p>
@@ -427,7 +427,7 @@ export default function Page() {
                 </span>
                 <p className="text-[0.95rem] leading-relaxed text-g800">
                   <span className="font-bold text-ink">{overig.note}</span> We zeggen eerlijk of we de
-                  juiste partij zijn - ook als het antwoord nee is.
+                  juiste partij zijn, ook als het antwoord nee is.
                 </p>
               </div>
             </Reveal>

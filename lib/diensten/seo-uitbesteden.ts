@@ -67,9 +67,7 @@ export const seoUitbesteden: DienstData = {
       // bron: GBP "Doorlopende SEO"; LSEO r84 ("daarna doorlopend beheren"), r81-85 (pagina's, profiel, vermeldingen)
       "Elke maand kijken we wat de metingen laten zien en kiezen we waar het werk heen gaat. Dat kan een nieuwe dienstpagina zijn of een pagina voor een plaats in je werkgebied, afhankelijk van waar de meting gaten laat zien. Ook je Google Bedrijfsprofiel houden we bij met berichten, foto's en wijzigingen, en waar je gegevens in een gids niet kloppen, zetten we ze recht, omdat twee verschillende adressen vertrouwen kosten.",
       // bron: SDH r116 (sturen op telefoontjes, offerteaanvragen en formulieren; "wat we hebben gedaan en waarom, in gewone taal")
-      "Meten hoort erbij, maar een rapport is geen doel op zich. We sturen op wat je bedrijf merkt: telefoontjes, offerteaanvragen en ingevulde formulieren. Daarom hoor je van ons wat we hebben gedaan en waarom, in gewone taal, en geen lijst met posities die goed oogt maar niets oplevert.",
-      // bron: lib/site.ts aboutFaqs (kantoor in Den Haag, heel Nederland, grotendeels online)
-      "We werken vanuit Den Haag voor bedrijven door heel Nederland. Het werk zelf doen we online, dus waar je zit maakt voor de aanpak niets uit.",
+      "Meten hoort erbij, en we sturen op wat je bedrijf merkt: telefoontjes, offerteaanvragen en ingevulde formulieren. Daarom hoor je van ons wat we hebben gedaan en waarom, in gewone taal.",
     ],
     voorWie: {
       kop: "Dit past bij jou als",
@@ -196,7 +194,7 @@ export const seoUitbesteden: DienstData = {
         "Snelle, veilige techniek",
       ],
     },
-    noot: "Een indicatie. Wat doorlopende SEO voor jou kost, hoor je in een gesprek, voordat je iets tekent.",
+    noot: "Wat doorlopende SEO voor jou kost, hangt af van je markt en je ambitie. Het maandbedrag hoor je vooraf.",
   },
 
   // bron: lib/site.ts reviews; startBij 13 = Josie Jackson (SEO)
@@ -236,8 +234,7 @@ export const seoUitbesteden: DienstData = {
     items: [
       // anker: PAGINAS ("eenmalige basis voor lokale SEO"); bron zin: LSEO FAQ "Zit lokale SEO al in een website"
       { titel: "Eenmalige basis voor lokale SEO", zin: "Wat er in elke website zit: structuur, profiel, gestructureerde data en vermeldingen.", href: LOKALE_SEO },
-      // anker: nieuw, zie bewijs.link
-      { titel: "Nulmeting bij een gevelrestaurateur", zin: "Hoe een meting op 49 punten de keuzes voor een hele site bepaalde.", href: CASE },
+      // De case staat al als bewijs.link op deze pagina (anker "Nulmeting bij een gevelrestaurateur"): één anker per doel.
     ],
   },
 
@@ -248,6 +245,6 @@ export const seoUitbesteden: DienstData = {
     eyebrow: "Gratis groei-analyse",
     kop: ["Is de basis genoeg,", "of mag er meer bij?"],
     tekst:
-      "Of je meer nodig hebt dan de basis, begint bij wat er nu staat. In een gratis gesprek van 30 minuten hoor je waar de grootste lekken in je website en je Google-profiel zitten.",
+      "Of je meer nodig hebt dan de basis, begint bij wat er nu staat. Vraag de gratis groei-analyse aan, dan zie je hoe je website en je Google-profiel het doen tegenover wie er in je regio boven je staat.",
   },
 };

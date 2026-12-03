@@ -10,7 +10,7 @@
 
 import type {
   AanbodData, BewijsData, FaqData, HeroData, Kop, Kruimel, MetaData, MinDrie, MinTwee,
-  PrijsData, ReviewsData, SlotData, VerwantData, WerkwijzeData,
+  PrijsData, ReviewsData, SlotData, VerwantData, VestigingData, WerkwijzeData,
 } from "@/lib/sjablonen/types";
 
 /* ── Uitleg: wat het is en voor wie ── */
@@ -80,4 +80,10 @@ export type DienstData = {
   /** Optioneel: een Offer in het Service-schema. Alleen een echte, openbare
       prijs, bv. { prijs: 0 } voor de gratis groei-analyse. */
   schemaAanbod?: { prijs: number };
+  /** Optioneel: één plaats als areaServed in het Service-schema, voor een
+      pagina met een plaats in title en H1 (bv. "Den Haag"). Zonder dit veld
+      geldt het standaardwerkgebied uit lib/schema.ts. */
+  werkgebied?: string;
+  /** Optioneel: eigen kop en tekst voor de band Vestiging en werkgebied. */
+  vestiging?: VestigingData;
 };

@@ -67,11 +67,9 @@ export const landingspaginaLatenMaken: DienstData = {
       // jij), r76 (reviews en echt werk op de plek waar de twijfel ontstaat), r81 (formulier dat niet meer vraagt
       // dan nodig; twijfel tussen bellen en mailen: beide); WERKWIJZE nodig r135-136 (eigen foto's, geen stock)
       "De opbouw volgt de vragen die een bezoeker zich stelt. Eerst de belofte: zit ik hier goed, en wat krijg ik? Dan het bewijs, met reviews en eigen werk op de plek waar de twijfel ontstaat. En dan de route naar contact, met een formulier dat niet meer vraagt dan nodig. Twijfelt iemand tussen bellen of mailen, dan bieden we beide.",
-      // bron: PAGINAS secties ("wanneer een losse pagina loont: een campagne, één dienst of een advertentie");
-      // METHODE stap 07 (na livegang uit te breiden met advertenties)
-      "Een losse pagina loont als je een campagne draait, als je één dienst apart onder de aandacht wilt brengen, of als je adverteert en de bezoeker niet op je homepage wilt laten zoeken. Na de livegang kun je je site uitbreiden met advertenties, en de landingspagina is de plek waar zo'n advertentie naartoe wijst.",
-      // bron: lib/site.ts aboutPage.practical (Den Haag, heel Nederland, meeste samenwerking online)
-      "We maken landingspagina's vanuit Den Haag, voor bedrijven in heel Nederland. Het meeste overleg gaat online, dus afstand speelt geen rol.",
+      // bron: PAGINAS secties ("wanneer een losse pagina loont: een campagne, één dienst of een advertentie").
+      // Geen bewering dat wij campagnes beheren: de pagina is geschikt voor advertenties, meer niet.
+      "Een losse pagina loont als je een campagne draait, als je één dienst apart onder de aandacht wilt brengen, of als je adverteert en de bezoeker meteen op de juiste plek wilt laten landen. De landingspagina is dan de plek waar je advertentie naartoe wijst.",
     ],
     voorWie: {
       kop: "Een landingspagina past bij je als",
@@ -101,7 +99,7 @@ export const landingspaginaLatenMaken: DienstData = {
         { deel: "kop", label: "Belofte", uitleg: "Eén kop die zegt wat je doet en voor wie. Binnen een paar seconden ziet de bezoeker dat hij goed zit." },
         { deel: "formulier", label: "Formulier", uitleg: "Zichtbaar zonder te scrollen en niet langer dan nodig. Wie al overtuigd is, hoeft niet verder te lezen." },
         { deel: "reviews", label: "Bewijs", uitleg: "Reviews van echte klanten, op de plek waar de twijfel ontstaat." },
-        { deel: "project", label: "Eigen werk", uitleg: "Een project dat bij deze ene dienst hoort, met je eigen foto's in plaats van stockbeelden." },
+        { deel: "project", label: "Eigen werk", uitleg: "Een project dat bij deze ene dienst hoort, met je eigen foto's." },
         { deel: "vragen", label: "Vragen", uitleg: "De vragen die klanten je aan de telefoon ook stellen, met het antwoord eerst." },
         { deel: "contact", label: "Bellen of mailen", uitleg: "Twijfelt iemand, dan kan hij allebei. De actie blijft overal binnen handbereik." },
       ],
@@ -155,7 +153,7 @@ export const landingspaginaLatenMaken: DienstData = {
       },
       {
         titel: "Ontwerp en bouw",
-        wij: "We ontwerpen en bouwen de pagina, snel en mobiel-first, met een formulier dat getest is en niet aangenomen.",
+        wij: "We ontwerpen en bouwen de pagina, snel en mobiel-first, met een formulier dat we zelf testen.",
         jij: "Foto's van je eigen werk en één feedbackronde.",
       },
       {
@@ -182,7 +180,7 @@ export const landingspaginaLatenMaken: DienstData = {
       kop: "Bij een hele website inbegrepen",
       punten: ["Alle teksten, door ons geschreven", "Lokale SEO-basis met je Google Bedrijfsprofiel", "Ontwerp dat vertrouwen wekt"],
     },
-    noot: "Dit zijn indicaties. Je weet vooraf wat het kost en wat je krijgt.",
+    noot: "Dit zijn indicaties. De prijs ligt vast voordat we gaan bouwen.",
   },
 
   // bron: lib/site.ts reviews.items[12] Marina Kuipers ("hoe de website vertrouwen moet opbouwen ... doelgerichter")
@@ -207,10 +205,10 @@ export const landingspaginaLatenMaken: DienstData = {
         a: "Daar staat nog geen vaste vanaf-prijs voor online, want de omvang verschilt per campagne. Of een landingspagina in jouw situatie past en wat hij kost, vraag je in de gratis groei-analyse, waarin we je website en je Google-profiel bekijken. Voor een complete website geldt onze staffel, vanaf €1.500, met de teksten en de lokale SEO-basis erin.",
       },
       {
-        // bron: METHODE stap 07 (advertenties na livegang); GOOGLEADS (landingspagina-ervaring telt mee in de
-        // kwaliteitsscore: relevant en nuttig voor wie klikt)
+        // bron: PAGINAS secties (een losse pagina voor een advertentie); GOOGLEADS (landingspagina-ervaring telt mee
+        // in de kwaliteitsscore: relevant en nuttig voor wie klikt). Geen bewering dat wij campagnes beheren.
         q: "Werkt een landingspagina ook met Google Ads?",
-        a: "Ja, daar is hij vaak voor: een advertentie stuurt de bezoeker naar één pagina die precies over die advertentie gaat. Google weegt bij een zoekadvertentie ook mee hoe relevant en nuttig de pagina is voor wie klikt. Zo verdwalen die klikken niet op je homepage, maar komen ze uit bij de belofte en het formulier waar de advertentie om draaide.",
+        a: "Ja, daar is hij geschikt voor: een advertentie stuurt de bezoeker naar één pagina die precies over die advertentie gaat, met de belofte en het formulier waar de advertentie om draaide. Google weegt bij een zoekadvertentie ook mee hoe relevant en nuttig de pagina is voor wie klikt. Wij bouwen de pagina zo dat hij klaar is voor je advertenties.",
         link: { label: "Google Ads over de kwaliteitsscore", href: "https://support.google.com/google-ads/answer/2404197?hl=nl" },
       },
     ],

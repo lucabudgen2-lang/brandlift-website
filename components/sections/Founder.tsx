@@ -68,7 +68,7 @@ export function Founder() {
                 className="mt-5 text-[1.7rem] leading-[1.07] text-paper sm:text-3xl lg:text-4xl"
                 lines={[
                   { text: "Geen anoniem bureau." },
-                  { text: "Gewoon Luca - die je", className: "text-g500" },
+                  { text: "Gewoon Luca, die je", className: "text-g500" },
                   { text: "site zelf bouwt.", className: "text-blue-text" },
                 ]}
               />

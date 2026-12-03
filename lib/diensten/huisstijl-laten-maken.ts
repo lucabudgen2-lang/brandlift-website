@@ -74,8 +74,6 @@ export const huisstijlLatenMaken: DienstData = {
       "Een goed voorbeeld is gevelrestaurateur Rudy van Esch. Zijn logo uit 2016 bleef, zo hadden we afgesproken. We hebben het originele bestand ontleed en gemeten, en daaruit een merkboek van 28 pagina's gemaakt. Drie kleuren stonden letterlijk in het logo, maar de warme tinten hebben we gemeten op foto's van zijn eigen metselwerk, steen en voeg apart.",
       // bron: BRAND r86 ("Ook bruikbaar als iemand anders er later mee werkt"), r96 ("Wij bouwen die zelf, dus er gaat niets verloren tussen ontwerp en oplevering"); VANESCH r670
       "Alles komt samen in de merkgids: kleurcodes, letters met hun toepassing, het logo en hoe je het wel en niet gebruikt, en de beeldtaal. Die gids is van jou en ook bruikbaar als later iemand anders met je merk werkt. Het merk landt pas echt als het in je website zit, en omdat wij die zelf bouwen, gaat er niets verloren tussen ontwerp en oplevering.",
-      // bron: WERK r175
-      "We zitten in Den Haag en werken voor bedrijven door heel Nederland. Het meeste doen we online, en een gesprek op locatie kan als dat zinvol is, zeker als we bij jou willen zien wat je maakt.",
     ],
     voorWie: {
       kop: "Dit past bij jou als",
@@ -156,7 +154,7 @@ export const huisstijlLatenMaken: DienstData = {
       },
       {
         titel: "Keuzes",
-        wij: "We bepalen waarom een klant voor jou kiest en kiezen daarop een palet, letters en beeldtaal.",
+        wij: "We bepalen waarin je je wilt onderscheiden en kiezen daarop een palet, letters en beeldtaal.",
         jij: "Vertellen wat je doet, voor wie, en wat je zelf belangrijk vindt.",
       },
       {
@@ -179,7 +177,7 @@ export const huisstijlLatenMaken: DienstData = {
     kop: ["Huisstijl en website,", "meestal in één project."],
     // bron: BRAND FAQ "Wat kost een huisstijl laten maken?" (letterlijk)
     intro:
-      "Branding doen we meestal als onderdeel van een websiteproject, dat begint vanaf 1.500 euro. Wat de huisstijl daarin kost, hangt af van hoe ver je wilt gaan. Een los huisstijltraject zonder website kan ook, maar het merk landt pas echt als het in je website zit.",
+      "Branding doen we meestal als onderdeel van een websiteproject, dat begint vanaf €1.500. Wat de huisstijl daarin kost, hangt af van hoe ver je wilt gaan. Een los huisstijltraject zonder website kan ook, maar het merk landt pas echt als het in je website zit.",
     bladTitel: "Indicatie",
     regels: [
       { soort: "calculator", type: "eenvoudig", toelichting: "De huisstijl komt erbij, afhankelijk van hoe ver je wilt gaan." },
@@ -191,7 +189,8 @@ export const huisstijlLatenMaken: DienstData = {
         bedrag: "in overleg",
       },
     ],
-    noot: "Een indicatie. De exacte prijs hoor je in een gesprek, voordat je iets tekent.",
+    // bron: BRAND FAQ kosten (hangt af van hoe ver je wilt gaan); app/voor-wie/vakbedrijven FAQ (vaste prijs voordat we beginnen)
+    noot: "Hoe ver je huisstijl gaat, bepaalt de prijs. Die staat vast voordat we aan het werk gaan.",
   },
 
   // bron: lib/site.ts reviews; startBij 7 = iFinq Finn (website en huisstijl)
@@ -213,7 +212,7 @@ export const huisstijlLatenMaken: DienstData = {
       {
         // bron: BRAND FAQ "Wat kost een huisstijl laten maken?" (letterlijk: vanaf 1.500 euro binnen een websiteproject; los traject kan ook); F2 open, dus geen bedrag voor een los traject
         q: "Wat kost een huisstijl met merkgids?",
-        a: "Meestal maken we de huisstijl als onderdeel van een websiteproject, en dat begint vanaf 1.500 euro. Wat de huisstijl kost, hangt af van hoe ver je wilt gaan: een logo met kleurpalet, of een compleet merk met merkgids en beeldtaal. Een los traject zonder website kan ook, maar het sterkste resultaat komt uit een merk dat in je website landt. In een gratis gesprek hoor je wat het in jouw geval kost.",
+        a: "Meestal maken we de huisstijl als onderdeel van een websiteproject, en dat begint vanaf €1.500. Wat de huisstijl kost, hangt af van hoe ver je wilt gaan: een logo met kleurpalet, of een compleet merk met merkgids en beeldtaal. Een los traject zonder website kan ook, maar het sterkste resultaat komt uit een merk dat in je website landt. In een gratis gesprek hoor je wat het in jouw geval kost.",
       },
       {
         // bron: BRAND r86 ("Ook bruikbaar als iemand anders er later mee werkt"); BRAND FAQ merkgids ("ook als je later met een drukker of een andere partij werkt"); FAQ bestanden
@@ -235,18 +234,21 @@ export const huisstijlLatenMaken: DienstData = {
     items: [
       // anker: PAGINAS ("branding als compleet traject"); bron zin: BRAND r70-96
       { titel: "Branding als compleet traject", zin: "Van positionering en logo tot beeldtaal, doorgevoerd tot in je website.", href: BRANDING },
-      // anker: PAGINAS ("merkboek van Van Esch Gevelrestauratie"); bron zin: VANESCH r611-638
-      { titel: "Merkboek van Van Esch Gevelrestauratie", zin: "Hoe een logo uit 2016 bleef en toch een complete huisstijl kreeg.", href: CASE },
+      // De case staat al als bewijs.link op deze pagina (anker "Merkboek van Van Esch Gevelrestauratie"): één anker per doel.
     ],
   },
 
   aanbod: { ...AANBOD_GROEI_ANALYSE, toonEykelenboom: true },
 
-  // bron: ARCHITECTUUR besluit 7; BOUWBRIEF regel 6
+  // Schema: plaats in title en H1, dus areaServed Den Haag.
+  werkgebied: "Den Haag",
+
+  // bron: ARCHITECTUUR besluit 7; BOUWBRIEF regel 6; lib/sjablonen/aanbod.ts (we bekijken je website, je
+  // Google-profiel en wie er in je regio boven je staat)
   slot: {
     eyebrow: "Gratis groei-analyse",
     kop: ["Klopt je merk", "overal al?"],
     tekst:
-      "Een huisstijl werkt het best op een website die gevonden wordt. In een gratis gesprek van 30 minuten hoor je waar de grootste lekken in je website en je Google-profiel zitten.",
+      "Een huisstijl werkt het best op een website die gevonden wordt. In de gratis groei-analyse leggen we je website en je Google-profiel naast de bedrijven die in je regio boven je staan.",
   },
 };

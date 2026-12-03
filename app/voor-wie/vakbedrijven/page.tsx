@@ -46,7 +46,7 @@ const problemen = [
   {
     nr: "01",
     title: "Je draait op mond-tot-mond",
-    body: "Het werk komt via bekenden, via via en van bestaande klanten. Prima - tot het even stil is. Dan heb je geen knop om aan te draaien, want online komt er niets binnen.",
+    body: "Het werk komt via bekenden, via via en van bestaande klanten. Prima, tot het even stil is. Dan heb je geen knop om aan te draaien, want online komt er niets binnen.",
     gevolg: "Stille maanden kun je niet opvangen",
   },
   {
@@ -79,7 +79,7 @@ const waaroms = [
   {
     icon: "partners",
     title: "Je praat direct met de bouwer",
-    body: "Geen accountmanager die het doorgeeft. Je werkt rechtstreeks met de mensen die je site ontwerpen en bouwen - korte lijnen, snelle antwoorden.",
+    body: "Geen accountmanager die het doorgeeft. Je werkt rechtstreeks met de mensen die je site ontwerpen en bouwen: korte lijnen, snelle antwoorden.",
   },
   {
     icon: "camera",
@@ -133,8 +133,9 @@ const branches: Verdieping[] = [
     id: "gevel-en-restauratie",
     bordje: "Gevel",
     titel: "Gevel en restauratie",
-    // bron: lib/site.ts cases[van-esch] (challenge, direction), gelijk aan /cases/van-esch-gevelrestauratie
-    voor: `Specialistisch gevelwerk leg je niet uit in één regel. Een klant wil begrijpen wat scheurherstel of een knipvoeg inhoudt voordat hij belt. ${vanEsch.client} was goed te vinden op gevelrestauratie, maar onvindbaar op precies dat specialisme. We deden onderzoek, maakten een merkboek, richtten het Google-profiel in en bouwden twintig pagina's die het vak uitleggen, met zijn eigen foto's. Zo bouwen we `,
+    // bron: lib/site.ts cases[van-esch] (challenge, direction); /cases/van-esch-gevelrestauratie r914
+    // ("Rudy werd gevonden op gevelrestauratie, maar niet op zijn specialisme")
+    voor: `Specialistisch gevelwerk leg je niet uit in één regel. Een klant wil begrijpen wat scheurherstel of een knipvoeg inhoudt voordat hij belt. ${vanEsch.client} werd gevonden op gevelrestauratie, maar niet op zijn specialisme: scheurherstel en knipvoeg. We deden onderzoek, maakten een merkboek, richtten het Google-profiel in en bouwden twintig pagina's die het vak uitleggen, met zijn eigen foto's. Zo bouwen we `,
     link: { anker: "sites voor gevel- en restauratiewerk", href: "/voor-wie/gevel-en-restauratie" },
     na: ".",
   },
@@ -177,7 +178,7 @@ const faqs = [
   },
   {
     q: "Ik heb al een website. Kan die beter, of moet er een nieuwe komen?",
-    a: "Dat kijken we eerst na. Soms zit het probleem in losse dingen - onduidelijke teksten, geen bewijs, een onvindbare contactknop - en is dat gericht op te lossen. Vaker zit het in de structuur, en dan is opnieuw bouwen goedkoper dan blijven plakken. Je krijgt daar een eerlijk advies over, ook als dat betekent dat je je huidige site houdt.",
+    a: "Dat kijken we eerst na. Soms zit het probleem in losse dingen, zoals onduidelijke teksten, geen bewijs of een onvindbare contactknop. Dan is dat gericht op te lossen. Vaker zit het in de structuur, en dan is opnieuw bouwen goedkoper dan blijven plakken. Je krijgt daar een eerlijk advies over, ook als dat betekent dat je je huidige site houdt.",
   },
   {
     q: "Ik heb geen tijd om teksten en foto's aan te leveren.",
@@ -185,7 +186,7 @@ const faqs = [
   },
   {
     q: "Krijg ik foto's van mijn eigen werk op de site?",
-    a: "Ja, en dat is precies de bedoeling. Jouw eigen projecten overtuigen veel sterker dan stockbeelden - een klant wil zien wat je in zijn straat of in zijn soort woning hebt gedaan. We hebben zelf een achtergrond in fotografie, dus we denken mee over wat je laat zien.",
+    a: "Ja, en dat is precies de bedoeling. Jouw eigen projecten overtuigen veel sterker dan stockbeelden: een klant wil zien wat je in zijn straat of in zijn soort woning hebt gedaan. We hebben zelf een achtergrond in fotografie, dus we denken mee over wat je laat zien.",
   },
   {
     q: "Werken jullie ook in mijn regio?",
@@ -308,7 +309,7 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.15}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-g200">
-                  Je levert goed werk. Je klanten zijn tevreden. Maar online zie je dat niet terug - en
+                  Je levert goed werk. Je klanten zijn tevreden. Maar online zie je dat niet terug, en
                   de aanvragen komen vooral via via. Wij bouwen websites voor hoveniers, schilders,
                   aannemers en installateurs die daar verandering in willen brengen.
                 </p>
@@ -405,7 +406,7 @@ export default function Page() {
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
                 Wij bouwen websites voor vakbedrijven en servicebedrijven: bedrijven die met hun handen
                 goed werk leveren en het grootste deel van hun klussen uit de eigen regio halen. Denk aan
-                hoveniers, schilders, aannemers, installateurs en dakdekkers - bedrijven waarbij een
+                hoveniers, schilders, aannemers, installateurs en dakdekkers: bedrijven waarbij een
                 offerteaanvraag of een telefoontje het echte doel van de website is.
               </p>
             </Reveal>
@@ -526,7 +527,7 @@ export default function Page() {
             <Reveal delay={0.1}>
               <p className="mt-6 text-lg leading-relaxed text-g600">
                 We bouwen niet voor iedereen. Juist omdat we vooral voor vakbedrijven werken, weten we wat
-                er in jouw markt werkt - en wat niet.
+                er in jouw markt werkt, en wat niet.
               </p>
             </Reveal>
           </div>
@@ -563,14 +564,15 @@ export default function Page() {
                 className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.7rem]"
                 lines={[
                   { text: "Een hovenier uit Den Haag." },
-                  { text: "Van 2 naar 24 aanvragen.", className: "text-blue-text" },
+                  // bron: caseEykelenboom.stat (niet overtypen)
+                  { text: `Van ${caseEykelenboom.stat.from} naar ${caseEykelenboom.stat.to} aanvragen.`, className: "text-blue-text" },
                 ]}
               />
               <Reveal delay={0.14}>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-g300">
                   Hovenier Eykelenboom leverde al jaren goed werk, maar werd online nauwelijks gevonden.
                   We bouwden een compleet nieuw merk en een website met een pagina per dienst en per
-                  werkgebied - precies de structuur uit het overzicht hierboven. Sinds livegang komen de
+                  werkgebied, precies de structuur uit het overzicht hierboven. Sinds livegang komen de
                   aanvragen structureel binnen via Google.
                 </p>
               </Reveal>
@@ -582,7 +584,7 @@ export default function Page() {
                   <span className="text-sm font-semibold text-white/85">{caseEykelenboom.stat.unit}</span>
                 </div>
                 <p className="mt-2 max-w-md text-sm leading-relaxed text-g500">
-                  Resultaat van het complete traject - branding, website en lokale SEO samen.
+                  Resultaat van het complete traject: branding, website en lokale SEO samen.
                 </p>
               </Reveal>
               <Reveal delay={0.26}>
@@ -693,7 +695,7 @@ export default function Page() {
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
                 Een website voor een vakbedrijf begint bij ons{" "}
                 <span className="font-semibold text-paper">vanaf €1.500</span>. Daar zit de lokale
-                SEO-basis, de strategie en het ontwerp al in - je hoeft dat niet los bij te kopen.
+                SEO-basis, de strategie en het ontwerp al in, dus je hoeft dat niet los bij te kopen.
                 Hosting en onderhoud lopen apart via een voordelig maandbedrag, en je site staat meestal
                 binnen 3 tot 4 weken online.
               </p>

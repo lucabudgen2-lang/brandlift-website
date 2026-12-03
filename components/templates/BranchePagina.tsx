@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { FaqBlock } from "@/components/page/blocks";
-import { VestigingBand } from "@/components/sections/VestigingBand";
+import { VestigingBand, VESTIGING_STANDAARD } from "@/components/sections/VestigingBand";
 import { Reviews } from "@/components/sections/Reviews";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { ScrollBrowser } from "@/components/cases/giorgi/ScrollBrowser";
@@ -148,9 +148,8 @@ export function BranchePagina({ data }: { data: BrancheData }) {
       <Reviews id="reviews" tone="light" heading={[data.reviews.kop[0], data.reviews.kop[1]]} intro={data.reviews.intro} startAt={data.reviews.startBij ?? 0} />
       {/* Vestiging en werkgebied (ARCHITECTUUR besluit 9, sectie 8): NAP gelijk
           aan het Google-profiel, geen kaart. bron: lib/site.ts aboutFaqs "Waar zit Brandlift?" */}
-      <VestigingBand eyebrow="Vestiging en werkgebied" kop="Vanuit Den Haag, voor heel Nederland">
-        Ons kantoor staat in Den Haag, maar we bouwen voor bedrijven door heel Nederland. De meeste
-        samenwerking verloopt online, dus afstand speelt zelden een rol.
+      <VestigingBand eyebrow="Vestiging en werkgebied" kop={data.vestiging?.kop ?? VESTIGING_STANDAARD.kop}>
+        {data.vestiging?.tekst ?? VESTIGING_STANDAARD.tekst}
       </VestigingBand>
       <FaqBlock faqs={data.faq.vragen} tone="dark" heading={data.faq.kop} />
       {data.verwant && <VerwanteDiensten verwant={data.verwant} />}

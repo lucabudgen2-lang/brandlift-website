@@ -70,19 +70,19 @@ export const websiteteksten: DienstData = {
     // bron: vanesch.ts tijdlijn 15 okt ("Alle teksten herschreven: meer vertellen, minder opsommen");
     // CASE r770 (tekst die het vak uitlegt zoals Rudy het aan een klant uitlegt)
     inleiding:
-      "Een goede websitetekst klinkt als jij die een klant uitlegt hoe je werkt, niet als een rij losse feitjes.",
+      "Een goede websitetekst klinkt zoals jij een klant uitlegt hoe je werkt: meer vertellen, minder opsommen.",
     alineas: [
-      // bron: vanesch.ts fases ("Eén formulier in 19 delen, al half ingevuld met wat we wisten"); CASE-E intake;
-      // WERKWIJZE fase 1 (gesprek van een half uur)
-      "Daarom schrijven we niet vanuit een sjabloon, maar vanuit jouw materiaal. Je krijgt een formulier over je werk en je klanten, waarin we alvast invullen wat we uit het eerste gesprek weten. Daarna praten we een half uur door over de klussen die je het liefst doet en de vragen die klanten je aan de telefoon stellen. Uit die twee halen we de woorden die jij zelf gebruikt.",
+      // bron: vanesch.ts fases ("Eén formulier in 19 delen, al half ingevuld met wat we wisten"); CASE-E intake.
+      // Geen duur van het gesprek: daar is voor teksten geen bron voor.
+      "Daarom schrijven we vanuit jouw materiaal. Je krijgt een formulier over je werk en je klanten, waarin we alvast invullen wat we uit het eerste gesprek weten. Daarna praten we door over de klussen die je het liefst doet en de vragen die klanten je aan de telefoon stellen. Uit die twee halen we de woorden die jij zelf gebruikt.",
       // bron: WERKWIJZE r582-586 ("Jij corrigeert alleen waar we jouw vak nog niet goed genoeg begrijpen");
       // CASE r770 ("Rudy leest mee; schrijven doen wij")
       "Wij weten hoe je een pagina opbouwt en waar je klant op zoekt. Jij weet hoe je vak werkt. Dus wat er over je vak op de site staat, komt van jou: jij leest mee en corrigeert waar we het nog niet goed genoeg begrijpen, en wij schrijven.",
       // bron: vanesch.ts pijlers ("Echte vragen van huiseigenaren als kop, het antwoord eerst"; "elk met één
       // onderwerp en één zoekterm"); WERKWIJZE fase 3 r67 (regel voor regel nagekeken voordat we hem laten zien)
       "Elke pagina krijgt één onderwerp, met de vragen die klanten echt stellen als kop en het antwoord eerst. En voordat je een tekst te zien krijgt, is hij regel voor regel nagekeken.",
-      // bron: FACTS (NL en EN, vertalers voor andere talen); lib/site.ts aboutPage.practical (Den Haag, heel Nederland)
-      "We schrijven in het Nederlands en het Engels, en schakelen voor andere talen professionele vertalers in. Dat doen we vanuit Den Haag, voor bedrijven in heel Nederland.",
+      // bron: FACTS (NL en EN, vertalers voor andere talen). Vestiging en werkgebied staan in de band van het sjabloon.
+      "We schrijven in het Nederlands en het Engels, en schakelen voor andere talen professionele vertalers in.",
     ],
     voorWie: {
       kop: "Dit past bij je als",
@@ -124,20 +124,21 @@ export const websiteteksten: DienstData = {
   // bron: vanesch.ts opleveringen ("Teksten voor 20 pagina's"), onboardingStats (19 delen, 31 vooraf ingevuld),
   // onboardingKoppelingen ("Onzichtbaar restaureren, dat is eigenlijk altijd mijn doel." -> grote kop van de
   // homepage), tijdlijn 15 okt (alle teksten herschreven: meer vertellen, minder opsommen); CASE r770 (Rudy leest
-  // mee; schrijven doen wij). Beeld: de scheurherstelpagina (site-voorna.jpg, ook op de casepagina).
+  // mee; schrijven doen wij). Beeld: uitsnede van de scheurherstelpagina (site-voorna.jpg, ook op de casepagina),
+  // zonder kopbalk, bijschrift en belknop: geen telefoonnummer, jaartal, garantie of reviewscore.
   // Anker: PAGINAS interne_links_uit[1]. Geen prijzen, telefoons, partijen of resultaten.
   bewijs: {
     eyebrow: "Uit eigen werk",
     kop: ["Van Esch Gevelrestauratie:", "teksten in zijn eigen woorden."],
     tekst:
-      "Rudy van Esch vulde ons formulier in, en wij schreven de teksten voor zijn hele site. Zijn eigen zin “Onzichtbaar restaureren, dat is eigenlijk altijd mijn doel” werd de grote kop van zijn homepage. Rudy las mee, schrijven deden wij, en halverwege herschreven we alle teksten: meer vertellen, minder opsommen.",
+      "Rudy van Esch vulde ons formulier in, en wij schreven de teksten voor zijn hele site. Zijn eigen zin “Onzichtbaar restaureren, dat is eigenlijk altijd mijn doel” werd de grote kop van zijn homepage. Rudy las mee, schrijven deden wij. Daarna gingen alle teksten nog een keer door de pen: meer vertellen, minder opsommen.",
     klant: "R. van Esch Gevelrestauratie",
     domein: "vaneschgevelrestauratie.nl",
     beeld: {
-      src: "/images/cases/vanesch/site-voorna.jpg",
-      alt: "De pagina over scheurherstel op de website van R. van Esch Gevelrestauratie, met tekst en een voor-en-naschuif",
+      src: "/images/cases/vanesch/site-voorna-schuif.jpg",
+      alt: "De pagina over scheurherstel op de website van R. van Esch Gevelrestauratie, met de kop en een voor-en-naschuif",
       breedte: 1440,
-      hoogte: 900,
+      hoogte: 662,
     },
     feiten: [
       { waarde: "20", label: "pagina's tekst, door ons geschreven" },
@@ -164,7 +165,7 @@ export const websiteteksten: DienstData = {
       {
         titel: "Gesprek",
         wij: "We vragen door op de klussen die je het liefst doet en de vragen die klanten je aan de telefoon stellen.",
-        jij: "Een half uur over je vak.",
+        jij: "Tijd om over je vak te vertellen.",
       },
       {
         titel: "Zoekwoorden",
@@ -214,12 +215,12 @@ export const websiteteksten: DienstData = {
         // bron: FACTS (Luca 27 nov: teksten in de bouwprijs); WERKWIJZE fase 2 r54 ("niet als opvulling achteraf,
         // maar als onderdeel van het ontwerp, geschreven op wat je klant intikt bij Google")
         q: "Zitten de teksten in de prijs van een website?",
-        a: "Ja. Bij elke website die we bouwen schrijven we alle teksten zelf, en dat zit in de bouwprijs. Je betaalt er dus niet apart voor. Dat hoort ook zo, want de teksten zijn bij ons geen opvulling achteraf. We schrijven ze tegelijk met het ontwerp, op wat je klant intikt bij Google, zodat tekst en pagina bij elkaar passen.",
+        a: "Ja. Bij elke website die we bouwen schrijven we alle teksten zelf, en dat zit in de bouwprijs. Je betaalt er dus niet apart voor. Dat hoort ook zo, want bij ons horen de teksten bij het ontwerp. We schrijven ze tegelijk, op wat je klant intikt bij Google, zodat tekst en pagina bij elkaar passen.",
       },
       {
         // bron: vanesch.ts fases (formulier, al half ingevuld); WERKWIJZE fase 1, r582-586, nodig r135-136
         q: "Moet ik zelf iets aanleveren voor de teksten?",
-        a: "Weinig. Je vult een formulier in over je werk en je klanten, en we voeren een gesprek van een half uur. Wat we al weten, staat alvast in het formulier, zodat jij vooral aanvult en verbetert. Daarna lees je de teksten en corrigeer je waar we je vak nog niet goed genoeg begrijpen. Foto's van je eigen werk helpen altijd.",
+        a: "Weinig. Je vult een formulier in over je werk en je klanten, en we voeren een gesprek over je vak. Wat we al weten, staat alvast in het formulier, zodat jij vooral aanvult en verbetert. Daarna lees je de teksten en corrigeer je waar we je vak nog niet goed genoeg begrijpen. Foto's van je eigen werk helpen altijd.",
       },
       {
         // bron: F4 open, dus neutraal en naar de groei-analyse (bouwbrief regel 5 en 6)
@@ -236,7 +237,7 @@ export const websiteteksten: DienstData = {
         // bron: vanesch.ts pijlers (één onderwerp en één zoekterm), CASE r271-274 (titels als lijsten met
         // zoekwoorden); GOOGLE (people-first, niet om rankings te manipuleren)
         q: "Wat zijn SEO-teksten precies?",
-        a: "Teksten die gevonden worden omdat ze antwoord geven op wat mensen zoeken. Het zoekwoord staat in de titel en de kop, en de rest schrijven we voor de lezer. Google zegt zelf dat het teksten wil belonen die voor mensen zijn gemaakt, niet teksten die alleen bedoeld zijn om hoger te komen. Een titel vol zoekwoorden helpt dus niet.",
+        a: "Teksten die gevonden worden omdat ze antwoord geven op wat mensen zoeken. Het zoekwoord staat in de titel en de kop, en de rest schrijven we voor de lezer. Google zegt zelf dat het teksten wil belonen die voor mensen zijn gemaakt. Eén zoekterm in de titel en de rest voor de lezer: daar kom je het verst mee.",
         link: { label: "Google over teksten voor mensen", href: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
       },
     ],
@@ -262,6 +263,6 @@ export const websiteteksten: DienstData = {
     eyebrow: "Gratis groei-analyse",
     kop: ["Zegt je site nu", "waarom jij?"],
     tekst:
-      "In de gratis groei-analyse bekijken we je website en je Google-profiel. Je hoort of je teksten uitleggen waarom een klant voor jou kiest, en waar de grootste lekken zitten.",
+      "In de gratis groei-analyse bekijken we je website en je Google-profiel. Je hoort of je teksten een bezoeker overtuigen, en waar aanvragen nu blijven liggen.",
   },
 };

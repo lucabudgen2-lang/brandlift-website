@@ -174,7 +174,7 @@ export const hoveniers: BrancheData = {
     // bron: CASE r50-57 (opleveringen) en r420-423; geen resultaten
     feiten: [
       { waarde: "34", label: "pagina's, met een eigen pagina per dienst en per werkgebied" },
-      { waarde: "Merk", label: "nieuw logo en huisstijl, tot op de bus en het werkshirt" },
+      { waarde: "Merk", label: "nieuw logo en huisstijl, doorgevoerd tot op de bus en het werkshirt" },
       { waarde: "Profiel", label: "Google Bedrijfsprofiel aangemaakt en ingericht" },
       { waarde: "Teksten", label: "alle teksten door ons geschreven" },
     ],
@@ -299,7 +299,7 @@ export const hoveniers: BrancheData = {
       {
         // bron: VAK r120-123 (Den Haag, heel Nederland, grotendeels online, rond jouw werkgebied); SITE r19-21
         q: "Werken jullie ook voor hoveniers buiten Den Haag?",
-        a: "Ja. Ons kantoor staat in Den Haag, maar we bouwen voor hoveniers in heel Nederland. De samenwerking gaat grotendeels online, dus afstand speelt zelden een rol. Je site bouwen we wel rond jouw eigen werkgebied, zodat je gevonden wordt in de plaatsen waar je echt komt en niet in een stad waar je nooit werkt.",
+        a: "Ja. Ons kantoor staat in Den Haag, maar we bouwen voor hoveniers in heel Nederland. De samenwerking gaat grotendeels online, dus afstand speelt zelden een rol. Je site bouwen we wel rond jouw eigen werkgebied, zodat je gevonden wordt in de plaatsen waar je echt komt.",
       },
     ],
   },
@@ -307,10 +307,18 @@ export const hoveniers: BrancheData = {
   // bron: lib/sjablonen/aanbod.ts; Eykelenboom-regel bij de knop (ARCH besluit 7)
   aanbod: { ...AANBOD_GROEI_ANALYSE, toonEykelenboom: true },
 
+  // Band Vestiging en werkgebied, eigen zin. bron: lib/site.ts aboutFaqs "Waar zit Brandlift?" (kantoor in Den Haag,
+  // heel Nederland, meeste samenwerking online); lib/site.ts caseEykelenboom.location (Den Haag)
+  vestiging: {
+    kop: "Vanuit Den Haag, voor hoveniers in het hele land",
+    tekst:
+      "Ons kantoor staat in Den Haag, net als Hovenier Eykelenboom. Voor hoveniers verder weg verloopt de samenwerking grotendeels online.",
+  },
+
   slot: {
     eyebrow: "Gratis groei-analyse",
     kop: ["Waar blijven jouw", "aanvragen liggen?"],
-    // bron: BOUWBRIEF regel 6
-    tekst: "We bekijken je website en je Google-profiel en lopen de grootste lekken met je door in een gesprek van 30 minuten. Gratis en vrijblijvend.",
+    // bron: lib/sjablonen/aanbod.ts AANBOD_GROEI_ANALYSE (punten, ondertitel)
+    tekst: "We leggen je website en je Google-profiel naast de hoveniers die in je regio boven je staan. Je hoort waar aanvragen blijven liggen en wat wij eraan zouden doen. Gratis en vrijblijvend.",
   },
 };

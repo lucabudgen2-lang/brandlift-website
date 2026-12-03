@@ -211,7 +211,7 @@ export function KostenCalculator() {
                       on={!input.seoUitgebreid}
                       onClick={() => setInput((s) => ({ ...s, seoUitgebreid: false }))}
                       label="Basis"
-                      desc="Schema, vermeldingen en Google Bedrijfsprofiel - zit er altijd in"
+                      desc="Schema, vermeldingen en Google Bedrijfsprofiel: zit er altijd in"
                       tag="inbegrepen"
                     />
                     <OptionCard
@@ -343,7 +343,7 @@ export function KostenCalculator() {
                         <div data-turnstile className="mt-3 empty:hidden" />
                         {sendState === "error" && (
                           <p className="mt-2 text-xs text-red-400">
-                            Versturen lukte niet - probeer het nog eens of mail ons direct.
+                            Versturen lukte niet, probeer het nog eens of mail ons direct.
                           </p>
                         )}
                       </form>

@@ -103,11 +103,11 @@ const faqs = [
   },
   {
     q: "Kan ik ook maar één dienst afnemen?",
-    a: "Ja. De meeste trajecten zijn een complete website inclusief lokale SEO-basis, maar losse branding of alleen doorlopende SEO kan ook. In het groeigesprek hoor je eerlijk wat in jouw geval zinvol is - en wanneer je met minder toe kunt.",
+    a: "Ja. De meeste trajecten zijn een complete website inclusief lokale SEO-basis, maar losse branding of alleen doorlopende SEO kan ook. In de gratis groei-analyse bekijken we je website en je Google-profiel, en hoor je eerlijk wat in jouw geval zinvol is. Ook wanneer je met minder toe kunt.",
   },
   {
     q: "Wat kost het?",
-    a: "Een website begint bij 1.500 euro exclusief BTW. Wat jouw traject kost hangt af van het type site, het aantal diensten en werkgebieden en of er maatwerk bij komt. Je krijgt altijd een vaste prijs voordat we beginnen, dus geen nacalculatie achteraf.",
+    a: "Een website begint bij €1.500 exclusief btw. Wat jouw traject kost hangt af van het type site, het aantal diensten en werkgebieden en of er maatwerk bij komt. Je krijgt altijd een vaste prijs voordat we beginnen, dus geen nacalculatie achteraf.",
     link: { label: "Bereken een prijsindicatie", href: "/website-kosten-calculator" },
   },
   {
@@ -116,12 +116,12 @@ const faqs = [
   },
   {
     q: "Hoe lang duurt een traject?",
-    a: "Meestal drie tot vier weken van het eerste gesprek tot livegang. De doorlooptijd hangt vooral af van hoe snel we beeldmateriaal en feedback van je terugkrijgen - het bouwen zelf is zelden de vertragende factor.",
+    a: "Meestal drie tot vier weken van het eerste gesprek tot livegang. De doorlooptijd hangt vooral af van hoe snel we beeldmateriaal en feedback van je terugkrijgen. Het bouwen zelf is zelden de vertragende factor.",
     link: { label: "Bekijk de werkwijze stap voor stap", href: "/werkwijze" },
   },
   {
     q: "Werken jullie alleen in Den Haag?",
-    a: "Nee. We zitten in Den Haag en werken door heel Nederland - onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven - en een deel van het werk is internationaal gericht. De samenwerking verloopt grotendeels online.",
+    a: "Nee. We zitten in Den Haag en werken door heel Nederland, onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. Een deel van het werk is internationaal gericht. De samenwerking verloopt grotendeels online.",
   },
 ];
 
@@ -164,7 +164,7 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.2}>
               <ul className="mt-7 flex flex-wrap gap-2.5">
-                {["Vanaf 1.500 euro", "Live in 3 tot 4 weken", "Geen wachtlijst", "Eén vast aanspreekpunt"].map((chip) => (
+                {["Vanaf €1.500", "Live in 3 tot 4 weken", "Geen wachtlijst", "Eén vast aanspreekpunt"].map((chip) => (
                   <li
                     key={chip}
                     className="inline-flex items-center gap-2 chamf-sm border border-[var(--color-line-strong)] bg-s1/70 px-3.5 py-2 text-sm font-medium text-g100 backdrop-blur-sm"
@@ -259,7 +259,7 @@ export default function Page() {
               </p>
               <p className="relative mt-3 text-base leading-relaxed text-white/85">
                 Wij lossen geen kwaliteitsprobleem op. We zorgen dat de kwaliteit die er al is ook
-                online te zien is - bij vakbedrijven, premium merken en alles daartussenin.
+                online te zien is: bij vakbedrijven, premium merken en alles daartussenin.
               </p>
               <div className="relative mt-7 flex flex-wrap gap-2.5">
                 {[

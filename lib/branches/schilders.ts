@@ -17,8 +17,10 @@
              Kwast: schilders, Leiden, kern)
    - SITE  = lib/site.ts (cases De Reizende Kwast r373-384)
    - SHOT  = public/images/voorbeelden/reizende-kwast.jpg, het schermbeeld
-             dat /voorbeelden toont (menu met Diensten, Werkgebied en
-             Projecten; formulier naast de openingstekst; belknop)
+             dat /voorbeelden toont. Alleen als beeld gebruikt: over DRK
+             staat in de tekst alleen wat VB, GAL en SITE letterlijk zeggen
+             (schildersbedrijf in Leiden; online net zo vakkundig als op de
+             steiger; merkuitstraling en heldere dienstenstructuur; live).
    - VAK   = app/voor-wie/vakbedrijven/page.tsx
    - WW    = app/werkwijze/page.tsx
    - CALC  = lib/calculator.ts
@@ -56,7 +58,9 @@ export const schilders: BrancheData = {
     intro:
       "Een website laten maken voor je schildersbedrijf loont pas als hij werk oplevert. Je klant zoekt een schilder in zijn eigen plaats en wil zien wat je maakt voordat hij belt. Daarom zetten we binnen- en buitenwerk elk op een eigen pagina, met foto's van je eigen projecten en de plaatsen waar je werkt.",
     voordelen: ["Een pagina per dienst", "Foto's van je eigen projecten", "Je werkgebied bij naam"],
-    // geen eigen foto van een schilder beschikbaar: het sjabloon valt terug op de kantoorfoto
+    // bron: GAL r71 (het schermbeeld van De Reizende Kwast dat /voorbeelden toont), als achtergrond.
+    // Uitsnede reizende-kwast-hero.jpg (y 250-880): zonder de balken met telefoonnummer en de belknoppen onderaan.
+    beeld: { src: "/images/voorbeelden/reizende-kwast-hero.jpg", positie: "center" },
   },
 
   /* ZO ZOEKT JOUW KLANT
@@ -114,8 +118,8 @@ export const schilders: BrancheData = {
       breedte: 1440,
       hoogte: 1000,
       domein: "dereizendekwast-schilders.nl",
-      // bron: SHOT (menu met Diensten, Werkgebied en Projecten)
-      bijschrift: "dereizendekwast-schilders.nl, gebouwd door Brandlift. In het menu staan de diensten, het werkgebied en de projecten.",
+      // bron: GAL r68-72 (domein, Leiden), SITE (gebouwd door Brandlift)
+      bijschrift: "dereizendekwast-schilders.nl, de site die we bouwden voor een schildersbedrijf in Leiden.",
     },
     punten: [
       {
@@ -134,9 +138,9 @@ export const schilders: BrancheData = {
         tekst: "Echte foto's van echt werk. Bij een schildersbedrijf is het opgeleverde werk het sterkste argument dat je hebt, dus dat krijgt de ruimte op de site.",
       },
       {
-        // bron: SHOT (formulier naast de openingstekst, belknop); VB kenmerk 04 r50-54
+        // bron: VB kenmerk 04 r50-54 ("Dezelfde uitnodiging keert door de hele site terug")
         titel: "Contact zonder zoeken",
-        tekst: "Op de site van De Reizende Kwast staat het aanvraagformulier meteen naast de openingstekst, en onder die tekst een belknop. Dezelfde uitnodiging keert op elke pagina terug, zodat geen bezoeker vastloopt.",
+        tekst: "Op elke pagina staat dezelfde uitnodiging om contact op te nemen. Zo heeft elke pagina een logische volgende stap, en loopt een bezoeker nergens vast.",
       },
     ],
   },
@@ -144,9 +148,11 @@ export const schilders: BrancheData = {
   bewijs: {
     eyebrow: "Uit eigen werk",
     kop: ["De Reizende Kwast,", "Leiden."],
-    // bron: SITE r376-378 (zonder website die het vakmanschap overtuigend liet zien; merkuitstraling en heldere dienstenstructuur); VB r31 en r131-133 (echte, live sites, zelf te openen). Geen resultaten.
+    // bron: SITE r429-433 (ambachtelijk schildersbedrijf zonder website die het vakmanschap overtuigend liet zien;
+    // merkuitstraling en heldere dienstenstructuur); GAL r68 en r73 (Leiden; online net zo vakkundig als op de
+    // steiger). Geen resultaten, geen beschrijving van schermen.
     tekst:
-      "Een ambachtelijk schildersbedrijf zonder website die zijn vakmanschap overtuigend liet zien. We gaven het een uitstraling die bij het werk past en een heldere opbouw van de diensten. De site staat live, dus je kunt er zelf doorheen klikken, net als bij de andere voorbeelden die we laten zien.",
+      "De Reizende Kwast is een ambachtelijk schildersbedrijf in Leiden, dat geen website had die het vakmanschap overtuigend liet zien. Het moest online net zo vakkundig overkomen als op de steiger. Daarom kreeg het een eigen merkuitstraling en een heldere dienstenstructuur.",
     klant: "De Reizende Kwast",
     domein: "dereizendekwast-schilders.nl",
     beeld: {
@@ -156,11 +162,11 @@ export const schilders: BrancheData = {
       breedte: 1440,
       hoogte: 1000,
     },
-    // bron: SITE r376-383, SHOT; geen cijfers, geen resultaten
+    // bron: SITE r429-433 (sector, merkuitstraling, dienstenstructuur); GAL r68 (Leiden); geen cijfers, geen resultaten
     feiten: [
-      { waarde: "Merk", label: "een uitstraling die past bij het vakmanschap" },
-      { waarde: "Diensten", label: "een heldere opbouw, met diensten en werkgebied in het menu" },
-      { waarde: "Live", label: "zelf te openen, geen ontwerp op papier" },
+      { waarde: "Merk", label: "een eigen merkuitstraling" },
+      { waarde: "Diensten", label: "een heldere dienstenstructuur" },
+      { waarde: "Leiden", label: "een ambachtelijk schildersbedrijf" },
     ],
     // anker: paginas.json interne_links_uit (alleen de eerste letter als hoofdletter)
     link: { label: "Voorbeeld van een schilderssite", href: "/voorbeelden" },
@@ -247,9 +253,10 @@ export const schilders: BrancheData = {
     kop: "Vragen van schilders.",
     vragen: [
       {
-        // bron: VB kenmerken r33-55; SHOT; paginas.json meta (binnen- en buitenwerk)
+        // bron: VB kenmerken r33-55 ("wat je op deze sites terugziet", ook op de site van De Reizende Kwast);
+        // paginas.json meta (binnen- en buitenwerk)
         q: "Wat moet er op de website van een schilder staan?",
-        a: "Een eigen pagina per dienst, bijvoorbeeld voor binnen- en buitenwerk, de plaatsen waar je werkt en foto's van je eigen projecten. En op elke pagina een duidelijke weg naar contact, met een formulier en je nummer. Op de site van De Reizende Kwast zie je dat terug: diensten, werkgebied en projecten staan in het menu, het formulier naast de openingstekst.",
+        a: "Een eigen pagina per dienst, bijvoorbeeld voor binnen- en buitenwerk, de plaatsen waar je werkt en foto's van je eigen projecten. En op elke pagina een duidelijke weg naar contact, met een formulier en je nummer. Die vier dingen vind je ook terug op de site die we bouwden voor De Reizende Kwast, een schildersbedrijf in Leiden.",
       },
       {
         // bron: CALC r42-55 (vanaf €1.500 en vanaf €2.000), r90-96, r115
@@ -276,6 +283,14 @@ export const schilders: BrancheData = {
 
   // bron: lib/sjablonen/aanbod.ts; Eykelenboom-regel bij de knop (ARCH besluit 7, paginas.json secties "Eykelenboom-regel bij de knop")
   aanbod: { ...AANBOD_GROEI_ANALYSE, toonEykelenboom: true },
+
+  // Band Vestiging en werkgebied, eigen zin. bron: lib/site.ts aboutFaqs "Waar zit Brandlift?" (kantoor in Den Haag,
+  // heel Nederland, meeste samenwerking online); GAL r68 (De Reizende Kwast, Leiden)
+  vestiging: {
+    kop: "Vanuit Den Haag, voor schilders in het hele land",
+    tekst:
+      "Ons kantoor staat in Den Haag, en De Reizende Kwast zit in Leiden. Voor schilders verder weg verloopt de samenwerking grotendeels online.",
+  },
 
   slot: {
     eyebrow: "Gratis groei-analyse",

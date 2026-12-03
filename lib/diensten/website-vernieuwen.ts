@@ -57,18 +57,18 @@ export const websiteVernieuwen: DienstData = {
     kop: ["Een nieuwe site,", "op wat al werkt."],
     // bron: GBP beschrijving ("Je hebt al een website, maar hij levert weinig op. We bouwen hem opnieuw op")
     inleiding:
-      "Een website vernieuwen is bij ons geen nieuw jasje over de oude pagina's. We bouwen de site opnieuw op, maar nemen mee wat Google en je klanten al van je kennen.",
+      "Een website vernieuwen betekent bij ons: de site opnieuw opbouwen, en meenemen wat Google en je klanten al van je kennen.",
     alineas: [
       // bron: CASE r271-274 (52 pagina's, Google liet er een stuk of tien zien, vier over hetzelfde onderwerp);
       // GBP ("We bouwen hem opnieuw op vanuit je positionering"); WERKWIJZE fase 1 (sitemap vóór ontwerp)
-      "Neem de oude site van Van Esch Gevelrestauratie. Die was in de loop der jaren gegroeid tot 52 pagina's, maar Google liet er maar een stuk of tien van zien, en vier pagina's gingen over hetzelfde onderwerp. Meer pagina's leverden dus niet meer op. Daarom begint een vernieuwing bij de vraag waarom een klant voor jou kiest, en pas daarna bij het ontwerp.",
+      "Neem de oude site van Van Esch Gevelrestauratie. Die was in de loop der jaren gegroeid tot 52 pagina's, maar Google liet er maar een stuk of tien van zien, en vier pagina's gingen over hetzelfde onderwerp. Meer pagina's leverden dus niet meer op. Daarom begint een vernieuwing bij je positionering, en pas daarna bij het ontwerp.",
       // bron: GBP ("bestaande pagina's die bezoekers trekken krijgen een doorverwijzing, zodat je niets kwijtraakt");
       // CASE r845 (domein en e-mail bleven waar ze waren); CASE review Rudy (profiel aangepast)
-      "Dat betekent niet dat alles weg moet. Pagina's die bezoekers trekken, je domein, je e-mailadres, je Google-profiel en je reviews heb je in de loop der jaren opgebouwd. Wat al werkt, krijgt een plek in de nieuwe opbouw of een doorverwijzing, zodat je niets kwijtraakt.",
+      "Wat je in de loop der jaren hebt opgebouwd, nemen we mee: pagina's die bezoekers trekken, je domein, je e-mailadres, je Google-profiel en je reviews. Wat al werkt, krijgt een plek in de nieuwe opbouw of een doorverwijzing, zodat je niets kwijtraakt.",
       // bron: CONVERSIE faq "Kunnen jullie mijn bestaande website optimaliseren?"; HUB faq r808-811
-      "Soms is opnieuw bouwen niet eens nodig. Zit het probleem in een paar pagina's of in de route naar contact, dan lossen gerichte aanpassingen het op. Zit het in de structuur, dan is een herbouw voordeliger. Dat zeggen we eerlijk, ook als het advies is dat je bij je huidige site blijft.",
-      // bron: CALC included (teksten, lokale SEO-basis); lib/site.ts aboutPage.practical (Den Haag, heel Nederland, online)
-      "Teksten en de lokale SEO-basis zitten erin, net als bij een nieuwe website, dus die hoef je niet apart in te kopen. We werken vanuit Den Haag voor bedrijven in heel Nederland, en de meeste samenwerking verloopt online.",
+      "Soms volstaat minder dan een herbouw. Zit het probleem in een paar pagina's of in de route naar contact, dan lossen gerichte aanpassingen het op. Zit het in de structuur, dan is een herbouw voordeliger. Dat zeggen we eerlijk, ook als het advies is dat je bij je huidige site blijft.",
+      // bron: CALC included (teksten, lokale SEO-basis). Vestiging en werkgebied staan in de band van het sjabloon.
+      "Teksten en de lokale SEO-basis zitten erin, net als bij een nieuwe website, dus die hoef je niet apart in te kopen.",
     ],
     voorWie: {
       kop: "Vernieuwen past bij je als",
@@ -96,7 +96,7 @@ export const websiteVernieuwen: DienstData = {
   tekening: {
     eyebrow: "Wat blijft, wat verandert",
     kop: ["Vernieuwen zonder", "opnieuw te beginnen."],
-    intro: "Links wat je nu hebt, rechts wat er na het vernieuwen staat. Wat in Google al werkt, verdwijnt niet.",
+    intro: "Links wat je nu hebt, rechts wat er na het vernieuwen staat. Wat in Google al werkt, blijft.",
     bijschrift: "Een werktekening van een vernieuwing, met de voorbeelden uit de case van Van Esch Gevelrestauratie.",
     tekening: {
       soort: "voor-na",
@@ -116,6 +116,8 @@ export const websiteVernieuwen: DienstData = {
   // voor elk van de 52 adressen), r845 (domein en e-mail bleven); vanesch.ts pijlers (twintig pagina's, één onderwerp),
   // samenwerkingStats (2 gesprekken); citaat: lib/site.ts reviews.items Rudy van Esch (woordelijk fragment);
   // anker: PAGINAS interne_links_uit[1]. Geen prijzen, telefoons, partijen of resultaten.
+  // Beeld: uitsnede van site-kaart.jpg (de kaart op de projectenpagina, CASE via vanesch.ts eigenElementen
+  // "De kaart van zijn werk"), zonder kopbalk en belknop: geen telefoonnummer, jaartal, garantie of reviewscore.
   bewijs: {
     eyebrow: "Uit eigen werk",
     kop: ["Van Esch Gevelrestauratie:", "een oude site van 52 pagina's."],
@@ -124,10 +126,10 @@ export const websiteVernieuwen: DienstData = {
     klant: "R. van Esch Gevelrestauratie",
     domein: "vaneschgevelrestauratie.nl",
     beeld: {
-      src: "/images/cases/vanesch/site-home.jpg",
-      alt: "Homepage van de vernieuwde website van R. van Esch Gevelrestauratie",
+      src: "/images/cases/vanesch/site-kaart-schoon.jpg",
+      alt: "De kaart op de projectenpagina van de vernieuwde website van R. van Esch Gevelrestauratie, met een stip voor elke plaats waar Rudy een project deed",
       breedte: 1440,
-      hoogte: 900,
+      hoogte: 676,
     },
     feiten: [
       { waarde: "52", label: "oude adressen, elk met een doorverwijzing" },
@@ -237,10 +239,11 @@ export const websiteVernieuwen: DienstData = {
       },
       {
         // bron: FACTS (meestal 3-4 weken); WERKWIJZE faq r150-151 (tempo hangt af van beeld en feedback;
-        // groter maatwerk met meertaligheid of koppelingen duurt langer, dat hoor je vooraf); CASE Van Esch
-        // (52 oude adressen, start sep, live 18 nov: een grote overstap duurt langer)
+        // groter maatwerk met meertaligheid of koppelingen duurt langer, dat hoor je vooraf); CASE r141-145 en
+        // vanesch.ts samenwerkingStats ("7 weken van akkoord tot livegang"), pijlers (twintig pagina's), CASE r780
+        // (doorverwijzing voor elk van de 52 adressen uit de oude sitemap)
         q: "Hoe lang duurt het vernieuwen van een website?",
-        a: "Meestal drie tot vier weken, van het eerste gesprek tot de livegang. Het tempo hangt vooral af van hoe snel we beeld en feedback van je terugkrijgen. Heeft je oude site veel adressen die een doorverwijzing nodig hebben, of wordt het maatwerk met meertaligheid of koppelingen, dan trekken we langer uit. Dat hoor je dan vooraf, niet halverwege.",
+        a: "Meestal drie tot vier weken, van het eerste gesprek tot de livegang. Het tempo hangt vooral af van hoe snel we beeld en feedback van je terugkrijgen. Een grote site duurt langer: bij Van Esch Gevelrestauratie kwamen er twintig nieuwe pagina's en kregen 52 oude adressen een doorverwijzing, en daar zaten zeven weken tussen akkoord en livegang. Hoe lang het bij jou wordt, hoor je vooraf.",
       },
     ],
   },

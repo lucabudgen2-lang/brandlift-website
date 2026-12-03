@@ -43,7 +43,7 @@ const vasteGidsen = [
     punten: [
       "Het verschil met gewone SEO, in gewone taal",
       "Relevantie, afstand en bekendheid uitgelegd",
-      "Waar je zelf invloed op hebt - en waarop niet",
+      "Waar je zelf invloed op hebt, en waarop niet",
       "Voor welke bedrijven het zinvol is, en voor welke niet",
     ],
     linkLabel: "Begrijp hoe lokale vindbaarheid werkt",
@@ -168,7 +168,7 @@ export default function Page() {
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-g200">
                 De meeste stukken over websites en SEO zijn geschreven om je iets te verkopen. Deze
-                zijn geschreven om je iets uit te leggen - inclusief de dingen die niet in ons
+                zijn geschreven om je iets uit te leggen, inclusief de dingen die niet in ons
                 voordeel werken.
               </p>
             </Reveal>

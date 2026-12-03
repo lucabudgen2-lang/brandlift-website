@@ -21,6 +21,7 @@ import type { SiteType } from "@/lib/calculator";
 /** Een kop van één of twee regels. De tweede regel krijgt de rustige tint. */
 export type Kop = readonly [string] | readonly [string, string];
 
+export type MinEen<T> = readonly [T, ...T[]];
 export type MinTwee<T> = readonly [T, T, ...T[]];
 export type MinDrie<T> = readonly [T, T, T, ...T[]];
 
@@ -128,7 +129,15 @@ export type SlotData = { eyebrow: string; kop: Kop; tekst: string };
 export type VerwantData = {
   eyebrow: string;
   kop: string;
-  items: MinTwee<{ titel: string; zin: string; href: string }>;
+  /* Minimaal één: een case die al als bewijs.link op de pagina staat, komt
+     hier niet nog eens (één anker per doel per pagina). */
+  items: MinEen<{ titel: string; zin: string; href: string }>;
 };
 
 export type MetaData = { titel: string; beschrijving: string };
+
+/* Band "Vestiging en werkgebied" (ARCHITECTUUR besluit 9). Zonder dit veld
+   toont het sjabloon de standaardtekst (lib/site.ts aboutFaqs "Waar zit
+   Brandlift?"). Een pagina die zelf al over werkgebied praat, geeft een
+   eigen zin mee, zodat de band niet herhaalt wat erboven staat. */
+export type VestigingData = { kop?: string; tekst?: string };
