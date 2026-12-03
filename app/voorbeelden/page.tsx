@@ -28,7 +28,7 @@ const crumbs = [
   { name: "Voorbeelden", path: PATH },
 ];
 
-const heroChips = ["Echte, live sites", "Zelf te openen", "Eén vast aanspreekpunt", `${reviewScore} op Google`];
+const heroChips = ["Echte, live sites", "Zelf te openen", "Nederlands, Engels en meer", `${reviewScore} op Google`];
 
 /* ── wat je op deze sites terugziet ── */
 const kenmerken = [

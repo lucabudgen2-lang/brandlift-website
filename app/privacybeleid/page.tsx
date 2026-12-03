@@ -149,7 +149,7 @@ const blokken: LegalBlok[] = [
     titel: "Cookies en meten",
     alineas: [
       "Deze website plaatst zelf geen tracking- of marketingcookies.",
-      "Om te zien welke pagina's bezocht worden, gebruiken we Vercel Web Analytics. Dat werkt zonder cookies: je bezoek wordt geteld op basis van een versleutelde code die na 24 uur vervalt, er wordt geen profiel van je gemaakt en we kunnen niet zien wie je bent. Wat we zien zijn totalen: hoeveel bezoeken een pagina had, waar bezoekers vandaan kwamen (bijvoorbeeld Google) en met welk type apparaat.",
+      "Om te zien welke pagina's bezocht worden, gebruiken we Vercel Web Analytics. Dat werkt zonder cookies: je bezoek wordt geteld op basis van een anonieme code die na 24 uur vervalt, er wordt geen profiel van je gemaakt en we kunnen niet zien wie je bent. Wat we zien zijn totalen: hoeveel bezoeken een pagina had, via welke site bezoekers binnenkwamen (bijvoorbeeld Google), uit welk land, en met welk type apparaat, browser en besturingssysteem.",
       "Wat er wel kan gebeuren: de ingesloten kaart van Google kan bij het laden cookies plaatsen. Wil je dat voorkomen, dan kun je cookies van derden blokkeren in je browserinstellingen.",
     ],
   },

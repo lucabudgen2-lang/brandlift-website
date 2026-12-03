@@ -31,7 +31,7 @@ const crumbs = [
   { name: "Werkwijze", path: PATH },
 ];
 
-const heroChips = ["Meestal 3 tot 4 weken", "Geen wachtlijst", "Eén vast aanspreekpunt", "Gratis groeigesprek"];
+const heroChips = ["Meestal 3 tot 4 weken", "Geen wachtlijst", "Teksten inbegrepen", "Gratis groeigesprek"];
 
 /* ── de vijf fases, in detail ── */
 const fases = [

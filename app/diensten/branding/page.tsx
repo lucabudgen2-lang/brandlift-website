@@ -33,7 +33,7 @@ const crumbs = [
   { name: "Branding", path: PATH },
 ];
 
-const heroChips = ["Eén vast aanspreekpunt", "Merkgids inbegrepen", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Direct met de bouwer", "Merkgids inbegrepen", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── waarom sterke bedrijven online klein lijken ── */
 const problemen = [
