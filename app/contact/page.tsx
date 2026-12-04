@@ -14,9 +14,10 @@ import { contactSchema, faqSchema } from "@/lib/schema";
 const PATH = "/contact";
 
 export const metadata = buildPageMetadata({
-  title: "Contact - plan een gratis groeigesprek",
+  /* title en meta: seo-ronde-2/paginas.json (/contact) */
+  title: "Contact: plan een gratis groeigesprek",
   description:
-    "Plan een gratis groeigesprek van 30 minuten. Geen salespitch - we kijken waar je staat en waar aanvragen blijven liggen. Bellen kan ook: 06 80 22 71 95.",
+    "Plan een groeigesprek van 30 minuten met Brandlift in Den Haag, of vraag eerst een gratis groei-analyse van je website en Google-profiel aan.",
   path: PATH,
 });
 
@@ -35,7 +36,7 @@ const stappen = [
   {
     nr: "02",
     title: "We reageren binnen 1 werkdag",
-    body: "Meestal sneller. We stellen een moment voor dat jou uitkomt - ook 's avonds, als dat beter past naast je werk.",
+    body: "Meestal sneller. We stellen een moment voor dat jou uitkomt, ook 's avonds, als dat beter past naast je werk.",
   },
   {
     nr: "03",
@@ -68,7 +69,7 @@ const faqs = [
   },
   {
     q: "Werken jullie ook buiten Den Haag?",
-    a: "Ja. We zitten in Den Haag en kennen die markt het best, maar we werken door heel Nederland - onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. De samenwerking verloopt grotendeels online, met een gesprek op locatie als dat zinvol is.",
+    a: "Ja. We zitten in Den Haag en kennen die markt het best, maar we werken door heel Nederland, onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. De samenwerking verloopt grotendeels online, met een gesprek op locatie als dat zinvol is.",
   },
 ];
 
@@ -128,8 +129,15 @@ export default function Page() {
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-g300">
                 30 minuten. Geen salespitch. We kijken waar je nu staat, waar aanvragen blijven liggen
-                en welke aanpak logisch is. Daarna beslis jij - ook als dat betekent dat je ons niet
+                en welke aanpak logisch is. Daarna beslis jij, ook als dat betekent dat je ons niet
                 nodig hebt.
+              </p>
+              {/* seo-ronde-2/paginas.json (/contact): verwijzing naar het hoofdaanbod */}
+              <p className="mt-4 text-base text-g300">
+                Liever eerst een analyse?{" "}
+                <Link href="/groei-analyse" className="font-semibold text-blue-text hover:underline">
+                  Vraag de gratis groei-analyse aan
+                </Link>
               </p>
             </Reveal>
             <Reveal delay={0.2}>
@@ -282,7 +290,7 @@ export default function Page() {
               </span>
               <p className="flex-1 text-[0.95rem] leading-relaxed text-g800">
                 <span className="font-bold text-ink">Reactie binnen 1 werkdag.</span> Duurt het langer,
-                dan is er iets misgegaan - bel ons dan gerust op{" "}
+                dan is er iets misgegaan, bel ons dan gerust op{" "}
                 <PhoneLink withIcon={false} className="font-semibold text-blue hover:underline" />.
               </p>
             </div>

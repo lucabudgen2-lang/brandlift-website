@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { site, reviews, aboutPage } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 /* De feitenbalk onder de hero. Alles hier is controleerbaar: KvK staat in
    het handelsregister, de waardering komt uit het Bedrijfsprofiel en het
@@ -19,7 +20,7 @@ const specs = [
   },
 ];
 
-/* OB-01 · HERO — de positionering en het gezicht binnen drie seconden,
+/* OB-01 · HERO: de positionering en het gezicht binnen drie seconden,
    afgesloten met een balk harde feiten. Die balk doet het werk dat de
    kop niet kan doen: bewijzen dat er een echt bedrijf achter zit. */
 export function AboutHero() {
@@ -50,7 +51,7 @@ export function AboutHero() {
             <Reveal delay={0.22}>
               <div className="mt-9">
                 <Button href="/contact" variant="primary" className="group">
-                  {hero.cta}
+                  {heel(hero.cta)}
                 </Button>
                 <p className="mt-4 text-sm text-g500">{aboutPage.slotCta.micro}</p>
               </div>

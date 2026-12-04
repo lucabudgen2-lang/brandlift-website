@@ -255,7 +255,7 @@ function SecAanpak({ city }: SectionProps) {
 function SecBewijs({ city }: SectionProps) {
   return (
     <>
-  {/* ═══════════ BEWIJS — Eykelenboom (real) ═══════════ */}
+  {/* ═══════════ BEWIJS: Eykelenboom (real) ═══════════ */}
         <section className="on-light relative py-20 md:py-28">
           <Container>
             <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-14">
@@ -359,7 +359,7 @@ function SecKosten({ city }: SectionProps) {
                   <div>
                     <p className="font-display text-base font-extrabold text-paper">We werken door totdat je tevreden bent.</p>
                     <p className="mt-1 text-sm leading-relaxed text-g500">
-                      Nog niet tevreden met het resultaat? Dan werken we door - zonder extra kosten - tot het wel klopt.
+                      Nog niet tevreden met het resultaat? Dan werken we door, zonder extra kosten, tot het wel klopt.
                     </p>
                   </div>
                 </div>
@@ -398,7 +398,7 @@ function SecKosten({ city }: SectionProps) {
 function SecLokaal({ city }: SectionProps) {
   return (
     <>
-  {/* ═══════════ ECHT LOKAAL — founder / local angle ═══════════ */}
+  {/* ═══════════ ECHT LOKAAL: founder / local angle ═══════════ */}
         <section className="on-light relative py-20 md:py-28">
           <Container className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
             <div>
@@ -469,7 +469,7 @@ function SecLokaal({ city }: SectionProps) {
 function SecWerkgebied({ city, mapSrc }: SectionProps) {
   return (
     <>
-  {/* ═══════════ WERKGEBIED — coverage + city map ═══════════ */}
+  {/* ═══════════ WERKGEBIED: coverage + city map ═══════════ */}
         <section className="on-light relative py-20 md:py-28">
           <Container className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
             <div>
@@ -639,8 +639,8 @@ export function CityPage({ city }: { city: CityData }) {
             </Reveal>
             <Reveal delay={0.28}>
               <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                <Button href="/contact" variant="primary" className="group">
-                  Plan een gratis groeigesprek
+                <Button href="/groei-analyse" variant="primary" className="group">
+                  Vraag je gratis groei-analyse aan
                 </Button>
                 <Byline updated={city.updated} />
               </div>

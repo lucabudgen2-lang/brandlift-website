@@ -211,7 +211,7 @@ export function KostenCalculator() {
                       on={!input.seoUitgebreid}
                       onClick={() => setInput((s) => ({ ...s, seoUitgebreid: false }))}
                       label="Basis"
-                      desc="Schema, vermeldingen en Google Bedrijfsprofiel - zit er altijd in"
+                      desc="Schema, vermeldingen en Google Bedrijfsprofiel: zit er altijd in"
                       tag="inbegrepen"
                     />
                     <OptionCard
@@ -343,7 +343,7 @@ export function KostenCalculator() {
                         <div data-turnstile className="mt-3 empty:hidden" />
                         {sendState === "error" && (
                           <p className="mt-2 text-xs text-red-400">
-                            Versturen lukte niet - probeer het nog eens of mail ons direct.
+                            Versturen lukte niet, probeer het nog eens of mail ons direct.
                           </p>
                         )}
                       </form>
@@ -353,15 +353,21 @@ export function KostenCalculator() {
                   {/* CTA's */}
                   <div className="mt-6 flex flex-col gap-3">
                     <Link
-                      href="/contact"
+                      href="/groei-analyse"
                       className="group inline-flex items-center justify-center gap-2.5 chamf-sm bg-blue px-6 py-3.5 text-sm font-semibold text-white shadow-[0_18px_48px_-16px_rgba(1,48,253,0.85)] transition-colors duration-150 hover:bg-blue-press"
                     >
-                      Plan een gratis groeigesprek
+                      Vraag je gratis groei-analyse aan
                       <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                     </Link>
                     <p className="text-center text-xs leading-relaxed text-g600">
-                      Dit is een indicatie - de exacte prijs volgt uit het gratis groeigesprek.
+                      Dit is een indicatie. De exacte prijs bepalen we samen in een gesprek.
                     </p>
+                    <Link
+                      href="/contact"
+                      className="text-center text-sm font-semibold text-blue-text hover:underline"
+                    >
+                      Of plan een groeigesprek van 30 minuten →
+                    </Link>
                   </div>
                 </div>
               </div>

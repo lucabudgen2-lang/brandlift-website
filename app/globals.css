@@ -435,6 +435,27 @@ body {
   animation: panel-in 220ms cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
+/* draaiboek-rail (sjablonen ronde 2): de lijn naast de werkwijze vult zich
+   met het scrollen. Alleen waar de browser scroll-tijdlijnen kent; elders
+   staat de lijn gewoon vol, de inhoud hangt er niet van af. */
+@keyframes draaiboek-vul {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .draaiboek-vul {
+      animation: draaiboek-vul linear both;
+      animation-timeline: view();
+      animation-range: entry 35% exit 55%;
+    }
+  }
+}
+
 /* client logos normalized to white silhouettes on dark */
 .logo-white {
   filter: brightness(0) invert(1);

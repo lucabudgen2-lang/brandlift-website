@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { HeroWand } from "@/components/sections/HeroWand";
+import { EykelenboomCijfer } from "@/components/templates/delen/Aanbod";
 import { hero, cta, reviews } from "@/lib/site";
 
 function Sterren() {
@@ -33,9 +34,9 @@ export function Hero() {
         <div className="hero-op" style={{ "--d": "0s" } as React.CSSProperties}>
           <h1 className="mx-auto max-w-[62rem] font-display text-[clamp(0.85rem,1.35vw,1.05rem)] font-extrabold uppercase leading-snug tracking-[0.05em] [text-wrap:balance] text-paper">
             <span>
-              Webdesignbureau in{" "}
-              <span className="inline-block chamf-sm bg-blue px-2 py-0.5 text-white shadow-[0_8px_24px_-8px_rgba(1,48,253,0.9)]">Den Haag</span>{" "}
-              dat je meer aanvragen oplevert
+              Webdesign in{" "}
+              <span className="inline-block chamf-sm bg-blue px-2 py-0.5 text-white shadow-[0_8px_24px_-8px_rgba(1,48,253,0.9)]">Den Haag</span>
+              : een website laten maken die aanvragen oplevert
             </span>
           </h1>
         </div>
@@ -74,7 +75,10 @@ export function Hero() {
               {cta.secondary.label}
             </Button>
           </div>
-          <p className="mt-4 text-sm text-g400">{hero.ctaMicrocopy}</p>
+          {/* bewijsregel bij de hoofdknop (seo-ronde-2 besluit 7): het enige klantresultaat, uit lib/site.ts */}
+          <div className="mt-4 flex justify-center">
+            <EykelenboomCijfer className="justify-center text-center [text-shadow:0_1px_12px_rgba(0,0,0,0.8)]" />
+          </div>
         </div>
 
       </Container>

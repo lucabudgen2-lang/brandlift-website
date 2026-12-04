@@ -212,7 +212,7 @@ export const kostengids: Artikel = {
     },
     {
       q: "Kost SEO extra bij een website?",
-      a: "De lokale SEO-basis zit bij ons altijd in de bouwprijs: gestructureerde data, lokale vermeldingen en een ingericht Google-bedrijfsprofiel. Alleen doorlopend werken aan posities is een aparte, optionele retainer.",
+      a: "De lokale SEO-basis zit bij ons altijd in de bouwprijs: gestructureerde data, lokale vermeldingen en een ingericht Google-bedrijfsprofiel. Alleen doorlopend werken aan posities is een aparte, optionele retainer, vanaf €499 per maand.",
     },
   ],
   bronnen: [

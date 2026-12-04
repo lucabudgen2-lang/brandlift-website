@@ -933,8 +933,8 @@ export default function Page() {
           </div>
           <Reveal delay={0.1}>
             <div className="mt-10">
-              <Button href="/contact" variant="primary">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -948,7 +948,7 @@ export default function Page() {
 
       <CtaBlock
         h2="Ook zo'n traject voor jouw bedrijf?"
-        body="Plan een gratis groeigesprek van 30 minuten. Je krijgt dezelfde soort analyse als Rudy: waar je nu staat in Google, en wat er beter kan."
+        body="Vraag een gratis groei-analyse aan. Je krijgt dezelfde soort analyse als Rudy: waar je nu staat in Google, en wat er beter kan."
       />
     </main>
   );
