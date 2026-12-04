@@ -59,6 +59,13 @@ Kolom "Al op de site": komt dezelfde tekst al voor als linktekst in `app/` of `c
 | 43c | de case van Van Esch Gevelrestauratie | /kennisbank/google-bedrijfsprofiel-optimaliseren | /cases/van-esch-gevelrestauratie | ja | nee |
 | 43d | wat lokale SEO is | /kennisbank/google-bedrijfsprofiel-optimaliseren | /kennisbank/wat-is-lokale-seo | ja | nee |
 | 43e | de calculator voor websitekosten | /kennisbank/google-bedrijfsprofiel-optimaliseren | /website-kosten-calculator | ja | nee |
+| 43f | nieuwe website van ons | /kennisbank/wordpress-of-maatwerk | /diensten/website-laten-maken (ouder) | ja | nee |
+| 43g | case van Giorgi & The Gents | /kennisbank/wordpress-of-maatwerk | /cases/giorgi-and-the-gents | ja | nee |
+| 43h | wat een website laten maken kost | /kennisbank/wordpress-of-maatwerk | /kennisbank/wat-kost-een-website-laten-maken | ja | nee |
+| 43i | websites voor vakbedrijven | /kennisbank/wordpress-of-maatwerk | /voor-wie/vakbedrijven | ja | nee |
+| 43j | verhaal achter de groei van Eykelenboom | /kennisbank/wordpress-of-maatwerk | /cases/hovenier-eykelenboom | ja | nee |
+| 43k | werkwijze van groeigesprek tot livegang | /kennisbank/wordpress-of-maatwerk | /werkwijze | ja | nee |
+| 43l | calculator met onze bouwprijzen | /kennisbank/wordpress-of-maatwerk | /website-kosten-calculator | ja | nee |
 | 44 | lokale SEO als geheel | /diensten/technische-seo | /diensten/lokale-seo | ja | nee |
 | 45 | overstap van de Van Esch-site | /diensten/technische-seo | /cases/van-esch-gevelrestauratie | ja | nee |
 | 46 | eenmalige basis voor lokale SEO | /diensten/seo-uitbesteden | /diensten/lokale-seo | ja | nee |
