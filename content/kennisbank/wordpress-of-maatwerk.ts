@@ -132,7 +132,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Bij maatwerk bouwen we de site zelf op, zonder thema of pagebuilder, en er gaat alleen in wat jouw pagina's gebruiken. Dat geldt bij ons voor elke site, ook voor een [website op maat](/diensten/website-laten-maken) vanaf €1.500.",
+        "Bij maatwerk bouwen we de site zelf op, zonder thema of pagebuilder, en er gaat alleen in wat jouw pagina's gebruiken. Dat geldt bij ons voor elke site, ook voor een [nieuwe website van ons](/diensten/website-laten-maken) vanaf €1.500.",
     },
     {
       type: "alinea",
@@ -161,7 +161,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Daar zit het probleem, want elk van die onderdelen komt van een andere maker. Het beveiligingsbedrijf Patchstack telde in 2025 **11.334** nieuwe kwetsbaarheden rond WordPress. **91%** zat in plug-ins, 9% in thema's, en in WordPress zelf ging het om zes lichte gevallen. Bij 46% had de maker nog geen oplossing klaar toen het lek openbaar werd.",
+        "Daar zit het probleem: al die makers moeten hun eigen lekken dichten. Het beveiligingsbedrijf Patchstack telde in 2025 **11.334** nieuwe kwetsbaarheden rond WordPress. **91%** zat in plug-ins, 9% in thema's, en in WordPress zelf ging het om zes lichte gevallen. Bij 46% had de maker nog geen oplossing klaar toen het lek openbaar werd.",
     },
     {
       type: "tabel",
@@ -191,7 +191,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "bewijs",
       label: "Zelf gemeten",
-      titel: "19 resultaten, en één keer de vraag of het wel WordPress moet zijn",
+      titel: "19 resultaten, en één aanbod zonder WordPress",
       tekst:
         "Op 27 november 2026 legden we de eerste 19 resultaten vast voor \"wordpress website laten maken\", gezocht vanuit Den Haag. **Acht** resultaten komen van zeven bureaus die WordPress-sites verkopen, want één pagina staat er twee keer in. **Acht** komen van hostingbedrijven, vergelijkers en handleidingen om zelf te bouwen. De andere drie zijn een advertentiesite, een offertesite en een supportpagina uit 2016. Alleen op die advertentiesite biedt iemand een \"eigen CMS, geen WordPress\" aan. Alle andere resultaten gaan ervan uit dat je al gekozen hebt.",
       bron: "Bron: Google-resultaten voor \"wordpress website laten maken\", de eerste 19 resultaten, vanuit Den Haag, 27 november 2026 (via DataForSEO). Aanbieders bewust niet bij naam genoemd.",
@@ -201,7 +201,7 @@ export const wordpressOfMaatwerk: Artikel = {
       kop: ["Positie in Google", "Wat het resultaat is", "Wat het belooft"],
       rijen: [
         ["2", "Hostingbedrijf, over zelf bouwen", "hosting vanaf $2,99 per maand"],
-        ["4", "Advertentiesite", "een site voor €199 in 48 uur, of €499 met een eigen CMS"],
+        ["4", "Advertentiesite", "twee advertenties: een site voor €199 in 48 uur, en een voor €499 met een eigen CMS"],
         ["6", "Bureau", "vanaf €2.500, een webshop vanaf €3.500"],
         ["7 en 11", "Bureau (dezelfde pagina, twee keer)", "vanaf €1.500, snel en met weinig plug-ins"],
         ["9", "Bureau", "€1.799 voor een site tot 10 pagina's"],
@@ -234,7 +234,7 @@ export const wordpressOfMaatwerk: Artikel = {
       titel: "Zes WordPress-sites van vakbedrijven: 66 tot 90. Twee sites van ons: 93 en 100",
       tekst:
         "Op 4 december 2026 maten we met Lighthouse, het meetprogramma dat Google zelf maakt, de homepage van zes WordPress-sites van Nederlandse vakbedrijven op mobiel. Ze scoorden van **66 tot 90**. Twee sites die wij bouwden, scoorden onder dezelfde omstandigheden **93 en 100**. In gewicht liepen de WordPress-sites ver uiteen: drie wogen 3 MB of meer, één woog net zo weinig als de onze. Zes sites is een kleine steekproef, dus lees het als een voorbeeld en niet als wet.",
-      bron: "Bron: eigen meting met Lighthouse 13.6, mobiel, op 4 december 2026, drie keer per site, de middelste uitkomst telt. De uitkomsten wisselden per keer, bij één WordPress-site van 79 tot 98. Zes WordPress-sites van Nederlandse vakbedrijven (een hovenier, drie aannemers, een dakdekker en een klusbedrijf), bewust zonder naam. Ter vergelijking twee sites die wij bouwden: Giorgi & The Gents en onze eigen site.",
+      bron: "Bron: eigen meting met Lighthouse 13.6, mobiel, op 4 december 2026, drie keer per site, de middelste uitkomst telt. De uitkomsten wisselden per keer: bij twee WordPress-sites liep het meer dan 15 punten uiteen. Zes WordPress-sites van Nederlandse vakbedrijven (een hovenier, drie bouwbedrijven, een dakdekker en een klusbedrijf), gekozen uit gewone zoekresultaten en niet op snelheid, bewust zonder naam. Ter vergelijking twee sites die wij bouwden: Giorgi & The Gents en onze eigen site. Dat zijn geen sites van vakbedrijven.",
     },
     {
       type: "tabel",
@@ -259,7 +259,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Waarom telt dit voor een vakbedrijf? Google schrijft zelf dat een goede laadervaring aansluit bij wat zijn rankingsystemen willen belonen. Een hoge score levert je geen plek bovenaan op, maar een trage site kan je bezoekers kosten die al op weg waren naar je formulier. Hoe zo'n traject er van begin tot eind uitziet, lees je in de [case van Giorgi & The Gents](/cases/giorgi-and-the-gents).",
+        "Waarom telt dit voor een vakbedrijf? Google schrijft zelf dat goede Core Web Vitals, samen met de rest van de paginabeleving, aansluiten bij wat zijn rankingsystemen willen belonen. Een hoge score levert je geen plek bovenaan op, maar een trage site kan je bezoekers kosten die al op weg waren naar je formulier. Hoe zo'n traject er van begin tot eind uitziet, lees je in de [case van Giorgi & The Gents](/cases/giorgi-and-the-gents).",
     },
     {
       type: "letop",
@@ -272,7 +272,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Ja. Dat is het grootste argument voor WordPress: daar kan ik tenminste zelf iets veranderen. Maar dat kan bij maatwerk ook, want wij bouwen er een eigen beheeromgeving bij als je dat wilt. Daarin werk je je teksten, foto's en projecten bij, en bij de oplevering laten we zien hoe dat werkt.",
+        "Ja. Dat is het grootste argument voor WordPress: \"daar kan ik tenminste zelf iets veranderen\". Maar dat kan bij maatwerk ook, want wij bouwen er een eigen beheeromgeving bij als je dat wilt. Daarin werk je je teksten, foto's en projecten bij, en bij de oplevering laten we zien hoe dat werkt.",
     },
     {
       type: "alinea",
@@ -320,7 +320,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Hovenier Eykelenboom had een WordPress-site van zes pagina's, waarvan één alle diensten moest dragen. Ook in WordPress kun je per dienst een pagina maken, maar bij ons begint de opbouw bij jouw diensten en je werkgebied, niet bij een sjabloon. Na het hele traject, met een nieuw merk, een ingericht Google-profiel en een nieuwe site, ging Eykelenboom **van 2 naar 24 aanvragen per maand**. Geen belofte voor elk bedrijf, wel het hele verhaal in de [case van Hovenier Eykelenboom](/cases/hovenier-eykelenboom).",
+        "Hovenier Eykelenboom had een WordPress-site van zes pagina's, waarvan één alle diensten moest dragen. Ook in WordPress kun je per dienst een pagina maken, maar bij ons begint de opbouw bij jouw diensten en je werkgebied, niet bij een sjabloon. Na het hele traject, met een nieuw merk, een ingericht Google-profiel en een nieuwe site, ging Eykelenboom **van 2 naar 24 aanvragen per maand**. Geen belofte voor elk bedrijf, wel het hele verhaal in de [verhaal achter de groei van Eykelenboom](/cases/hovenier-eykelenboom).",
     },
 
     { type: "kop", id: "vragen", tekst: "Welke vragen stel je aan een bureau, welk systeem het ook wordt?" },
@@ -350,7 +350,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Twee: wil je zelf teksten, foto's en projecten bijwerken, dan bouwen we de beheeromgeving van hierboven, en de rest passen wij aan via onderhoud. Drie: omdat er geen plug-ins zijn, hoeft niemand die bij te houden. Hosting en onderhoud zijn losse diensten, per maand opzegbaar, met het bedrag in je offerte.",
+        "Twee: wil je zelf teksten, foto's en projecten bijwerken, dan bouwen we de beheeromgeving van hierboven (wat die kost, staat in je offerte), en de rest passen wij aan via onderhoud. Drie: omdat er geen plug-ins zijn, hoeft niemand die bij te houden. Hosting en onderhoud zijn losse diensten, per maand opzegbaar, met het bedrag in je offerte.",
     },
     {
       type: "alinea",
@@ -360,7 +360,7 @@ export const wordpressOfMaatwerk: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Een site staat er meestal binnen 3 tot 4 weken, en die weken staan beschreven in onze [werkwijze van groeigesprek tot livegang](/werkwijze). Wat jouw site kost, rekent de [kostencalculator](/website-kosten-calculator) in een minuut uit.",
+        "Een site staat er meestal binnen 3 tot 4 weken, en die weken staan beschreven in onze [werkwijze van groeigesprek tot livegang](/werkwijze). Wat jouw site kost, rekent de [calculator met onze bouwprijzen](/website-kosten-calculator) in een minuut uit.",
     },
   ],
   faq: [
