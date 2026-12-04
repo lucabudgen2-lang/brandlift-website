@@ -251,6 +251,8 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
     items: [
       // anker: PAGINAS ("complete lokale SEO-aanpak"); bron zin: lokale-seo r19-25
       { titel: "Complete lokale SEO-aanpak", zin: "Het profiel, de pagina's per dienst, de techniek en de vermeldingen, als één geheel.", href: LOKALE_SEO },
+      // anker: docs/ankerregister.md #43 (omlaag naar het artikel, live 4 dec 2026)
+      { titel: "Zelf je Bedrijfsprofiel optimaliseren", zin: "Wil je het eerst zelf proberen? Dit artikel laat zien hoe je categorieën, diensten en foto's invult.", href: "/kennisbank/google-bedrijfsprofiel-optimaliseren" },
       // De case staat al als bewijs.link op deze pagina (anker "Bedrijfsprofiel en site van Eykelenboom"): één anker per doel.
     ],
   },

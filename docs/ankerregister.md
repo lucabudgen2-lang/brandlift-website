@@ -53,6 +53,7 @@ Kolom "Al op de site": komt dezelfde tekst al voor als linktekst in `app/` of `c
 | 41 | complete lokale SEO-aanpak | /diensten/google-bedrijfsprofiel-optimaliseren | /diensten/lokale-seo | ja | nee |
 | 42 | Bedrijfsprofiel en site van Eykelenboom | /diensten/google-bedrijfsprofiel-optimaliseren | /cases/hovenier-eykelenboom | ja | nee |
 | 43 | zelf je Bedrijfsprofiel optimaliseren | /diensten/google-bedrijfsprofiel-optimaliseren | /kennisbank/google-bedrijfsprofiel-optimaliseren | ja | nee |
+| 43b | je profiel voor je inrichten | /kennisbank/google-bedrijfsprofiel-optimaliseren | /diensten/google-bedrijfsprofiel-optimaliseren | ja | nee |
 | 44 | lokale SEO als geheel | /diensten/technische-seo | /diensten/lokale-seo | ja | nee |
 | 45 | overstap van de Van Esch-site | /diensten/technische-seo | /cases/van-esch-gevelrestauratie | ja | nee |
 | 46 | eenmalige basis voor lokale SEO | /diensten/seo-uitbesteden | /diensten/lokale-seo | ja | nee |

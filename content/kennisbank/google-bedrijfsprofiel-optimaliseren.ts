@@ -209,7 +209,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Daarom is je profiel bij ons een onderdeel van [onze aanpak voor lokale SEO](/diensten/lokale-seo), en geen los klusje. Wil je eerst het grotere plaatje, lees dan [wat lokale SEO is en hoe het werkt](/kennisbank/wat-is-lokale-seo).",
+        "Daarom is je profiel bij ons een onderdeel van de lokale SEO-basis, en geen los klusje. Lees hoe we [je profiel voor je inrichten](/diensten/google-bedrijfsprofiel-optimaliseren). Wil je eerst het grotere plaatje, lees dan [wat lokale SEO is en hoe het werkt](/kennisbank/wat-is-lokale-seo).",
     },
 
     { type: "kop", id: "volgorde", tekst: "In welke volgorde pak je het aan?" },
