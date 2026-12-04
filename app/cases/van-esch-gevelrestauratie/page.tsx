@@ -497,6 +497,11 @@ export default function Page() {
                 <Link href="/diensten/lokale-seo" className="font-semibold text-blue-text hover:underline">
                   Zo werkt lokale SEO bij ons
                 </Link>
+                , en zo{" "}
+                {/* ankerregister 61 (externe audit 4 dec 2026) */}
+                <Link href="/diensten/google-bedrijfsprofiel-optimaliseren" className="font-semibold text-blue-text hover:underline">
+                  richten we een Google-profiel in
+                </Link>
                 .
               </p>
             </div>
@@ -809,6 +814,11 @@ export default function Page() {
               Benieuwd hoe wij een website bouwen?{" "}
               <Link href="/diensten/website-laten-maken" className="font-semibold text-blue-text hover:underline">
                 Lees hoe een website laten maken bij ons werkt
+              </Link>
+              , of bekijk{" "}
+              {/* ankerregister 62 (externe audit 4 dec 2026) */}
+              <Link href="/voor-wie/gevel-en-restauratie" className="font-semibold text-blue-text hover:underline">
+                wat we voor restaurateurs bouwen
               </Link>
               .
             </p>

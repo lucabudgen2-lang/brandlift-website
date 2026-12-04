@@ -151,7 +151,7 @@ export const hoveniers: BrancheData = {
       {
         // bron: CASE r486-490 (site als spiegel van het profiel); C30 ref 01 r5
         titel: "Een profiel dat hetzelfde zegt",
-        tekst: "Je Google-profiel en je website noemen dezelfde diensten. Zo bevestigt de site wat het profiel belooft, en dat profiel bepaalt wie er in het kaartblok staat.",
+        tekst: "Je Google-profiel en je website noemen dezelfde diensten. Zo bevestigt de site wat het profiel belooft, en dat profiel weegt zwaar mee in wie er in het kaartblok staat.",
       },
     ],
   },

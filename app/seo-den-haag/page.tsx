@@ -54,8 +54,8 @@ const oorzaken = [
   {
     nr: "03",
     title: "Je Google Bedrijfsprofiel staat er maar wat bij",
-    body: "Ingevuld bij de oprichting en daarna nooit meer aangeraakt. Geen actuele diensten, geen servicegebied, geen foto's, geen reactie op reviews. Terwijl juist dat profiel bepaalt of je in het kaartje bovenaan verschijnt.",
-    gevolg: "Je staat niet in de lokale top drie",
+    body: "Ingevuld bij de oprichting en daarna nooit meer aangeraakt. Geen actuele diensten, geen servicegebied, geen foto's, geen reactie op reviews. Terwijl juist dat profiel, naast afstand en bekendheid, meeweegt in wie er in het kaartje bovenaan verschijnt.",
+    gevolg: "De lokale top drie haal je zo lastig",
   },
   {
     nr: "04",

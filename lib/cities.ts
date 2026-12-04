@@ -377,7 +377,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Werken jullie op afstand, of komen jullie langs?",
-        a: "Grotendeels op afstand, en dat bevalt beide kanten goed: geen reistijd, sneller schakelen. Is er een goede reden om langs te komen, dan doen we dat - maar we rekenen het niet als vanzelfsprekend in.",
+        a: "Grotendeels op afstand, en dat bevalt beide kanten goed: geen reistijd, sneller schakelen. Is er een goede reden om langs te komen, dan doen we dat. Maar we rekenen het niet als vanzelfsprekend in.",
       },
       {
         q: "Wat kost het en waar hangt dat vanaf?",
@@ -386,7 +386,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Kunnen jullie ook onze bestaande site verbeteren?",
-        a: "Soms. Staat de basis technisch redelijk, dan verbeteren we de techniek los. Is hij zo verouderd dat elke euro die je erin stopt verloren gaat, dan zeggen we dat eerlijk en beginnen we liever opnieuw.",
+        a: "Soms. Staat de basis technisch redelijk, dan verbeteren we de techniek los. Is hij zo verouderd dat werk eraan weinig oplevert, dan zeggen we dat eerlijk en beginnen we liever opnieuw.",
       },
     ],
     finalCta: {

@@ -41,9 +41,14 @@ export function TrustStrip() {
               opens before the -50% loop repeats */}
           {[...clientLogos, ...clientLogos, ...clientLogos, ...clientLogos].map((c, i) => {
             const white = whitePlate.has(c.name);
+            /* alleen de eerste set krijgt alt-tekst; de herhalingen zijn vulling
+               voor de lus (audit 4 dec 2026). Marquee zet zijn tweede ronde zelf
+               al op aria-hidden, dus schermlezers horen elk logo één keer. */
+            const kopie = i >= clientLogos.length;
             return (
               <div
                 key={`${c.name}-${i}`}
+                aria-hidden={kopie || undefined}
                 className="relative mx-3 flex h-32 w-56 items-center justify-center overflow-hidden chamf border border-[var(--color-line-strong)] bg-gradient-to-br from-s2 to-s0"
               >
                 <div className="pointer-events-none absolute inset-0 grid-lines opacity-25" />
@@ -51,7 +56,7 @@ export function TrustStrip() {
                   <div className="flex h-[68%] w-[78%] items-center justify-center chamf-sm bg-white p-3">
                     <Image
                       src={c.src}
-                      alt={`${c.name} logo`}
+                      alt={kopie ? "" : `${c.name} logo`}
                       width={200}
                       height={90}
                       className="max-h-full w-auto max-w-full object-contain"
@@ -60,7 +65,7 @@ export function TrustStrip() {
                 ) : (
                   <Image
                     src={c.src}
-                    alt={`${c.name} logo`}
+                    alt={kopie ? "" : `${c.name} logo`}
                     width={200}
                     height={90}
                     className="relative h-16 w-auto max-w-[78%] object-contain"

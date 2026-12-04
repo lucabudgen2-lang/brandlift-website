@@ -77,7 +77,7 @@ export const groeiAnalyse: DienstData = {
       // ("de klus die je wilt, in de regio waar je werkt"); gbp Conversie-
       // optimalisatie (bewijs waar de twijfel ontstaat, route naar contact);
       // gbp Website voor vakbedrijven (formulier dat werkt op de telefoon)
-      "Op je website beginnen we bovenaan. Zie je binnen een paar seconden wat je doet en in welke regio? Heeft elke dienst een eigen pagina, of moet één pagina alles doen? Dat bepaalt of je gevonden wordt op de klussen die je wilt, in de regio waar je werkt. Daarna kijken we naar vertrouwen: staat het bewijs van je eigen werk op de plek waar een bezoeker twijfelt? En tot slot de route naar contact, want ook op een telefoon moet een bezoeker je zonder zoeken kunnen bellen of een aanvraag doen.",
+      "Op je website beginnen we bovenaan. Zie je binnen een paar seconden wat je doet en in welke regio? Heeft elke dienst een eigen pagina, of moet één pagina alles doen? Dat helpt bepalen of je gevonden wordt op de klussen die je wilt, in de regio waar je werkt. Daarna kijken we naar vertrouwen: staat het bewijs van je eigen werk op de plek waar een bezoeker twijfelt? En tot slot de route naar contact, want ook op een telefoon moet een bezoeker je zonder zoeken kunnen bellen of een aanvraag doen.",
       // bron: gbp Google Bedrijfsprofiel optimaliseren (categorieën, diensten,
       // kaartblok); gbp Lokale vermeldingen (naam, adres, telefoon gelijk);
       // ARCHITECTUUR besluit 7 (naast de bedrijven die er nu boven staan)

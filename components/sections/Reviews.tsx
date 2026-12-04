@@ -221,7 +221,7 @@ export function Reviews({
                       : "border-white/15 bg-s1/60 text-paper hover:border-blue hover:bg-blue hover:text-white"
                   }`}
                 >
-                  {expanded ? "Toon minder" : `Toon alle ${reviews.items.length} reviews`}
+                  {expanded ? "Toon minder" : "Toon meer reviews"}
                   <svg
                     width="15"
                     height="15"
