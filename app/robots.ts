@@ -13,13 +13,17 @@ import { site } from "@/lib/site";
    Wil je dit ooit terugdraaien, dan is het per bot een disallow-regel - maar
    besef dat je dan ook uit die aanbevelingen verdwijnt. */
 
+/* /sjabloon-preview/: de demopagina's van de sjablonen (voorbeeldtekst).
+   Ze staan ook op noindex en niet in de sitemap. */
+const GEEN_TOEGANG = ["/api/", "/sjabloon-preview/"];
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/"],
+        disallow: GEEN_TOEGANG,
       },
       {
         userAgent: [
@@ -35,7 +39,7 @@ export default function robots(): MetadataRoute.Robots {
           "meta-externalagent",
         ],
         allow: "/",
-        disallow: ["/api/"],
+        disallow: GEEN_TOEGANG,
       },
     ],
     sitemap: `${site.url}/sitemap.xml`,

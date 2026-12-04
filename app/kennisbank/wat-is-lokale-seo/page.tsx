@@ -55,7 +55,7 @@ const verschil = [
 
 /* ── voor wie wel en niet ── */
 const geschikt = [
-  "Je klanten zitten in een afgebakend gebied - een stad, een regio, een rijafstand.",
+  "Je klanten zitten in een afgebakend gebied: een stad, een regio, een rijafstand.",
   "Je hebt een adres of een servicegebied dat je kunt benoemen.",
   "Mensen zoeken naar wat jij doet op het moment dat ze het nodig hebben.",
   "Je wilt gebeld worden of een offerteaanvraag krijgen, geen webshopbestelling.",
@@ -205,7 +205,7 @@ export default function Page() {
                 &quot;hovenier&quot; wil geen hovenier in Groningen als hij in Den Haag woont. Google
                 weet dat, en toont daarom bij dit soort zoekopdrachten eerst een kaartje met bedrijven
                 in de buurt. Daar tussen komen te staan is een ander spel dan hoog scoren op een
-                landelijk onderwerp - en voor de meeste lokale bedrijven een stuk waardevoller.
+                landelijk onderwerp, en voor de meeste lokale bedrijven een stuk waardevoller.
               </p>
             </Reveal>
           </div>
@@ -277,7 +277,7 @@ export default function Page() {
             <LineReveal
               as="h2"
               className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.7rem]"
-              lines={[{ text: "Voor wie is lokale SEO" }, { text: "zinvol - en voor wie niet?", className: "text-g600" }]}
+              lines={[{ text: "Voor wie is lokale SEO" }, { text: "zinvol, en voor wie niet?", className: "text-g600" }]}
             />
             <Reveal delay={0.12}>
               <p className="mt-6 text-lg leading-relaxed text-g600">
@@ -377,7 +377,7 @@ export default function Page() {
             <Reveal delay={0.1}>
               <p className="mt-4 text-[1.02rem] leading-relaxed text-g600">
                 Wil je weten hoe wij lokale vindbaarheid in de praktijk opbouwen, of wat het voor een
-                bedrijf in jouw stad betekent? Die pagina&apos;s gaan daarover - deze was bedoeld om
+                bedrijf in jouw stad betekent? Die pagina&apos;s gaan daarover. Deze was bedoeld om
                 het onderwerp uit te leggen.
               </p>
             </Reveal>
@@ -401,8 +401,8 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.22}>
               <div className="mt-10">
-                <Button href="/contact" variant="primary" className="group">
-                  Plan een gratis groeigesprek
+                <Button href="/groei-analyse" variant="primary" className="group">
+                  Vraag je gratis groei-analyse aan
                 </Button>
                 <p className="mt-3 text-sm text-g600">30 minuten. Geen salespitch.</p>
               </div>

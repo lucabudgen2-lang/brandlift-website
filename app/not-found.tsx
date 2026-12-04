@@ -6,16 +6,16 @@ import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
   title: "Pagina niet gevonden",
-  description: "Deze pagina bestaat niet - of niet meer. Ga terug naar de homepage van Brandlift.",
+  description: "Deze pagina bestaat niet, of niet meer. Ga terug naar de homepage van Brandlift.",
   robots: { index: false, follow: true },
 };
 
-/* 404 — full-viewport impact sheet: duotone backdrop, voltage beams,
+/* 404: full-viewport impact sheet: duotone backdrop, voltage beams,
    glowing numerals, one glass action. Global nav + footer wrap this. */
 export default function NotFound() {
   return (
     <main className="relative flex min-h-[calc(100vh-6rem)] flex-col overflow-hidden bg-s0 md:min-h-[calc(100vh-8rem)]">
-      {/* backdrop — earth from space (self-hosted), settled into the brand.
+      {/* backdrop: earth from space (self-hosted), settled into the brand.
           Was een 4K-video van 13 MB die automatisch begon te spelen zodra
           iemand op een dode link klikte: verreweg het zwaarste bestand op
           de site, voor decoratie op de pagina waar iemand al gefrustreerd
@@ -67,10 +67,10 @@ export default function NotFound() {
               Terug naar de homepage
             </Link>
             <Link
-              href="/contact"
+              href="/groei-analyse"
               className="group inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline"
             >
-              Of plan een gratis groeigesprek
+              Of vraag je gratis groei-analyse aan
               <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
             </Link>
           </div>

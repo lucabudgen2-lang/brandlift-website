@@ -4,7 +4,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 const PATH = "/privacybeleid";
-const BIJGEWERKT = "2026-11-27";
+const BIJGEWERKT = "2026-12-03";
 
 export const metadata = buildPageMetadata({
   title: "Privacybeleid",
@@ -15,7 +15,7 @@ export const metadata = buildPageMetadata({
 
 /* Alles hieronder beschrijft wat deze site FEITELIJK doet: het
    contactformulier, de calculator, de ingesloten kaart, de WhatsApp-knop
-   en het feit dat er (nog) geen analytics op staat. Verandert daar iets
+   en de bezoekersstatistieken van Vercel Web Analytics. Verandert daar iets
    aan, dan hoort deze tekst in dezelfde commit mee te veranderen. */
 const blokken: LegalBlok[] = [
   {
@@ -41,7 +41,7 @@ const blokken: LegalBlok[] = [
     paren: [
       {
         k: "Contactformulier",
-        v: "Je naam, bedrijfsnaam, e-mailadres, telefoonnummer, waar je het over wilt hebben en - als je die invult - je bericht. Bij het formulier en de calculator sturen we ook mee op welke pagina je bezoek begon, vanaf welke pagina je verstuurt en, als die er is, waar je vandaan kwam (bijvoorbeeld een zoekmachine of een advertentielink). Zo zien we welke pagina's mensen echt helpen. Die gegevens staan tot dat moment alleen in je eigen browser en verdwijnen als je het tabblad sluit.",
+        v: "Je naam, bedrijfsnaam, e-mailadres, telefoonnummer, waar je het over wilt hebben en, als je die invult, het adres van je website en je bericht. Bij het formulier en de calculator sturen we ook mee op welke pagina je bezoek begon, vanaf welke pagina je verstuurt en, als die er is, waar je vandaan kwam (bijvoorbeeld een zoekmachine of een advertentielink). Zo zien we welke pagina's mensen echt helpen. Die gegevens staan tot dat moment alleen in je eigen browser en verdwijnen als je het tabblad sluit.",
       },
       {
         k: "Kostencalculator",
@@ -66,7 +66,7 @@ const blokken: LegalBlok[] = [
     paren: [
       {
         k: "Contact opnemen",
-        v: "Om te reageren op je aanvraag en een groeigesprek in te plannen. Grondslag: uitvoering van een overeenkomst of maatregelen op jouw verzoek voorafgaand daaraan (artikel 6 lid 1 sub b AVG).",
+        v: "Om te reageren op je aanvraag, je gratis groei-analyse te maken en een gesprek in te plannen. Grondslag: uitvoering van een overeenkomst of maatregelen op jouw verzoek voorafgaand daaraan (artikel 6 lid 1 sub b AVG).",
       },
       {
         k: "Offerte en samenwerking",
@@ -120,7 +120,7 @@ const blokken: LegalBlok[] = [
     paren: [
       {
         k: "Hosting (Vercel)",
-        v: "Deze website draait bij Vercel. Zij verwerken serverlogboeken.",
+        v: "Deze website draait bij Vercel. Zij verwerken serverlogboeken en, via Vercel Web Analytics, anonieme bezoekersaantallen zonder cookies.",
       },
       {
         k: "Formulieren (Cloudflare en Resend)",
@@ -148,9 +148,9 @@ const blokken: LegalBlok[] = [
     id: "cookies",
     titel: "Cookies en meten",
     alineas: [
-      "Deze website plaatst zelf geen tracking- of marketingcookies, en er staat op dit moment geen analysesoftware op. We houden dus niet bij wie je bent of welke pagina's je bekijkt.",
+      "Deze website plaatst zelf geen tracking- of marketingcookies.",
+      "Om te zien welke pagina's bezocht worden, gebruiken we Vercel Web Analytics. Dat werkt zonder cookies: je bezoek wordt geteld op basis van een anonieme code die na 24 uur vervalt, er wordt geen profiel van je gemaakt en we kunnen niet zien wie je bent. Wat we zien zijn totalen: hoeveel bezoeken een pagina had, via welke site bezoekers binnenkwamen (bijvoorbeeld Google), uit welk land, en met welk type apparaat, browser en besturingssysteem.",
       "Wat er wel kan gebeuren: de ingesloten kaart van Google kan bij het laden cookies plaatsen. Wil je dat voorkomen, dan kun je cookies van derden blokkeren in je browserinstellingen.",
-      "Gaan we later wel meten, bijvoorbeeld met bezoekersstatistieken, dan passen we dit beleid daarop aan en regelen we toestemming waar dat vereist is.",
     ],
   },
   {

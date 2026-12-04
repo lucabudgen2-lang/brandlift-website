@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { cta } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 /* Placeholder page - real content is Phase 3. Kept on-brand so the whole
    site is navigable and consistent while individual pages are built out. */
@@ -37,8 +39,8 @@ export function PageStub({
               </span>
             </div>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href={cta.primary.href} variant="primary" className="group">
+                {heel(cta.primary.label)}
               </Button>
               <Link href="/" className="text-sm font-semibold text-blue-text hover:underline">
                 Terug naar home →

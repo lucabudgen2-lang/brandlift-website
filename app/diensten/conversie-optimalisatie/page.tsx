@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Byline, FaqBlock } from "@/components/page/blocks";
 import { Reviews } from "@/components/sections/Reviews";
+import { LiftSchacht, type Verdieping } from "@/components/sections/LiftSchacht";
 import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
@@ -21,9 +22,9 @@ const PATH = "/diensten/conversie-optimalisatie";
 const UPDATED = "2026-07-17";
 
 export const metadata = buildPageMetadata({
-  title: "Conversie-optimalisatie - meer aanvragen",
+  title: "Conversie-optimalisatie voor meer aanvragen",
   description:
-    "Conversie-optimalisatie die van bezoekers aanvragen maakt. We halen de twijfel uit je pagina's en maken de route naar contact vanzelfsprekend.",
+    "Conversie-optimalisatie voor je website: een heldere belofte, bewijs op de juiste plek en een korte route naar contact. Meer aanvragen, zelfde bezoekers.",
   path: PATH,
 });
 
@@ -33,26 +34,26 @@ const crumbs = [
   { name: "Conversie-optimalisatie", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Conversie vanaf de fundering", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Gratis groeigesprek", "Conversie vanaf de fundering", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── het probleem: verspild verkeer ── */
 const problemen = [
   {
     nr: "01",
     title: "Je betaalt voor bezoekers die weer weggaan",
-    body: "Elke bezoeker kost je iets - aan advertenties, aan SEO of gewoon aan tijd. Wie afhaakt zonder contact op te nemen, is dat volledig kwijt.",
+    body: "Elke bezoeker kost je iets: aan advertenties, aan SEO of gewoon aan tijd. Wie afhaakt zonder contact op te nemen, is dat volledig kwijt.",
     gevolg: "Je verkeer levert niets op",
   },
   {
     nr: "02",
     title: "Meer bezoekers lost het niet op",
-    body: "Als van de honderd bezoekers niemand belt, verandert tweehonderd bezoekers daar weinig aan. Je verdubbelt dan vooral je kosten.",
+    body: "Als van de honderd bezoekers niemand belt, helpen tweehonderd bezoekers je meestal niet veel verder. Dan loont het om eerst de site te verbeteren.",
     gevolg: "Groeien wordt onnodig duur",
   },
   {
     nr: "03",
     title: "Je site is bekeken, niet overtuigend",
-    body: "Mooi ontworpen, maar zonder heldere belofte, zichtbaar bewijs of duidelijke volgende stap. De bezoeker weet niet wat hij moet doen - dus doet hij niets.",
+    body: "Mooi ontworpen, maar zonder heldere belofte, zichtbaar bewijs of duidelijke volgende stap. De bezoeker weet niet wat hij moet doen, dus doet hij niets.",
     gevolg: "Twijfel wint van actie",
   },
   {
@@ -73,7 +74,7 @@ const aanpak = [
   {
     icon: "shield",
     title: "Bewijs en vertrouwen",
-    body: "Reviews, echt werk en concrete resultaten - precies op de plek waar de twijfel ontstaat. Vertrouwen is de grootste conversiehefboom die er is.",
+    body: "Reviews, echt werk en concrete resultaten, precies op de plek waar de twijfel ontstaat. Vertrouwen is de grootste conversiehefboom die er is.",
   },
   {
     icon: "route",
@@ -93,31 +94,69 @@ const aanpak = [
   {
     icon: "chart",
     title: "Meten en verbeteren",
-    body: "We maken meetbaar wat er gebeurt, zodat je ziet welke pagina's aanvragen opleveren en waar bezoekers afhaken. Verbeteren op cijfers, niet op smaak.",
+    body: "We maken meetbaar wat er gebeurt, zodat je ziet welke pagina's aanvragen opleveren en waar bezoekers afhaken. Zo verbeter je op cijfers.",
+  },
+];
+
+/* ── SEO ronde 2: hub van de GBP-categorie Marketingconsultant ──
+   Eén H2 per dienst. De groei-analyse heeft een eigen pagina (link omlaag,
+   anker letterlijk uit seo-ronde-2/paginas.json). "Website meten en
+   verbeteren" blijft een kop op deze pagina. Merkstrategie krijgt hier een
+   kop zonder link: er is geen eigen pagina (feitenvraag F4 staat open). */
+const hubIntro =
+  // bron: gbp/inhoud.json, categorie marketing_consultant (vier diensten)
+  "Als marketingadviseur kijken we eerst waar je website aanvragen laat liggen, en pas daarna wat er moet veranderen. Onder dat advies vallen drie diensten. De groei-analyse heeft een eigen pagina: daar brengt de lift je een verdieping lager.";
+const verdiepingen: Verdieping[] = [
+  {
+    id: "groei-analyse",
+    bordje: "Analyse",
+    titel: "Gratis groei-analyse",
+    // bron: BOUWBRIEF regel 6 (website en Google-profiel bekeken, grootste lekken, gesprek van 30 minuten, gratis)
+    voor: "Weet je niet waar je aanvragen blijven liggen? Dan begin je hier. In de groei-analyse bekijken we je website en je Google-profiel en zoeken we de grootste lekken: de plekken waar een bezoeker afhaakt voordat hij contact opneemt. Wat we vinden, bespreken we met je in een gesprek van 30 minuten. Het kost je niets. Vraag een ",
+    link: { anker: "gratis analyse van je website", href: "/groei-analyse" },
+    na: " aan.",
+  },
+  {
+    id: "meten",
+    bordje: "Meten",
+    titel: "Website meten en verbeteren",
+    // bron: gbp/inhoud.json "Website meten en verbeteren"; `problemen` nr 04; FAQ "Hoe meten jullie of het werkt?"
+    voor: "Zonder meting is elke aanpassing een gok. Je hoort wel dat er weinig aanvragen binnenkomen, maar niet op welke pagina de bezoeker afhaakt. Daarom maken we meetbaar wat er op je site gebeurt: welke pagina's bezoekers binnenhalen, waar ze afhaken en welke pagina's aanvragen opleveren. Zo weet je waar de winst zit en of een aanpassing echt iets doet. Je verbetert dan op cijfers.",
+  },
+  {
+    id: "merkstrategie",
+    bordje: "Strategie",
+    titel: "Merkstrategie en positionering",
+    // bron: gbp/inhoud.json "Merkstrategie en positionering"; `aanpak` "Heldere boodschap"
+    voor: "Een pagina kan pas overtuigen als duidelijk is wat jou onderscheidt van de bedrijven om je heen. Daarom bepalen we dat eerst, en ook hoe je het consequent uitdraagt. Die positionering is de basis waar elke keuze uit volgt: de belofte bovenaan je pagina, het bewijs dat je laat zien en de volgorde waarin een bezoeker het leest. Met die basis verbeter je het hele verhaal in één keer.",
   },
 ];
 
 const faqs = [
   {
+    // bron: `problemen` nr 02; groei-analyse volgens lib/sjablonen/aanbod.ts
+    q: "Heb ik meer bezoekers nodig of een betere website?",
+    a: "Kijk eerst of je huidige bezoekers contact opnemen. Als van de honderd bezoekers niemand belt, helpen tweehonderd bezoekers je meestal niet veel verder. Dan loont het om eerst de site te verbeteren. In de gratis groei-analyse bekijken we je website en je Google-profiel en zie je waar de grootste lekken zitten.",
+  },
+  {
     q: "Wat is conversie-optimalisatie precies?",
-    a: "Conversie-optimalisatie is het verbeteren van je website zodat een groter deel van je bezoekers de stap naar contact zet. Voor een vakbedrijf is die conversie meestal een offerteaanvraag, een contactformulier of een telefoontje - niet een online aankoop. Het draait om een heldere boodschap, zichtbaar bewijs, een duidelijke route naar contact en een site die snel en scanbaar is.",
+    a: "Conversie-optimalisatie is het verbeteren van je website zodat een groter deel van je bezoekers de stap naar contact zet. Voor een vakbedrijf is die conversie meestal een offerteaanvraag, een contactformulier of een telefoontje. Het draait om een heldere boodschap, zichtbaar bewijs, een duidelijke route naar contact en een site die snel en scanbaar is.",
   },
   {
     q: "Wat is een goed conversiepercentage?",
-    a: "Dat verschilt sterk per branche, per type dienst en per soort verkeer, en wij noemen daarom bewust geen universeel getal - iedereen die dat wel doet, gokt. Wat je wel kunt doen is jezelf met jezelf vergelijken: we maken je huidige situatie meetbaar en kijken vanaf daar wat de verbeteringen opleveren.",
+    a: "Dat verschilt sterk per branche, per type dienst en per soort verkeer, en wij noemen daarom bewust geen universeel getal: iedereen die dat wel doet, gokt. Wat je wel kunt doen is jezelf met jezelf vergelijken: we maken je huidige situatie meetbaar en kijken vanaf daar wat de verbeteringen opleveren.",
   },
   {
     q: "Zit conversie al in een nieuwe website van Brandlift?",
     a: "Ja. We bouwen conversie vanaf de fundering in: de structuur, de teksten, de plaatsing van bewijs en de route naar contact zijn onderdeel van elk websiteproject. Je hoeft conversie-optimalisatie er dus niet achteraf bij te kopen.",
-    link: { label: "Meer over website laten maken", href: "/diensten/website-laten-maken" },
   },
   {
     q: "Kunnen jullie mijn bestaande website optimaliseren?",
-    a: "Zeker. We kijken eerst waar bezoekers afhaken en wat er structureel mist. Soms is dat met gerichte aanpassingen op te lossen; soms zit het probleem zo diep in de structuur dat een herbouw voordeliger is. Je krijgt daar een eerlijk advies over - ook als dat betekent dat je bij je huidige site blijft.",
+    a: "Zeker. We kijken eerst waar bezoekers afhaken en wat er structureel mist. Soms is dat met gerichte aanpassingen op te lossen; soms zit het probleem zo diep in de structuur dat een herbouw voordeliger is. Je krijgt daar een eerlijk advies over, ook als dat betekent dat je bij je huidige site blijft.",
   },
   {
     q: "Hoe snel zie ik resultaat?",
-    a: "Verbeteringen aan je boodschap, bewijs en route naar contact werken direct: elke bezoeker die daarna komt, krijgt de betere versie te zien. Hoe snel dat zichtbaar wordt in je aantallen hangt af van hoeveel verkeer je hebt - bij weinig bezoekers duurt het simpelweg langer voordat een verschil betrouwbaar te zien is.",
+    a: "Verbeteringen aan je boodschap, bewijs en route naar contact werken direct: elke bezoeker die daarna komt, krijgt de betere versie te zien. Hoe snel dat zichtbaar wordt in je aantallen hangt af van hoeveel verkeer je hebt: bij weinig bezoekers duurt het simpelweg langer voordat een verschil betrouwbaar te zien is.",
   },
   {
     q: "Hoe meten jullie of het werkt?",
@@ -125,8 +164,7 @@ const faqs = [
   },
   {
     q: "Verandert mijn huisstijl door conversie-optimalisatie?",
-    a: "Niet noodzakelijk. Conversie en uitstraling bijten elkaar niet - een site kan tegelijk mooi en overtuigend zijn. Blijkt je uitstraling wel het probleem, bijvoorbeeld omdat je online kleiner oogt dan je bent, dan pakken we dat via branding aan.",
-    link: { label: "Meer over branding", href: "/diensten/branding" },
+    a: "Niet noodzakelijk. Conversie en uitstraling bijten elkaar niet: een site kan tegelijk mooi en overtuigend zijn. Blijkt je uitstraling wel het probleem, bijvoorbeeld omdat je online kleiner oogt dan je bent, dan pakken we dat via branding aan.",
   },
   {
     q: "Garanderen jullie meer aanvragen?",
@@ -259,8 +297,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link
                     href="/cases/hovenier-eykelenboom"
@@ -342,18 +380,18 @@ export default function Page() {
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
                 Conversie optimalisatie (ook wel CRO of conversie-optimalisatie) is het verbeteren van je
                 website zodat een groter deel van je bezoekers de stap naar contact zet. Je verandert
-                niets aan hoeveel mensen er komen - je zorgt dat er meer van hen iets doen.
+                niets aan hoeveel mensen er komen, je zorgt dat er meer van hen iets doen.
               </p>
             </Reveal>
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
                 Voor een vakbedrijf is een conversie zelden een online aankoop. Het is een
                 offerteaanvraag, een ingevuld contactformulier of een telefoontje. Precies die stappen
-                maken wij zo makkelijk en logisch mogelijk - vanaf de{" "}
-                <Link href="/diensten/website-laten-maken" className="font-semibold text-blue hover:underline">
-                  eerste opzet van de website
+                maken wij zo makkelijk en logisch mogelijk. Dat hoort bij ons bij{" "}
+                <Link href="/" className="font-semibold text-blue hover:underline">
+                  webdesign gericht op aanvragen
                 </Link>
-                .
+                , vanaf de eerste opzet van de website.
               </p>
             </Reveal>
           </div>
@@ -379,8 +417,8 @@ export default function Page() {
                 ))}
               </div>
               <p className="mt-6 border-t border-ink/10 pt-5 text-sm leading-relaxed text-g600">
-                Alles wat daarvoor nodig is - duidelijkheid, vertrouwen en een makkelijke route - is
-                waar conversie-optimalisatie over gaat.
+                Duidelijkheid, vertrouwen en een makkelijke route: daar gaat conversie-optimalisatie
+                over.
               </p>
             </div>
           </Reveal>
@@ -443,8 +481,8 @@ export default function Page() {
               <p className="text-lg font-semibold italic text-g200">
                 Herkenbaar? Dan zit je grootste winst in wat je al hebt.
               </p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -525,7 +563,7 @@ export default function Page() {
                   <span className="text-sm font-semibold text-white/85">{caseEykelenboom.stat.unit}</span>
                 </div>
                 <p className="mt-2 max-w-md text-sm leading-relaxed text-g500">
-                  Resultaat van het complete traject - branding, website en lokale SEO samen.
+                  Resultaat van het complete traject: branding, website en lokale SEO samen.
                 </p>
               </Reveal>
               <Reveal delay={0.26}>
@@ -590,7 +628,7 @@ export default function Page() {
             {[
               {
                 title: "Je haalt meer uit hetzelfde verkeer",
-                body: "Dezelfde bezoekers, dezelfde advertentiekosten - alleen zetten er meer de stap naar contact. Dat is de goedkoopste groei die er is.",
+                body: "Dezelfde bezoekers, dezelfde advertentiekosten, alleen zetten er meer de stap naar contact. Dat is de goedkoopste groei die er is.",
               },
               {
                 title: "Elke verbetering blijft renderen",
@@ -598,7 +636,7 @@ export default function Page() {
               },
               {
                 title: "Je weet waar de winst zit",
-                body: "Omdat we meetbaar maken wat er gebeurt, zie je welke pagina's aanvragen opleveren - en waar nog ruimte zit.",
+                body: "Omdat we meetbaar maken wat er gebeurt, zie je welke pagina's aanvragen opleveren, en waar nog ruimte zit.",
               },
             ].map((b, i) => (
               <Reveal key={b.title} delay={i * 0.08}>
@@ -618,76 +656,10 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ HOE DIT SAMENHANGT ═══════════ */}
-      <section className="on-light relative border-t border-ink/5 py-20 md:py-28">
-        <Container>
-          <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-16">
-            <div>
-              <Reveal>
-                <Eyebrow>Hoe dit samenhangt</Eyebrow>
-              </Reveal>
-              <LineReveal
-                as="h2"
-                className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.7rem]"
-                lines={[{ text: "Conversie staat nooit" }, { text: "op zichzelf.", className: "text-g600" }]}
-              />
-              <Reveal delay={0.12}>
-                <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
-                  Vindbaarheid brengt de bezoeker binnen, je uitstraling zorgt dat hij je serieus neemt en
-                  conversie zorgt dat hij ook echt contact opneemt. Wij bouwen die drie in samenhang -
-                  daarom zit conversie bij ons standaard in elk websiteproject.
-                </p>
-              </Reveal>
-            </div>
-            <Reveal delay={0.12}>
-              <div className="grid gap-3">
-                {[
-                  {
-                    label: "Website laten maken",
-                    desc: "Het fundament waarin conversie vanaf dag één zit",
-                    href: "/diensten/website-laten-maken",
-                  },
-                  {
-                    label: "Lokale SEO",
-                    desc: "Zorgt dat er überhaupt bezoekers zijn om te overtuigen",
-                    href: "/diensten/lokale-seo",
-                  },
-                  {
-                    label: "Branding",
-                    desc: "Zorgt dat je serieus wordt genomen zodra ze binnen zijn",
-                    href: "/diensten/branding",
-                  },
-                  {
-                    label: "Voor vakbedrijven",
-                    desc: "Hoveniers, schilders, aannemers en installateurs",
-                    href: "/voor-wie/vakbedrijven",
-                  },
-                ].map((l) => (
-                  <Link
-                    key={l.href}
-                    href={l.href}
-                    className="group relative flex items-center gap-4 overflow-hidden chamf chamf-lg border border-black/10 bg-white p-5 shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all duration-300 ease-[var(--ease-brand)] hover:-translate-y-1 hover:border-blue/40 hover:shadow-[0_24px_50px_-24px_rgba(1,48,253,0.35)]"
-                  >
-                    <span
-                      aria-hidden
-                      className="absolute right-0 top-0 h-4 w-4 bg-blue opacity-0 transition-opacity duration-200 [clip-path:polygon(100%_0,0_0,100%_100%)] group-hover:opacity-100"
-                    />
-                    <span className="min-w-0">
-                      <span className="block font-display text-base font-extrabold tracking-tight text-ink">
-                        {l.label}
-                      </span>
-                      <span className="block text-sm text-g600">{l.desc}</span>
-                    </span>
-                    <span className="ml-auto shrink-0 text-blue opacity-0 transition-all duration-200 group-hover:opacity-100">
-                      →
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            </Reveal>
-          </div>
-        </Container>
-      </section>
+      {/* ═══════════ HUB · de diensten van deze categorie (SEO ronde 2) ═══════════
+          Vervangt "Hoe dit samenhangt": de vier kaarten met links opzij zijn
+          vervallen. De link omhoog naar de ouder staat in de hero. */}
+      <LiftSchacht id="diensten" toon="licht" eyebrow="Advies · drie diensten" intro={hubIntro} niveau="h2" verdiepingen={verdiepingen} />
 
       {/* ═══════════ INVESTERING ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
@@ -706,9 +678,9 @@ export default function Page() {
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
                 Bij een nieuwe website kost het je niets extra: conversie zit standaard in elk
                 websiteproject, <span className="font-semibold text-paper">vanaf €1.500</span>. Wil je
-                een bestaande site laten optimaliseren, dan hangt de prijs af van wat er nodig is - soms
+                een bestaande site laten optimaliseren, dan hangt de prijs af van wat er nodig is. Soms
                 zijn dat gerichte aanpassingen, soms is een herbouw voordeliger. Je krijgt daar een
-                eerlijk advies over in het groeigesprek.
+                eerlijk advies over in de gratis groei-analyse.
               </p>
             </Reveal>
             <Reveal delay={0.2}>
@@ -756,14 +728,14 @@ export default function Page() {
                 We werken door totdat je tevreden bent.
               </p>
               <p className="relative mt-3 text-base leading-relaxed text-white/85">
-                Zit het resultaat er nog niet in, dan werken we door - zonder extra kosten - tot het wel
+                Zit het resultaat er nog niet in, dan werken we zonder extra kosten door tot het wel
                 klopt. Wat we niet doen: beloven hoeveel aanvragen je krijgt. Dat bepaalt je markt mee.
               </p>
               <Link
-                href="/contact"
+                href="/groei-analyse"
                 className="group relative mt-7 inline-flex items-center gap-2.5 chamf-sm bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:bg-white/90"
               >
-                Plan een gratis groeigesprek
+                Vraag je gratis groei-analyse aan
                 <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
               </Link>
             </div>

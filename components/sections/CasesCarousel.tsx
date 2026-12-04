@@ -9,6 +9,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { cases } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 /* Arrow icon for the carousel controls */
 function Arrow({ dir }: { dir: "left" | "right" }) {
@@ -132,7 +133,7 @@ export function CasesCarousel({
                     </span>
                   </div>
 
-                  {/* cover — real screenshot, or duotone logo-cover */}
+                  {/* cover: real screenshot, or duotone logo-cover */}
                   <div className="relative aspect-[16/10] overflow-hidden bg-s0">
                     {photo ? (
                       <>
@@ -188,7 +189,7 @@ export function CasesCarousel({
                         <span className={`mb-1 block font-semibold text-[0.6rem] uppercase tracking-[0.08em] ${light ? "text-blue" : "text-blue-text"}`}>
                           Richting
                         </span>
-                        {c.direction}
+                        {heel(c.direction)}
                       </p>
                     </div>
                     {"comingSoon" in c && c.comingSoon && (

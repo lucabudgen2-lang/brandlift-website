@@ -4,10 +4,19 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { GroeigesprekForm } from "@/components/forms/GroeigesprekForm";
-import { site, finalCta } from "@/lib/site";
+import { site, finalCta, cta } from "@/lib/site";
+import Link from "next/link";
+import { AANBOD_GROEI_ANALYSE } from "@/lib/sjablonen/aanbod";
+import { EykelenboomCijfer } from "@/components/templates/delen/Aanbod";
+import { heel } from "@/components/templates/delen/heel";
 
-/* BL-13 · SLOT — the closer: promise, form, and the full NAP block. */
-export function FinalCta() {
+/* Het formulier is sinds seo-ronde 2 de aanvraag van de gratis groei-analyse
+   (hoofdaanbod, besluit 7); het groeigesprek staat eronder als tweede optie. */
+const FORMULIER = { naam: AANBOD_GROEI_ANALYSE.naam, ...AANBOD_GROEI_ANALYSE.formulier };
+
+/* BL-13 · SLOT: the closer, with promise, form and the full NAP block.
+   h2/body optioneel: stadspagina's houden zo hun eigen slotkop, met het formulier direct op de pagina (SEO-audit 3 dec 2026). */
+export function FinalCta({ h2, body }: { h2?: string; body?: string } = {}) {
   return (
     <section id="contact" className="relative overflow-hidden bg-s0 py-20 md:py-28">
       <div className="pointer-events-none absolute inset-0 grid-lines opacity-50" />
@@ -21,14 +30,18 @@ export function FinalCta() {
           <LineReveal
             as="h2"
             className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.9rem]"
-            lines={[
-              { text: "Klaar om je website" },
-              { text: "serieuzer voor je bedrijf" },
-              { text: "te laten werken?", className: "text-blue-text" },
-            ]}
+            lines={
+              h2
+                ? [{ text: h2 }]
+                : [
+                    { text: "Klaar om je website" },
+                    { text: "serieuzer voor je bedrijf" },
+                    { text: "te laten werken?", className: "text-blue-text" },
+                  ]
+            }
           />
           <Reveal delay={0.15}>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">{finalCta.body}</p>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">{heel(body ?? finalCta.body)}</p>
           </Reveal>
 
           <ul className="mt-8 space-y-3">
@@ -38,13 +51,13 @@ export function FinalCta() {
                   <span className="grid h-6 w-6 shrink-0 place-items-center chamf-sm bg-blue font-semibold text-xs text-white">
                     {i + 1}
                   </span>
-                  {s}
+                  {heel(s)}
                 </span>
               </Reveal>
             ))}
           </ul>
 
-          {/* NAP block — local trust + LocalBusiness signals */}
+          {/* NAP block: local trust + LocalBusiness signals */}
           <Reveal delay={0.3}>
             <div className="mt-10 grid gap-px overflow-hidden rounded-xl border border-[var(--color-line)] bg-[var(--color-line)] sm:grid-cols-2">
               <div className="bg-s1 p-5">
@@ -96,7 +109,17 @@ export function FinalCta() {
         </div>
 
         <Reveal delay={0.12}>
-          <GroeigesprekForm />
+          <GroeigesprekForm aanbod={FORMULIER} idPrefix="final-" />
+          <div className="mt-5 flex flex-col gap-3">
+            <EykelenboomCijfer />
+            <Link
+              href={cta.secondaryContact.href}
+              className="group inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-g100 underline decoration-white/25 underline-offset-[6px] transition-colors hover:decoration-white"
+            >
+              {cta.secondaryContact.label}
+              <span aria-hidden className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
+            </Link>
+          </div>
         </Reveal>
       </Container>
     </section>

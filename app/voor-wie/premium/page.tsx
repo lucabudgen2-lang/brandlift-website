@@ -37,7 +37,7 @@ const crumbs = [
   { name: "Premium en visuele bedrijven", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Nederlands en Engels", `${reviewScore} op Google`, "Geen wachtlijst"];
+const heroChips = ["Live in 3 tot 4 weken", "Nederlands en Engels", `${reviewScore} op Google`, "Geen wachtlijst"];
 
 /* ── het probleem, premium-specifiek ── */
 const problemen = [
@@ -256,8 +256,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link
                     href="/voorbeelden"
@@ -416,8 +416,8 @@ export default function Page() {
           <Reveal delay={0.1}>
             <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <p className="text-lg font-semibold italic text-g200">Herkenbaar? Dan is er veel te winnen.</p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -472,7 +472,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — RotorSwing ═══════════ */}
+      {/* ═══════════ BEWIJS: RotorSwing ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <div className="animate-glow pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-blue/15 blur-[150px]" />
@@ -758,10 +758,10 @@ export default function Page() {
                 zonder extra kosten tot het klopt - tot in het detail.
               </p>
               <Link
-                href="/contact"
+                href="/groei-analyse"
                 className="group relative mt-7 inline-flex items-center gap-2.5 chamf-sm bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:bg-white/90"
               >
-                Plan een gratis groeigesprek
+                Vraag je gratis groei-analyse aan
                 <span className="transition-transform duration-150 group-hover:translate-x-1">→</span>
               </Link>
             </div>

@@ -28,6 +28,15 @@ const nextConfig = {
 
   async redirects() {
     return [
+      /* Oude stadspagina Den Haag -> homepage (seo-ronde-2 ARCHITECTUUR
+         besluit 1). De homepage is eigenaar van "webdesign den haag" en
+         "website laten maken den haag" en neemt de lokale inhoud over.
+         Letterlijk 301 (statusCode) in plaats van permanent: true (308). */
+      {
+        source: "/website-laten-maken-den-haag",
+        destination: "/",
+        statusCode: 301,
+      },
       /* www -> apex, permanent.
 
          Aanleiding: www.brandliftagency.nl had wél een CNAME naar Vercel,
