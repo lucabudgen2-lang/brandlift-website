@@ -73,9 +73,9 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     "Categorieën, diensten en foto's: wat je invult, in welke volgorde, en waarom je website hetzelfde moet vertellen. Met een profiel dat we zelf zo hebben ingericht.",
   tag: "Google-profiel",
   zoekterm: "google bedrijfsprofiel optimaliseren",
-  gepubliceerd: "2026-11-27",
-  bijgewerkt: "2026-11-27",
-  concept: true,
+  gepubliceerd: "2026-12-04",
+  bijgewerkt: "2026-12-04",
+  concept: false,
   blokken: [
     {
       type: "antwoord",
