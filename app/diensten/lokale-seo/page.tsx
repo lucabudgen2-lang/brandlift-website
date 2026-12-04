@@ -43,8 +43,8 @@ const problemen = [
     nr: "01",
     icon: "search",
     title: "Geen lokale structuur",
-    body: "Zonder aparte dienst- en plaatspagina's kan Google je nergens aan koppelen. Je bestaat wel, maar niet op de zoekopdrachten waar klanten je zoeken.",
-    gevolg: "Onzichtbaar op je belangrijkste zoekwoorden",
+    body: "Zonder een eigen pagina per dienst en werkgebied is voor Google en voor bezoekers minder duidelijk waarvoor je gevonden wilt worden. Je bestaat wel, maar valt weg bij de zoekopdrachten waar klanten je zoeken.",
+    gevolg: "Slecht vindbaar op je belangrijkste zoekwoorden",
   },
   {
     nr: "02",
@@ -64,8 +64,8 @@ const problemen = [
     nr: "04",
     icon: "clock",
     title: "Niemand houdt het bij",
-    body: "Lokale vindbaarheid is geen eenmalige klus. Zonder beheer en onderhoud zak je langzaam terug terwijl de concurrent doorbouwt.",
-    gevolg: "Je zakt terug, de concurrent stijgt",
+    body: "Lokale vindbaarheid is geen eenmalige klus. Concurrenten bouwen door en de zoekresultaten veranderen, dus wie stilstaat, raakt makkelijk achterop.",
+    gevolg: "De concurrent bouwt door, jij staat stil",
   },
 ];
 

@@ -82,6 +82,9 @@ Kolom "Al op de site": komt dezelfde tekst al voor als linktekst in `app/` of `c
 | 57 | voorbeeld van een schilderssite | /voor-wie/schilders | /voorbeelden | ja | nee |
 | 58 | hoe we voor vakbedrijven werken | /voor-wie/gevel-en-restauratie | /voor-wie/vakbedrijven | ja | nee |
 | 59 | hele traject van Van Esch | /voor-wie/gevel-en-restauratie | /cases/van-esch-gevelrestauratie | ja | nee |
+| 60 | hoe we voor hoveniers bouwen | /cases/hovenier-eykelenboom | /voor-wie/hoveniers | ja | nee |
+| 61 | richten we een Google-profiel in | /cases/van-esch-gevelrestauratie | /diensten/google-bedrijfsprofiel-optimaliseren | ja | nee |
+| 62 | wat we voor restaurateurs bouwen | /cases/van-esch-gevelrestauratie | /voor-wie/gevel-en-restauratie | ja | nee |
 
 ## Afwijkingen bij de bouw
 

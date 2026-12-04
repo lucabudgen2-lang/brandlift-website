@@ -102,7 +102,9 @@ export default function Page() {
     /* Gegevens rechtstreeks van de YouTube-pagina zelf overgenomen:
        titel, publicatiedatum en lengte (138 seconden = PT2M18S). */
     video: {
-      name: "Van 2-3 naar 30 aanvragen per maand - Sebastiaan, Hovenier Eykelenboom | Brandlift",
+      /* Naam bewust NIET de YouTube-titel (die noemt andere cijfers): op de site
+         staat alleen het cijfer 2 naar 24 (vaste regel). Besluit 4 dec 2026. */
+      name: "Sebastiaan van Hovenier Eykelenboom over zijn nieuwe website en Google-profiel | Brandlift",
       description:
         "Sebastiaan Eykelenboom, hovenier in Den Haag, vertelt hoe zijn bedrijf ervoor stond, waarom hij twijfelde over een bureau en wat er sinds de livegang van de nieuwe website en het Google Bedrijfsprofiel veranderd is.",
       thumbnail: `${IMG}/video-testimonial-poster.jpg`,
@@ -552,7 +554,12 @@ export default function Page() {
                 <Link href="/voor-wie/vakbedrijven" className="font-semibold text-blue hover:underline">
                   onze aanpak voor vakbedrijven
                 </Link>{" "}
-                in de praktijk.
+                in de praktijk. Lees ook{" "}
+                {/* ankerregister 60 (externe audit 4 dec 2026: case linkt naar de branche die hij bewijst) */}
+                <Link href="/voor-wie/hoveniers" className="font-semibold text-blue hover:underline">
+                  hoe we voor hoveniers bouwen
+                </Link>
+                .
               </p>
             </Reveal>
           </div>
