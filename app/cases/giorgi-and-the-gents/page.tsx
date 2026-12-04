@@ -916,8 +916,8 @@ export default function Page() {
 
           <Reveal delay={0.1}>
             <div className="mt-14 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
               <a
                 href={`https://www.${c.url}`}
@@ -940,7 +940,7 @@ export default function Page() {
 
       <CtaBlock
         h2="Wil je dit ook voor jouw band, act of bedrijf?"
-        body="Plan een gratis, vrijblijvend groeigesprek van 30 minuten. We kijken waar jouw groei zit - net als bij JungleBookings."
+        body="Vraag een gratis groei-analyse aan. We kijken waar jouw groei zit, net als bij JungleBookings."
       />
     </main>
   );

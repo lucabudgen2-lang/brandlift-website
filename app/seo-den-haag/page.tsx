@@ -13,18 +13,18 @@ import { CasesCarousel } from "@/components/sections/CasesCarousel";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
 import { DenHaagKaart } from "@/components/sections/DenHaagKaart";
-import { caseEykelenboom, cityPages, reviews, reviewScore } from "@/lib/site";
+import { caseEykelenboom, haagseWijken, reviews, reviewScore } from "@/lib/site";
+import { AANBOD_GROEI_ANALYSE } from "@/lib/sjablonen/aanbod";
 import { serviceSchema } from "@/lib/schema";
 import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp";
 
 const PATH = "/seo-den-haag";
 const UPDATED = "2026-07-17";
-const dh = cityPages["den-haag"];
 
 export const metadata = buildPageMetadata({
-  title: "SEO Den Haag - lokale SEO die klanten oplevert",
+  title: "SEO Den Haag: bureau en specialist in lokale SEO",
   description:
-    "SEO in Den Haag voor bedrijven die al een site hebben maar niet gevonden worden. Vindbaar per dienst en per wijk, met Bedrijfsprofiel en reviews.",
+    "SEO in Den Haag: gevonden worden per dienst en per wijk. De lokale basis zit in elke site die we bouwen. Start met een gratis groei-analyse.",
   path: PATH,
 });
 
@@ -35,14 +35,14 @@ const crumbs = [
   { name: "SEO Den Haag", path: PATH },
 ];
 
-const heroChips = ["Gevestigd in Den Haag", "Sinds 2021", `${reviewScore} op Google`, "Werkt ook zonder nieuwe site"];
+const heroChips = ["Gevestigd in Den Haag", "Eén vast aanspreekpunt", `${reviewScore} op Google`, "Lokale basis in elke site"];
 
-/* ── waarom Den Haag je niet vindt — Haags, niet generiek ── */
+/* ── waarom Den Haag je niet vindt · Haags, niet generiek ── */
 const oorzaken = [
   {
     nr: "01",
     title: "Eén pagina voor een stad met acht gezichten",
-    body: "De meeste Haagse sites hebben één pagina waarop 'Den Haag' staat. Iemand die zoekt vanuit Loosduinen of Ypenburg krijgt daardoor een bedrijf te zien dat overal en nergens zit - en klikt door naar de concurrent die wel in de buurt lijkt te zitten.",
+    body: "De meeste Haagse sites hebben één pagina waarop 'Den Haag' staat. Iemand die zoekt vanuit Loosduinen of Ypenburg krijgt daardoor een bedrijf te zien dat overal en nergens zit, en klikt door naar de concurrent die wel in de buurt lijkt te zitten.",
     gevolg: "Je valt buiten de lokale resultaten",
   },
   {
@@ -75,7 +75,7 @@ const aanpak = [
   {
     icon: "pin",
     title: "Google Bedrijfsprofiel als volwaardig kanaal",
-    body: "Diensten, servicegebied, foto's, openingstijden en reacties op reviews. Voor lokale zoekopdrachten is je profiel vaak belangrijker dan je homepage - wij behandelen het ook zo.",
+    body: "Diensten, servicegebied, foto's, openingstijden en reacties op reviews. Voor lokale zoekopdrachten is je profiel vaak belangrijker dan je homepage, wij behandelen het ook zo.",
   },
   {
     icon: "code",
@@ -89,23 +89,42 @@ const aanpak = [
   },
 ];
 
+/* ── SEO ronde 2: twee koppen voor intenties die al vertoningen geven ── */
+const uitbesteden = {
+  h2: "SEO uitbesteden in Den Haag",
+  alineas: [
+    // bron: `aanpak` hierboven (de vier onderdelen); heroChips "Eén vast aanspreekpunt"
+    "Je bent er voor je klanten, niet om bij te houden wat Google deze maand wil zien. Daarom kun je je SEO aan ons uitbesteden. Wij nemen de vier dingen over waar je zelf invloed op hebt: de pagina's per dienst en per gebied, je Google Bedrijfsprofiel, de techniek met schema en je vermeldingen.",
+    // bron: sectie Kosten op deze pagina (gewone taal); €499: werkwijze/05 r34 (F2); alleen op eigen sites: F4 (Luca 4 dec); contract: algemene-voorwaarden r102
+    "Je hebt één vast aanspreekpunt, en je hoort in gewone taal wat we hebben gedaan en waarom. Doorlopend werk doen we vanaf €499 per maand, op een website die we zelf bouwen, zonder langlopend contract waar je niet uit komt.",
+  ],
+};
+const seoCheck = {
+  h2: "SEO-check voor je Haagse bedrijf",
+  alineas: [
+    // bron: ARCHITECTUUR besluit 7 (groei-analyse: website en Google-profiel bekeken, grootste lekken, samen doorgelopen in 30 minuten, gratis)
+    "Wil je eerst weten waar je staat voordat je iets uitbesteedt? Vraag dan de gratis groei-analyse aan. Dat is onze SEO-check: we bekijken je website en je Google-profiel en zoeken de grootste lekken.",
+    "Daarna lopen we die samen met je door in een gesprek van 30 minuten. Zo krijg je SEO-advies dat over jouw bedrijf in Den Haag gaat.",
+  ],
+};
+
 const faqs = [
   {
     q: "Wat kost SEO in Den Haag?",
-    a: "Een lokale SEO-basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je doorlopend werken aan je vindbaarheid, dan kan dat met een maandelijks retainer waarvan we de omvang afstemmen op je markt en je ambitie. In het groeigesprek hoor je meteen wat in jouw geval zinvol is - en wanneer het dat niet is.",
+    a: "Een lokale SEO-basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je doorlopend werken aan je vindbaarheid, dan kan dat met een retainer vanaf €499 per maand. De omvang stemmen we af op je markt en je ambitie. In het groeigesprek hoor je meteen wat in jouw geval zinvol is, en wanneer het dat niet is.",
   },
   {
     q: "Hoe lang duurt het voordat ik resultaat zie in Den Haag?",
-    a: "Lokale SEO is geen knop die je omzet. Aanpassingen aan je Google Bedrijfsprofiel kunnen relatief snel zichtbaar worden, terwijl nieuwe dienst- en gebiedspagina's tijd nodig hebben om opgepikt te worden. We beloven geen termijn en geen positie - wie dat wel doet, verkoopt je iets wat hij niet in de hand heeft.",
+    a: "Lokale SEO is geen knop die je omzet. Aanpassingen aan je Google Bedrijfsprofiel kunnen relatief snel zichtbaar worden, terwijl nieuwe dienst- en gebiedspagina's tijd nodig hebben om opgepikt te worden. We beloven geen termijn en geen positie: wie dat wel doet, verkoopt je iets wat hij niet in de hand heeft.",
   },
   {
     q: "Moet ik een nieuwe website hebben om met SEO te beginnen?",
-    a: "Niet per se. Staat je site technisch redelijk en valt er structuur aan toe te voegen, dan werken we daarin verder. Is de basis zo verouderd dat elke euro aan SEO verloren gaat, dan zeggen we dat eerlijk en beginnen we liever bij de website.",
-    link: { label: "Bekijk wat een nieuwe website in Den Haag inhoudt", href: "/website-laten-maken-den-haag" },
+    // bron: F4 (Luca 4 dec): SEO-abonnement niet op een bestaande site; technische SEO wel los
+    a: "Voor doorlopende SEO wel: dat doen we alleen op websites die we zelf bouwen. Op je huidige site kunnen we de techniek los verbeteren. Wat in jouw geval het meeste oplevert, hoor je in de gratis groei-analyse.",
   },
   {
     q: "Werken jullie alleen in Den Haag?",
-    a: "We zitten in Den Haag en kennen de stad het best, maar we werken door heel Nederland - onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. De aanpak is overal hetzelfde; alleen de markt eromheen verschilt.",
+    a: "We zitten in Den Haag en kennen de stad het best, maar we werken door heel Nederland, onder meer in Rotterdam, Delft, Utrecht, Amsterdam en Eindhoven. De aanpak is overal hetzelfde; alleen de markt eromheen verschilt.",
   },
   {
     q: "Kunnen jullie mij een plek nummer 1 in Google garanderen?",
@@ -113,7 +132,7 @@ const faqs = [
   },
   {
     q: "Wat is het verschil tussen jullie en een SEO-bureau met maandrapportages?",
-    a: "Een rapportage is geen resultaat. Wij sturen op wat je bedrijf ervan merkt - telefoontjes, offerteaanvragen en formulieren - en niet op een lijst met posities die goed oogt maar niets oplevert. Je hoort van ons wat we hebben gedaan en waarom, in gewone taal.",
+    a: "Een rapportage is geen resultaat. Wij sturen op wat je bedrijf ervan merkt: telefoontjes, offerteaanvragen en formulieren. Niet op een lijst met posities die goed oogt maar niets oplevert. Je hoort van ons wat we hebben gedaan en waarom, in gewone taal.",
   },
   {
     q: "Werken jullie ook voor bedrijven buiten de vakbranche?",
@@ -213,9 +232,9 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.15}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
-                  Je website staat er al. Je levert goed werk. En toch bellen de Haagse klanten de
+                  Je levert goed werk. En toch bellen de Haagse klanten de
                   buurman. Wij zorgen dat je gevonden wordt op de klus die je wilt, in de wijken waar je
-                  werkt - en sturen op aanvragen, niet op een rapport met groene vinkjes.
+                  werkt, en sturen op aanvragen, niet op een rapport met groene vinkjes.
                 </p>
               </Reveal>
               <Reveal delay={0.2}>
@@ -233,8 +252,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link
                     href="/cases/hovenier-eykelenboom"
@@ -305,11 +324,12 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
-                Wij zitten zelf in Den Haag en werken hier sinds 2021. Deze pagina gaat over vindbaarheid
-                voor bedrijven die al een website hebben. Is die site verouderd of technisch zwak, dan
-                gaat elke euro aan SEO verloren -{" "}
-                <Link href="/website-laten-maken-den-haag" className="font-semibold text-blue hover:underline">
-                  begin dan liever bij een nieuwe Haagse website
+                {/* F4 (Luca 4 dec): doorlopende SEO alleen op sites die we bouwen; technische SEO wel los */}
+                Wij zitten zelf in Den Haag. Doorlopende SEO doen we op websites die we zelf bouwen.
+                Heb je al een site, dan verbeteren we de techniek ook los. Is die site verouderd, begin
+                dan bij een{" "}
+                <Link href="/" className="font-semibold text-blue hover:underline">
+                  nieuwe website in Den Haag
                 </Link>
                 .
               </p>
@@ -417,8 +437,8 @@ export default function Page() {
               <p className="text-lg font-semibold italic text-g700">
                 Herken je er twee of meer? Dan valt er veel te winnen.
               </p>
-              <Button href="/contact" variant="primary" className="group">
-                Plan een gratis groeigesprek
+              <Button href="/groei-analyse" variant="primary" className="group">
+                Vraag je gratis groei-analyse aan
               </Button>
             </div>
           </Reveal>
@@ -444,7 +464,7 @@ export default function Page() {
             />
             <Reveal delay={0.12}>
               <p className="mt-6 text-lg leading-relaxed text-g300">
-                Op de volgorde van Google heb je geen knop. Op deze vier dingen wel - en in de praktijk
+                Op de volgorde van Google heb je geen knop. Op deze vier dingen wel, en in de praktijk
                 is dit waar lokale posities vandaan komen.
               </p>
             </Reveal>
@@ -480,7 +500,41 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom ═══════════ */}
+      {/* ═══════════ UITBESTEDEN · SEO-CHECK (SEO ronde 2) ═══════════
+          Twee intenties die al vertoningen geven maar geen eigen kop hadden:
+          "seo uitbesteden den haag" en "seo check / seo advies den haag".
+          Twee korte stukken, dus samen in één band (geen twee halflege secties). */}
+      <section className="relative bg-s1 py-20 md:py-24">
+        <Container className="grid gap-y-14 lg:grid-cols-2 lg:gap-x-0">
+          <Reveal className="lg:pr-14">
+            <h2 className="font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-paper sm:text-[2.1rem]">
+              {uitbesteden.h2}
+            </h2>
+            {uitbesteden.alineas.map((a) => (
+              <p key={a} className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-g300">
+                {a}
+              </p>
+            ))}
+          </Reveal>
+          <Reveal delay={0.08} className="border-t border-[var(--color-line-strong)] pt-14 lg:border-l lg:border-t-0 lg:pl-14 lg:pt-0">
+            <h2 className="font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-paper sm:text-[2.1rem]">
+              {seoCheck.h2}
+            </h2>
+            {seoCheck.alineas.map((a) => (
+              <p key={a} className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-g300">
+                {a}
+              </p>
+            ))}
+            <div className="mt-8">
+              <Button href="/groei-analyse" variant="primary" className="group">
+                {AANBOD_GROEI_ANALYSE.knop}
+              </Button>
+            </div>
+          </Reveal>
+        </Container>
+      </section>
+
+      {/* ═══════════ BEWIJS · Eykelenboom ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container className="grid gap-10 lg:grid-cols-[1fr_0.95fr] lg:items-center lg:gap-16">
           {/* min-w-0: een grid-item krijgt standaard min-width:auto en
@@ -516,7 +570,7 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.24}>
               <p className="mt-5 max-w-xl text-sm leading-relaxed text-g600">
-                Dit resultaat komt uit het complete traject - branding, website én lokale SEO samen.
+                Dit resultaat komt uit het complete traject: branding, website én lokale SEO samen.
                 Het is niet toe te schrijven aan SEO alleen, en we doen ook niet alsof.
               </p>
             </Reveal>
@@ -576,7 +630,7 @@ export default function Page() {
             <Reveal delay={0.12}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
                 Veel Haagse bedrijven werken niet alleen binnen de gemeentegrens. Rijswijk, Voorburg,
-                Leidschendam, Wassenaar en Delft horen er in de praktijk gewoon bij - en die gebieden
+                Leidschendam, Wassenaar en Delft horen er in de praktijk gewoon bij, en die gebieden
                 nemen we mee in je vindbaarheid als je er ook echt komt.
               </p>
             </Reveal>
@@ -595,11 +649,11 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.24}>
               <p className="mt-6 text-sm leading-relaxed text-g500">
-                Ook buiten de regio actief?{" "}
+                Ook buiten de regio actief? Onze{" "}
                 <Link href="/diensten/lokale-seo" className="font-semibold text-blue-text hover:underline">
-                  Bekijk lokale SEO voor andere steden
-                </Link>
-                .
+                  lokale SEO buiten Den Haag
+                </Link>{" "}
+                werkt op dezelfde manier.
               </p>
             </Reveal>
           </div>
@@ -610,7 +664,7 @@ export default function Page() {
                 Wijken waar we voor gewerkt hebben of werken
               </p>
               <div className="mt-5 flex flex-wrap gap-1.5">
-                {dh.wijken.map((w) => (
+                {haagseWijken.map((w) => (
                   <span
                     key={w}
                     className="chamf-sm border border-white/10 px-2.5 py-1 text-[0.75rem] text-g300"
@@ -620,7 +674,7 @@ export default function Page() {
                 ))}
               </div>
               <p className="mt-6 border-t border-[var(--color-line)] pt-5 text-sm leading-relaxed text-g500">
-                Sta je hier niet tussen? Dat zegt niets - we werken in de hele stad. Deze lijst laat
+                Sta je hier niet tussen? Dat zegt niets: we werken in de hele stad. Deze lijst laat
                 vooral zien hoe fijnmazig lokale vindbaarheid in Den Haag werkt.
               </p>
             </div>
@@ -647,10 +701,11 @@ export default function Page() {
             />
             <Reveal delay={0.14}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
-                De lokale basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je
-                daarna doorlopend aan je vindbaarheid werken, dan doen we dat met een maandelijks
-                bedrag dat past bij je markt en je ambitie. Bouwen we ook je website? Dan begint dat{" "}
-                <span className="font-semibold text-ink">vanaf &euro;1.500</span>.
+                De lokale basis zit standaard bij elke website die we bouwen, zonder meerprijs. Een
+                website begint{" "}
+                <span className="font-semibold text-ink">vanaf &euro;1.500</span>. Wil je daarna
+                doorlopend aan je vindbaarheid werken, dan doen we dat vanaf{" "}
+                <span className="font-semibold text-ink">&euro;499 per maand</span>, afgestemd op je markt en je ambitie.
               </p>
             </Reveal>
             <Reveal delay={0.2}>
@@ -660,13 +715,6 @@ export default function Page() {
                   className="group inline-flex items-center justify-center gap-2.5 chamf-sm bg-blue px-6 py-3.5 text-sm font-semibold text-white shadow-[0_18px_48px_-16px_rgba(1,48,253,0.85)] transition-colors duration-150 hover:bg-blue-press"
                 >
                   Bereken je indicatie
-                  <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-                </Link>
-                <Link
-                  href="/website-laten-maken-den-haag"
-                  className="group inline-flex items-center justify-center gap-2 chamf-sm border border-ink/15 px-6 py-3.5 text-sm font-semibold text-g800 transition-colors duration-150 hover:border-blue hover:text-blue"
-                >
-                  Website laten maken in Den Haag
                   <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                 </Link>
               </div>

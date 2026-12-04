@@ -15,7 +15,7 @@ import { GidsenOverOnderwerp } from "@/components/kennisbank/GidsenOverOnderwerp
 export const metadata = buildPageMetadata({
   title: "Website kosten berekenen in 1 minuut",
   description:
-    "Bereken in 1 minuut wat jouw website kost. Stel je website samen en zie direct een eerlijke prijsindicatie vanaf €1.500 - vrijblijvend, zonder verplichtingen.",
+    "Bereken in 1 minuut wat jouw website kost. Stel je website samen en zie direct een eerlijke prijsindicatie vanaf €1.500, vrijblijvend, zonder verplichtingen.",
   path: "/website-kosten-calculator",
 });
 
@@ -54,15 +54,15 @@ function calculatorSchema() {
 const uitleg = [
   {
     title: "Gebaseerd op echte projecten",
-    body: "De bandbreedtes komen uit onze eigen projectprijzen sinds 2021 - geen marketinggetallen, maar wat websites bij ons werkelijk kosten.",
+    body: "De bandbreedtes komen uit onze eigen projectprijzen, geen marketinggetallen, maar wat websites bij ons werkelijk kosten.",
   },
   {
     title: "Transparant over wat meetelt",
-    body: "Het type website, een paar extra functies en of er nog beeld nodig is bepalen de prijs. Je ziet live wat elke keuze doet - zo weet je precies waar het bedrag vandaan komt.",
+    body: "Het type website, een paar extra functies en of er nog beeld nodig is bepalen de prijs. Je ziet live wat elke keuze doet, zo weet je precies waar het bedrag vandaan komt.",
   },
   {
     title: "Vrijblijvend, geen kleine lettertjes",
-    body: "De indicatie verplicht je tot niets. De exacte prijs bepalen we samen in een gratis groeigesprek van 30 minuten - zonder salespitch.",
+    body: "De indicatie verplicht je tot niets. De exacte prijs bepalen we samen in een gratis groeigesprek van 30 minuten, zonder salespitch.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function Page() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(calculatorSchema()) }} />
 
-      {/* ═══════════ HERO — compact, straight into the tool ═══════════ */}
+      {/* ═══════════ HERO: compact, straight into the tool ═══════════ */}
       <section className="relative overflow-hidden bg-s0 pt-10 pb-12 md:pb-14">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-30" />
         <div className="animate-glow pointer-events-none absolute -top-40 right-[-12%] h-[520px] w-[520px] rounded-full bg-blue/20 blur-[150px]" />
@@ -88,7 +88,7 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-g200">
-                Stel hieronder je website samen en zie direct een eerlijke prijsindicatie - live, terwijl
+                Stel hieronder je website samen en zie direct een eerlijke prijsindicatie, live, terwijl
                 je klikt. Vanaf €1.500, inclusief strategie en een lokale SEO-basis. Vrijblijvend en
                 zonder kleine lettertjes.
               </p>
@@ -151,7 +151,7 @@ export default function Page() {
                   Liever eerst lezen waar de prijs vandaan komt?
                 </p>
                 <p className="mt-1.5 max-w-xl text-base leading-relaxed text-g600">
-                  In onze kostengids leggen we eerlijk uit wat een website laten maken kost - per type,
+                  In onze kostengids leggen we eerlijk uit wat een website laten maken kost, per type,
                   met alle keuzes die de prijs bepalen.
                 </p>
               </div>
@@ -170,7 +170,7 @@ export default function Page() {
       <GidsenOverOnderwerp tags={["Kosten"]} />
       <CtaBlock
         h2="Liever direct een exacte prijs?"
-        body="Plan een gratis, vrijblijvend groeigesprek van 30 minuten. Je krijgt een eerlijke prijs die past bij jouw situatie - zonder salespitch."
+        body="Vraag een gratis groei-analyse aan: we bekijken je website en je Google-profiel en lopen in een half uur met je door wat er beter kan. Liever meteen over de prijs praten? Plan dan een groeigesprek."
       />
     </main>
   );

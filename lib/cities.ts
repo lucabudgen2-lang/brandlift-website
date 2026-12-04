@@ -98,7 +98,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Rotterdam - meer aanvragen",
     metaDescription:
-      "Website laten maken in Rotterdam? Strategische sites met lokale SEO en conversie voor Rotterdamse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Rotterdam? Strategische sites met lokale SEO en conversie voor Rotterdamse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Rotterdam · Rijnmond",
     h1: "Website laten maken in Rotterdam",
     intro:
@@ -107,7 +107,7 @@ export const cities: Record<string, CityData> = {
       "Vanuit Den Haag, 25 minuten van de Coolsingel",
       "Lokale SEO inbegrepen",
       "Reactie binnen 1 werkdag",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "aanpak", "bewijs", "werkgebied", "meerwerk", "kosten", "lokaal"],
     waarom: {
@@ -223,7 +223,7 @@ export const cities: Record<string, CityData> = {
     faqs: [
       {
         q: "Rotterdam zit vol bureaus. Waarom een bureau uit Den Haag?",
-        a: "Omdat je geen bureau om de hoek nodig hebt, maar een dat je markt begrijpt. We zitten 25 minuten van de Coolsingel, werken al sinds 2021 in Rijnmond en komen langs wanneer dat zin heeft. De rest gaat online, wat sneller werkt dan een agenda vol reistijd.",
+        a: "Omdat je geen bureau om de hoek nodig hebt, maar een dat je markt begrijpt. We zitten 25 minuten van de Coolsingel en komen langs wanneer dat zin heeft. De rest gaat online, wat sneller werkt dan een agenda vol reistijd.",
       },
       {
         q: "In mijn vak zijn er in Rotterdam tientallen concurrenten. Helpt een site dan echt?",
@@ -249,7 +249,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om in Rotterdam op de lijst te komen?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken naar je vindbaarheid in Rijnmond en zeggen eerlijk wat er te winnen valt.",
+      body: "Vraag een gratis groei-analyse aan. We kijken naar je vindbaarheid in Rijnmond en zeggen eerlijk wat er te winnen valt.",
     },
   },
 
@@ -260,7 +260,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Eindhoven - meer aanvragen",
     metaDescription:
-      "Website laten maken in Eindhoven? Strategische sites met lokale SEO en conversie voor Eindhovense bedrijven in de Brainport-regio. Vanaf 1.500 euro.",
+      "Website laten maken in Eindhoven? Strategische sites met lokale SEO en conversie voor Eindhovense bedrijven in de Brainport-regio. Vanaf €1.500.",
     heroEyebrow: "Eindhoven · Brainport",
     h1: "Website laten maken in Eindhoven",
     intro:
@@ -269,7 +269,7 @@ export const cities: Record<string, CityData> = {
       "Actief in de Brainport-regio",
       "Ook in het Engels",
       "Lokale SEO inbegrepen",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "bewijs", "aanpak", "lokaal", "meerwerk", "werkgebied", "kosten"],
     waarom: {
@@ -381,17 +381,17 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het en waar hangt dat vanaf?",
-        a: "Een website begint bij 1.500 euro. Wat jij betaalt hangt vooral af van het aantal diensten en gebieden dat je wilt afdekken en of er een Engelse versie bij komt. Je krijgt een vaste prijs voordat we starten.",
+        a: "Een website begint bij €1.500. Wat jij betaalt hangt vooral af van het aantal diensten en gebieden dat je wilt afdekken en of er een Engelse versie bij komt. Je krijgt een vaste prijs voordat we starten.",
         link: costGuideLink,
       },
       {
         q: "Kunnen jullie ook onze bestaande site verbeteren?",
-        a: "Soms. Staat de basis technisch redelijk, dan bouwen we daarin verder. Is hij zo verouderd dat elke euro die je erin stopt verloren gaat, dan zeggen we dat eerlijk en beginnen we liever opnieuw.",
+        a: "Soms. Staat de basis technisch redelijk, dan verbeteren we de techniek los. Is hij zo verouderd dat elke euro die je erin stopt verloren gaat, dan zeggen we dat eerlijk en beginnen we liever opnieuw.",
       },
     ],
     finalCta: {
       h2: "Klaar om mee te groeien met Eindhoven?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken hoe je nu gevonden wordt en wat er in deze regio te halen valt.",
+      body: "Vraag een gratis groei-analyse aan. We kijken hoe je nu gevonden wordt en wat er in deze regio te halen valt.",
     },
   },
 
@@ -402,7 +402,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Utrecht - meer aanvragen",
     metaDescription:
-      "Website laten maken in Utrecht? Strategische sites met lokale SEO en conversie voor Utrechtse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Utrecht? Strategische sites met lokale SEO en conversie voor Utrechtse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Utrecht · Midden-Nederland",
     h1: "Website laten maken in Utrecht",
     intro:
@@ -411,7 +411,7 @@ export const cities: Record<string, CityData> = {
       "Actief in Midden-Nederland",
       "Lokale SEO inbegrepen",
       "Reactie binnen 1 werkdag",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "aanpak", "lokaal", "bewijs", "werkgebied", "meerwerk", "kosten"],
     waarom: {
@@ -534,7 +534,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het?",
-        a: "Vanaf 1.500 euro voor een eenvoudige site. Wil je per wijk of per type klus aparte pagina's, dan loopt dat op omdat er meer geschreven en gebouwd moet worden. Je krijgt vooraf een vaste prijs.",
+        a: "Vanaf €1.500 voor een eenvoudige site. Wil je per wijk of per type klus aparte pagina's, dan loopt dat op omdat er meer geschreven en gebouwd moet worden. Je krijgt vooraf een vaste prijs.",
         link: costGuideLink,
       },
       {
@@ -544,7 +544,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om in Utrecht op te vallen?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken wie er nu boven je staat en wat daaraan te doen is.",
+      body: "Vraag een gratis groei-analyse aan. We kijken wie er nu boven je staat en wat daaraan te doen is.",
     },
   },
 
@@ -555,7 +555,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Amsterdam - meer aanvragen",
     metaDescription:
-      "Website laten maken in Amsterdam? Strategische sites met lokale SEO en conversie voor Amsterdamse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Amsterdam? Strategische sites met lokale SEO en conversie voor Amsterdamse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Amsterdam · Noord-Holland",
     h1: "Website laten maken in Amsterdam",
     intro:
@@ -564,7 +564,7 @@ export const cities: Record<string, CityData> = {
       "Actief in de hoofdstad",
       "Ook in het Engels",
       "Lokale SEO inbegrepen",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "lokaal", "aanpak", "bewijs", "meerwerk", "kosten", "werkgebied"],
     waarom: {
@@ -676,7 +676,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het, en rekenen jullie meer voor Amsterdam?",
-        a: "Nee. Een website begint bij 1.500 euro, ongeacht waar je zit. Wat de prijs bepaalt is de omvang: aantal diensten, aantal gebieden en of er een tweede taal bij komt.",
+        a: "Nee. Een website begint bij €1.500, ongeacht waar je zit. Wat de prijs bepaalt is de omvang: aantal diensten, aantal gebieden en of er een tweede taal bij komt.",
         link: costGuideLink,
       },
       {
@@ -686,7 +686,7 @@ export const cities: Record<string, CityData> = {
     ],
     finalCta: {
       h2: "Klaar om in Amsterdam vertrouwd over te komen?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken waar je nu staat tegenover je concurrenten en wat er te winnen valt.",
+      body: "Vraag een gratis groei-analyse aan. We kijken waar je nu staat tegenover je concurrenten en wat er te winnen valt.",
     },
   },
 
@@ -697,7 +697,7 @@ export const cities: Record<string, CityData> = {
     updated: "2026-07-31",
     metaTitle: "Website laten maken Delft - meer aanvragen",
     metaDescription:
-      "Website laten maken in Delft? Strategische sites met lokale SEO en conversie voor Delftse bedrijven die meer aanvragen willen. Vanaf 1.500 euro.",
+      "Website laten maken in Delft? Strategische sites met lokale SEO en conversie voor Delftse bedrijven die meer aanvragen willen. Vanaf €1.500.",
     heroEyebrow: "Delft · om de hoek",
     h1: "Website laten maken in Delft",
     intro:
@@ -706,7 +706,7 @@ export const cities: Record<string, CityData> = {
       "10 minuten van de binnenstad",
       "Lokale SEO inbegrepen",
       "Reactie binnen 1 werkdag",
-      "Vanaf 1.500 euro",
+      "Vanaf €1.500",
     ],
     sectionOrder: ["waarom", "aanpak", "werkgebied", "bewijs", "lokaal", "meerwerk", "kosten"],
     waarom: {
@@ -832,13 +832,13 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Wat kost het?",
-        a: "Vanaf 1.500 euro. Voor veel Delftse bedrijven is een compacte site met een sterke lokale basis genoeg, wat de investering beperkt houdt. Je krijgt vooraf een vaste prijs.",
+        a: "Vanaf €1.500. Voor veel Delftse bedrijven is een compacte site met een sterke lokale basis genoeg, wat de investering beperkt houdt. Je krijgt vooraf een vaste prijs.",
         link: costGuideLink,
       },
     ],
     finalCta: {
       h2: "Klaar om in Delft op de lijst te staan?",
-      body: "Plan een gratis groeigesprek van 30 minuten. We kijken wie er nu bovenaan staat en wat er nodig is om daar te komen.",
+      body: "Vraag een gratis groei-analyse aan. We kijken wie er nu bovenaan staat en wat er nodig is om daar te komen.",
     },
   },
 };

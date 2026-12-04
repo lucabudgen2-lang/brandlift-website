@@ -7,9 +7,11 @@ import { useEffect, useState } from "react";
 import { megaNav, isMega, megaSpotlight } from "@/lib/nav";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { cta } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 /* ============================================================
-   DE CONSOLE — Brandlift's zwevende commandobalk.
+   DE CONSOLE: Brandlift's zwevende commandobalk.
    Een chamfered console van drie cellen met keylines ertussen:
    [ logo-plaat ][ navigatie ][ CTA ]. De logo-cel is een massieve
    blauwe plaat met het witte schild - de "power cell" van de balk.
@@ -166,13 +168,13 @@ export function MegaNav() {
                     de contactpagina, op de homepage en in de CTA van elke
                     stadspagina - hier is bellen met één tik genoeg. */}
                 <PhoneIconLink className="flex h-9 w-9 shrink-0 items-center justify-center text-g100 transition-colors hover:text-blue-text" />
+                {/* Hoofdaanbod, korte versie (seo-ronde-2 REDIRECTS-EN-NAV §2.4) */}
                 <Button
-                  href="/contact"
+                  href={cta.short.href}
                   variant="primary"
                   className="group whitespace-nowrap !px-4 !py-2.5 text-[0.82rem] xl:!px-5"
                 >
-                  <span className="hidden xl:inline">Plan een gratis groeigesprek</span>
-                  <span className="xl:hidden">Gratis groeigesprek</span>
+                  {cta.short.label}
                 </Button>
               </div>
 
@@ -180,7 +182,7 @@ export function MegaNav() {
                   te openen - dit is een site voor bedrijven die gebeld worden. */}
               <PhoneIconLink className="ml-auto flex h-10 w-10 items-center justify-center self-center text-paper transition-colors hover:text-blue-text lg:hidden" />
 
-              {/* mobile toggle — zoals de oorspronkelijke balk */}
+              {/* mobile toggle: zoals de oorspronkelijke balk */}
               <button
                 className="flex h-10 w-10 items-center justify-center self-center text-paper lg:hidden"
                 onClick={() => setMobileOpen((v) => !v)}
@@ -249,6 +251,38 @@ export function MegaNav() {
                         <span className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
                       </Link>
                     </div>
+                    {activeItem.groups ? (
+                      /* Diensten in vier groepen: dezelfde links als hieronder,
+                         met alleen een groepskop erboven. De kolom Groei is
+                         breder, zodat "Conversie-optimalisatie" heel blijft. */
+                      <div className="grid grid-cols-[1fr_1.05fr_0.8fr_1.15fr] gap-x-5">
+                        {activeItem.groups.map((g) => (
+                          <div key={g.heading}>
+                            <p className="mb-2 border-b border-[var(--color-line)] pb-2 text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-g500">
+                              {g.heading}
+                            </p>
+                            <div className="flex flex-col gap-0.5">
+                              {g.links.map((p) => (
+                                <Link
+                                  key={p.href}
+                                  href={p.href}
+                                  onClick={() => setActive(null)}
+                                  className="group -mx-2 block rounded-lg px-2 py-2 transition-colors hover:bg-white/[0.03]"
+                                  data-no-modal
+                                >
+                                  <span className="block text-[0.9rem] font-semibold leading-snug text-g100 transition-colors group-hover:text-blue-text">
+                                    {heel(p.label)}
+                                  </span>
+                                  {p.desc && (
+                                    <span className="mt-0.5 block text-[0.78rem] leading-snug text-g600">{p.desc}</span>
+                                  )}
+                                </Link>
+                              ))}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    ) : (
                     <div className="grid grid-cols-2 gap-x-6 gap-y-2">
                       {activeItem.pages.map((p) => (
                         <Link
@@ -257,7 +291,7 @@ export function MegaNav() {
                           onClick={() => setActive(null)}
                           className="group -mx-3 block rounded-lg px-3 py-3 transition-colors hover:bg-white/[0.03]"
                           /* data-no-modal: het "Contact"-item onder "Over" heeft
-                             als beschrijving "Plan een gratis groeigesprek",
+                             als beschrijving "Plan een groeigesprek van 30 minuten",
                              wat de globale modal-interceptor matcht op tekst.
                              Dit item moet naar de echte contactpagina gaan,
                              niet de pop-up openen. */
@@ -275,6 +309,7 @@ export function MegaNav() {
                         </Link>
                       ))}
                     </div>
+                    )}
                   </div>
                   </div>
                 </div>
@@ -284,7 +319,7 @@ export function MegaNav() {
         </Container>
       </header>
 
-      {/* mobile full-screen menu — buiten <header> (backdrop-filter zou hem
+      {/* mobile full-screen menu: buiten <header> (backdrop-filter zou hem
           anders tot containing block maken en laten inklappen) */}
       {mobileOpen && (
         <div className="fixed inset-x-0 top-24 bottom-0 z-40 overflow-y-auto border-t border-[var(--color-line)] bg-s0 md:top-32 lg:hidden">
@@ -308,7 +343,25 @@ export function MegaNav() {
                       </button>
                       {mobileExpanded === item.key && (
                         <div className="pb-3">
-                          {item.pages.map((l) => (
+                          {item.groups
+                            ? item.groups.map((g) => (
+                                <div key={g.heading} className="pb-1">
+                                  <p className="px-3 pb-1 pt-3 text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-g500">
+                                    {g.heading}
+                                  </p>
+                                  {g.links.map((l) => (
+                                    <Link
+                                      key={l.href}
+                                      href={l.href}
+                                      onClick={() => setMobileOpen(false)}
+                                      className="block rounded-lg px-3 py-2.5 text-sm text-g300 hover:bg-white/[0.04] hover:text-paper"
+                                    >
+                                      {l.label}
+                                    </Link>
+                                  ))}
+                                </div>
+                              ))
+                            : item.pages.map((l) => (
                             <Link
                               key={l.href}
                               href={l.href}
@@ -341,13 +394,20 @@ export function MegaNav() {
               ))}
             </ul>
             <Button
-              href="/contact"
+              href={cta.primary.href}
               variant="primary"
               className="group mt-6 w-full"
               onClick={() => setMobileOpen(false)}
             >
-              Plan een gratis groeigesprek
+              {heel(cta.primary.label)}
             </Button>
+            <Link
+              href={cta.secondaryContact.href}
+              onClick={() => setMobileOpen(false)}
+              className="mt-4 block text-center text-sm font-semibold text-blue-text hover:underline"
+            >
+              {cta.secondaryContact.label}
+            </Link>
           </Container>
         </div>
       )}

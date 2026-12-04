@@ -15,7 +15,7 @@ const PHONE = "+31680227195";
 const ROUTES = [
   "/", "/diensten", "/diensten/website-laten-maken", "/diensten/lokale-seo",
   "/diensten/branding", "/diensten/conversie-optimalisatie", "/website-kosten-calculator",
-  "/website-laten-maken-den-haag", "/website-laten-maken-rotterdam",
+  "/website-laten-maken-rotterdam",
   "/website-laten-maken-eindhoven", "/website-laten-maken-utrecht",
   "/website-laten-maken-amsterdam", "/website-laten-maken-delft", "/seo-den-haag",
   "/cases", "/cases/hovenier-eykelenboom", "/cases/giorgi-and-the-gents",

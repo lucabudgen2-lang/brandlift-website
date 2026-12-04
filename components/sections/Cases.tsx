@@ -6,6 +6,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
 import { cases, casesHead } from "@/lib/site";
+import { heel } from "@/components/templates/delen/heel";
 
 /* BL-08 · CASES - three proof cards side by side, each framed as a browser
    window. Real screenshots where they exist (Eykelenboom); a duotone
@@ -141,7 +142,7 @@ export function Cases({
                         <span className="mb-1 block font-semibold text-[0.6rem] uppercase tracking-[0.08em] text-blue">
                           Richting
                         </span>
-                        {c.direction}
+                        {heel(c.direction)}
                       </p>
                     </div>
                     {"comingSoon" in c && c.comingSoon && (

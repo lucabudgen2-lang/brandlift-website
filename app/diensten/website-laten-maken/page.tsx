@@ -22,9 +22,9 @@ const PATH = "/diensten/website-laten-maken";
 const UPDATED = "2026-07-13";
 
 export const metadata = buildPageMetadata({
-  title: "Website laten maken - strategisch en vindbaar",
+  title: "Website laten maken: strategisch en vindbaar",
   description:
-    "Website laten maken die klanten oplevert. Strategie, ontwerp, lokale SEO en conversie in een. Vanaf 1.500 euro, live in 3 tot 4 weken.",
+    "Website laten maken die aanvragen oplevert: strategie, ontwerp, teksten en lokale SEO in één hand. Vanaf €1.500, meestal live binnen 3 tot 4 weken.",
   path: PATH,
 });
 
@@ -34,10 +34,10 @@ const crumbs = [
   { name: "Website laten maken", path: PATH },
 ];
 
-const heroChips = ["Sinds 2021", "Lokale SEO inbegrepen", "Vanaf €1.500", `${reviewScore} op Google`];
+const heroChips = ["Live in 3 tot 4 weken", "Lokale SEO inbegrepen", "Vanaf €1.500", `${reviewScore} op Google`];
 
 const inbegrepen = [
-  "Strategie en positionering - eerst het doel, dan het ontwerp",
+  "Strategie en positionering: eerst het doel, dan het ontwerp",
   "Webdesign dat past bij de kwaliteit van je werk",
   "Copy en een heldere paginastructuur",
   "Lokale SEO-basis vanaf de fundering",
@@ -92,31 +92,32 @@ function Check({ size = 14 }: { size?: number }) {
 /* ── waarom een standaard website tekortschiet ── */
 const problemen = [
   { icon: "chart", title: "Wel bezoek, geen aanvragen", body: "Verkeer zonder richting levert niets op. Zonder heldere boodschap, bewijs en een duidelijke route naar contact klikt de bezoeker weer weg." },
-  { icon: "search", title: "Onvindbaar in Google", body: "Zonder lokale SEO-structuur sta je niet waar je klant zoekt. De concurrent die net beter is opgebouwd, wint de klus - ook al lever jij beter werk." },
+  { icon: "search", title: "Onvindbaar in Google", body: "Zonder lokale SEO-structuur sta je niet waar je klant zoekt. De concurrent die net beter is opgebouwd, wint de klus, ook al lever jij beter werk." },
   { icon: "gem", title: "Mooi, maar niet overtuigend", body: "Een fraai ontwerp zonder strategie overtuigt niemand. Zonder positionering en vertrouwenssignalen blijft een website een dure digitale brochure." },
 ];
 
 /* ── de vier bouwstenen (link down naar de sub-pillars) ── */
 const bouwstenen = [
-  { icon: "target", title: "Strategie en positionering", body: "We beginnen bij de vraag waarom een klant voor jou kiest. Die positionering bepaalt de structuur, de boodschap en de route naar contact - nog voor er iets ontworpen wordt." },
+  { icon: "target", title: "Strategie en positionering", body: "We beginnen bij de vraag wat jou anders maakt dan je concurrent. Die positionering bepaalt de structuur, de boodschap en de route naar contact, nog voor er iets ontworpen wordt." },
   { icon: "gem", title: "Design en merk dat vertrouwen wekt", body: "We vertalen de kwaliteit van je werk naar een uitstraling die klopt: een merk, kleur en beeldtaal die passen bij je markt en gewenste positie.", link: { label: "Meer over branding", href: "/diensten/branding" } },
-  { icon: "search", title: "Lokale SEO vanaf de fundering", body: "Aparte dienst- en locatiepagina's, gestructureerde data, lokale vermeldingen en een geoptimaliseerd Google Bedrijfsprofiel - zodat de juiste klanten je vinden.", link: { label: "Meer over lokale SEO", href: "/diensten/lokale-seo" } },
+  { icon: "search", title: "Lokale SEO vanaf de fundering", body: "Aparte dienst- en locatiepagina's, gestructureerde data, lokale vermeldingen en een geoptimaliseerd Google Bedrijfsprofiel, zodat de juiste klanten je vinden.", link: { label: "Meer over lokale SEO", href: "/diensten/lokale-seo" } },
   { icon: "chart", title: "Conversie die bezoekers omzet", body: "Vertrouwen, duidelijkheid en een logische route naar contact. Zo worden bezoekers aanvragen, in plaats van cijfers die weer wegklikken.", link: { label: "Meer over conversie", href: "/diensten/conversie-optimalisatie" } },
 ];
 
 /* ── waarom Brandlift ── */
 const waaroms = [
   { icon: "partners", title: "Je praat direct met de bouwer", body: "Geen accountmanager, geen tussenlagen. Je werkt rechtstreeks met de mensen die je site ontwerpen en bouwen." },
-  { icon: "shield", title: "We werken door tot je tevreden bent", body: "Nog niet tevreden met het resultaat? Dan werken we door - zonder extra kosten - tot het wel klopt." },
-  { icon: "clock", title: "Meestal live binnen 3 - 4 weken", body: "Een strak proces met korte lijnen. In het groeigesprek koppelen we een concrete planning aan jouw project." },
-  { icon: "layers", title: "Alles in één hand", body: "Strategie, branding, copy, SEO en development komen bij ons samen - geen losse leveranciers die langs elkaar heen werken." },
+  { icon: "shield", title: "We werken door tot je tevreden bent", body: "Nog niet tevreden met het resultaat? Dan werken we door, zonder extra kosten, tot het wel klopt." },
+  { icon: "clock", title: "Meestal live binnen 3 tot 4 weken", body: "Een strak proces met korte lijnen. In het groeigesprek koppelen we een concrete planning aan jouw project." },
+  { icon: "layers", title: "Alles in één hand", body: "Strategie, branding, copy, SEO en development komen bij ons samen: geen losse leveranciers die langs elkaar heen werken." },
   { icon: "globe", title: "Aanpak uit de Amerikaanse markt", body: "We leerden het vak waar je online meteen opvalt of verdwijnt, en combineren dat met een achtergrond in fotografie, branding en development." },
   { icon: "chart", title: "Meetbaar gemaakt", body: "We bouwen niet op onderbuikgevoel. Je ziet wat werkt, zodat de site na livegang gericht verder kan groeien." },
 ];
 
-/* ── cluster-hub linkgroepen ── */
+/* ── cluster-hub linkgroepen ──
+   Den Haag staat er niet meer bij: de homepage is de Haagse pagina
+   (SEO ronde 2, besluit 1). De vijf andere steden blijven. */
 const steden = [
-  { label: "Den Haag", href: "/website-laten-maken-den-haag" },
   { label: "Rotterdam", href: "/website-laten-maken-rotterdam" },
   { label: "Eindhoven", href: "/website-laten-maken-eindhoven" },
   { label: "Utrecht", href: "/website-laten-maken-utrecht" },
@@ -137,7 +138,7 @@ const kennisLinks = [
 const faqs = [
   {
     q: "Wat kost een website laten maken?",
-    a: "Een website laten maken kost bij ons vanaf 1.500 euro, afhankelijk van het type en de mate van maatwerk. Volledig maatwerk begint vanaf 5.000 euro. In elke website zit een lokale SEO-basis, strategie en een sterk ontwerp; hosting en onderhoud lopen apart via een voordelig maandbedrag.",
+    a: "Een website laten maken kost bij ons vanaf €1.500, afhankelijk van het type en de mate van maatwerk. Volledig maatwerk begint vanaf €5.000. In elke website zit een lokale SEO-basis, strategie en een sterk ontwerp; hosting en onderhoud lopen apart via een voordelig maandbedrag.",
     link: { label: "Lees wat een website kost", href: "/kennisbank/wat-kost-een-website-laten-maken" },
   },
   {
@@ -155,7 +156,7 @@ const faqs = [
   },
   {
     q: "Van wie is de website als hij klaar is?",
-    a: "Van jou. Je bent eigenaar van je website, je domein en je content. Je zit nergens aan vast en kunt altijd verder - bij ons of ergens anders. We geloven in resultaat als reden om te blijven, niet in lock-in.",
+    a: "Van jou. Je bent eigenaar van je website, je domein en je content. Je zit nergens aan vast en kunt altijd verder, bij ons of ergens anders. We geloven in resultaat als reden om te blijven, niet in lock-in.",
   },
   {
     q: "Wat kost het onderhoud van een website?",
@@ -167,7 +168,7 @@ const faqs = [
   },
   {
     q: "Waarom zou ik niet gewoon voor een goedkope website kiezen?",
-    a: "Een goedkope template staat er snel, maar mist strategie, sterke teksten en vindbaarheid - en levert daardoor zelden aanvragen op. Een strategische website is geen kostenpost maar een investering die zich terugverdient. Voor Hovenier Eykelenboom betekende dat een groei van 2 naar 24 aanvragen per maand.",
+    a: "Een goedkope template staat er snel, maar mist strategie, sterke teksten en vindbaarheid, en levert daardoor zelden aanvragen op. Een strategische website is geen kostenpost maar een investering die zich terugverdient. Voor Hovenier Eykelenboom betekende dat een groei van 2 naar 24 aanvragen per maand.",
     link: { label: "Bekijk de case", href: "/cases/hovenier-eykelenboom" },
   },
 ];
@@ -217,7 +218,7 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.15}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-g200">
-                  Een website laten maken is meer dan een mooi ontwerp - het is een groeifundament. Wij
+                  Een website laten maken is meer dan een mooi ontwerp: het is een groeifundament. Wij
                   bouwen strategische websites met lokale SEO en conversie voor Nederlandse bedrijven die
                   online serieus willen groeien. Gevestigd in Den Haag, actief in heel Nederland.
                 </p>
@@ -234,8 +235,8 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <Button href="/contact" variant="primary" className="group">
-                    Plan een gratis groeigesprek
+                  <Button href="/groei-analyse" variant="primary" className="group">
+                    Vraag je gratis groei-analyse aan
                   </Button>
                   <Link href="/website-kosten-calculator" className="group inline-flex items-center gap-2 text-sm font-semibold text-blue-text hover:underline">
                     Bereken direct wat het kost
@@ -250,7 +251,7 @@ export default function Page() {
               </Reveal>
             </div>
 
-            {/* showcase — real work + proof stat */}
+            {/* showcase · real work + proof stat */}
             <Reveal delay={0.12}>
               <div className="relative">
                 <div className="animate-glow pointer-events-none absolute -inset-6 -z-10 rounded-full bg-blue/15 blur-[80px]" />
@@ -296,7 +297,7 @@ export default function Page() {
             <LineReveal
               as="h2"
               className="mt-5 text-3xl leading-[1.06] sm:text-4xl lg:text-[2.6rem]"
-              lines={[{ text: "Wat betekent een website" }, { text: "laten maken - en wat levert het op?", className: "text-g600" }]}
+              lines={[{ text: "Wat betekent een website" }, { text: "laten maken, en wat levert het op?", className: "text-g600" }]}
             />
             <Reveal delay={0.12}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
@@ -309,7 +310,11 @@ export default function Page() {
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
                 Het verschil zit niet in het ontwerp alleen, maar in de strategie, de vindbaarheid en de
-                conversie eronder. Precies daar bouwen wij op.
+                conversie eronder. Precies daar bouwen wij op, als{" "}
+                <Link href="/" className="font-semibold text-blue hover:underline">
+                  webdesignbureau in Den Haag
+                </Link>{" "}
+                dat voor bedrijven in heel Nederland werkt.
               </p>
             </Reveal>
           </div>
@@ -370,7 +375,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ WAT WE BOUWEN — de bouwstenen (link down) ═══════════ */}
+      {/* ═══════════ WAT WE BOUWEN · de bouwstenen (link down) ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="max-w-2xl">
@@ -385,7 +390,7 @@ export default function Page() {
             <Reveal delay={0.12}>
               <p className="mt-6 text-lg leading-relaxed text-g600">
                 Geen losse diensten, maar één groeifundament. Vier bouwstenen bepalen samen of je website
-                klanten oplevert - wij regelen ze alle vier, in de juiste volgorde.
+                klanten oplevert. Wij regelen ze alle vier, in de juiste volgorde.
               </p>
             </Reveal>
           </div>
@@ -447,7 +452,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ BEWIJS — Eykelenboom ═══════════ */}
+      {/* ═══════════ BEWIJS · Eykelenboom ═══════════ */}
       <section className="on-light relative py-20 md:py-28">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-14">
@@ -464,7 +469,7 @@ export default function Page() {
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-g600">
                   Voor Hovenier Eykelenboom in Den Haag bouwden we een complete website met een lokale
                   SEO-structuur per dienst en werkgebied. Vakwerk dat eerst nauwelijks werd gevonden,
-                  levert nu structureel aanvragen op - het verschil tussen een site die er staat en een
+                  levert nu structureel aanvragen op: het verschil tussen een site die er staat en een
                   site die klanten oplevert.
                 </p>
               </Reveal>
@@ -561,7 +566,7 @@ export default function Page() {
                 We werken door totdat je tevreden bent.
               </p>
               <p className="relative mt-3 text-base leading-relaxed text-white/85">
-                Nog niet tevreden met het resultaat? Dan werken we door - zonder extra kosten - tot het
+                Nog niet tevreden met het resultaat? Dan werken we door, zonder extra kosten, tot het
                 wel klopt. Zo loop je nooit het risico te betalen voor iets waar je niet achter staat.
               </p>
             </div>
@@ -569,7 +574,7 @@ export default function Page() {
         </Container>
       </section>
 
-      {/* ═══════════ CLUSTER HUB — steden · voor wie · kennisbank ═══════════ */}
+      {/* ═══════════ CLUSTER HUB · steden · voor wie · kennisbank ═══════════ */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
         <Container className="relative">
@@ -584,7 +589,7 @@ export default function Page() {
             />
             <Reveal delay={0.12}>
               <p className="mt-6 text-lg leading-relaxed text-g300">
-                We zitten in Den Haag en bouwen voor bedrijven door heel Nederland - met een lokale
+                We zitten in Den Haag en bouwen voor bedrijven door heel Nederland, met een lokale
                 SEO-structuur die je in je eigen stad en regio vindbaar maakt.
               </p>
             </Reveal>

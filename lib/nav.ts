@@ -13,6 +13,9 @@ export type MegaItem = {
   href: string; // the section's own index page
   overview: string; // label for the "view all" link
   pages: SubLink[]; // ONLY the pages that fall under this section
+  /* Optioneel: dezelfde pagina's in groepen met een kop (megamenu Diensten,
+     seo-ronde-2 REDIRECTS-EN-NAV §2.1). `pages` is dan de platte lijst. */
+  groups?: MegaColumn[];
 };
 
 export type NavItem =
@@ -32,28 +35,71 @@ export const megaSpotlight = {
   tagline: "Geen leverancier, maar een partner.",
 };
 
+/* Megamenu Diensten in vier groepen, gelijk aan de vier takken van de
+   boom (seo-ronde-2 ARCHITECTUUR besluit 3 en 6, REDIRECTS-EN-NAV §2.1).
+   Een item staat er alleen als de pagina gebouwd wordt: merkstrategie en
+   positionering ontbreekt (voorwaardelijk, feitenvraag F4). */
+const dienstenGroepen: MegaColumn[] = [
+  {
+    heading: "Website",
+    links: [
+      { label: "Website laten maken", href: "/diensten/website-laten-maken", desc: "Strategische websites die aanvragen opleveren" },
+      { label: "Website vernieuwen", href: "/diensten/website-vernieuwen", desc: "Opnieuw bouwen met behoud van je Google-plek" },
+      { label: "Landingspagina", href: "/diensten/landingspagina-laten-maken", desc: "Eén pagina voor één dienst of campagne" },
+      { label: "Websiteteksten", href: "/diensten/websiteteksten", desc: "Teksten die uitleggen waarom jij" },
+      { label: "Onderhoud en hosting", href: "/diensten/website-onderhoud", desc: "Snel, veilig en up-to-date" },
+    ],
+  },
+  {
+    heading: "Vindbaarheid",
+    links: [
+      { label: "Lokale SEO", href: "/diensten/lokale-seo", desc: "Beter gevonden worden in je regio" },
+      { label: "SEO Den Haag", href: "/seo-den-haag", desc: "Gevonden worden in Den Haag" },
+      { label: "Google Bedrijfsprofiel", href: "/diensten/google-bedrijfsprofiel-optimaliseren", desc: "Zichtbaar in het kaartblok" },
+      { label: "Technische SEO", href: "/diensten/technische-seo", desc: "Snelheid, schema en indexatie" },
+      { label: "SEO uitbesteden", href: "/diensten/seo-uitbesteden", desc: "Doorlopend werk per maand" },
+    ],
+  },
+  {
+    heading: "Merk",
+    links: [
+      { label: "Branding", href: "/diensten/branding", desc: "Een uitstraling die vertrouwen wekt" },
+      { label: "Logo laten maken", href: "/diensten/logo-laten-maken", desc: "Een logo dat je vak uitdraagt" },
+      { label: "Huisstijl en merkgids", href: "/diensten/huisstijl-laten-maken", desc: "Kleuren, letters en beeldtaal vastgelegd" },
+    ],
+  },
+  {
+    heading: "Groei",
+    links: [
+      { label: "Conversie-optimalisatie", href: "/diensten/conversie-optimalisatie", desc: "Meer halen uit je bezoekers" },
+      { label: "Gratis groei-analyse", href: "/groei-analyse", desc: "Zie waar je aanvragen laat liggen" },
+      { label: "Website kosten berekenen", href: "/website-kosten-calculator", desc: "Bereken direct een prijsindicatie" },
+    ],
+  },
+];
+
 export const megaNav: NavItem[] = [
   {
     label: "Diensten",
     key: "diensten",
     href: "/diensten",
     overview: "Alle diensten",
-    pages: [
-      { label: "Website laten maken", href: "/diensten/website-laten-maken", desc: "Strategische websites die aanvragen opleveren" },
-      { label: "Lokale SEO", href: "/diensten/lokale-seo", desc: "Beter gevonden worden in je regio" },
-      { label: "Branding", href: "/diensten/branding", desc: "Een uitstraling die vertrouwen wekt" },
-      { label: "Conversie-optimalisatie", href: "/diensten/conversie-optimalisatie", desc: "Meer halen uit je bezoekers" },
-      { label: "Website kosten berekenen", href: "/website-kosten-calculator", desc: "Bereken direct een prijsindicatie" },
-    ],
+    pages: dienstenGroepen.flatMap((g) => g.links),
+    groups: dienstenGroepen,
   },
   {
+    /* REDIRECTS-EN-NAV §2.2, zonder aannemers en bouwbedrijven (die pagina
+       wordt in deze ronde niet gebouwd). */
     label: "Voor wie",
     key: "voor-wie",
     href: "/voor-wie",
     overview: "Bekijk voor wie",
     pages: [
-      { label: "Vakbedrijven & servicebedrijven", href: "/voor-wie/vakbedrijven", desc: "Hoveniers, schilders, aannemers, installateurs" },
-      { label: "Premium & visuele bedrijven", href: "/voor-wie/premium", desc: "Vastgoed, maritiem & jacht, interieurdesign, klinieken" },
+      { label: "Vakbedrijven en servicebedrijven", href: "/voor-wie/vakbedrijven", desc: "Hoveniers, schilders, aannemers, installateurs" },
+      { label: "Hoveniers", href: "/voor-wie/hoveniers", desc: "Website en vindbaarheid voor hoveniers" },
+      { label: "Schilders", href: "/voor-wie/schilders", desc: "Binnen- en buitenschilderwerk" },
+      { label: "Gevel en restauratie", href: "/voor-wie/gevel-en-restauratie", desc: "Specialistisch werk helder uitgelegd" },
+      { label: "Premium en visuele bedrijven", href: "/voor-wie/premium", desc: "Vastgoed, maritiem en jacht, interieurdesign, klinieken" },
       { label: "Overige bedrijven", href: "/voor-wie#overig", desc: "Webshops, horeca, retail, praktijken, B2B" },
     ],
   },
@@ -88,7 +134,7 @@ export const megaNav: NavItem[] = [
     pages: [
       { label: "Over Brandlift", href: "/over-brandlift", desc: "Founder-led, vanuit Den Haag" },
       { label: "Werkwijze", href: "/werkwijze", desc: "Hoe we van start tot livegang werken" },
-      { label: "Contact", href: "/contact", desc: "Plan een gratis groeigesprek" },
+      { label: "Contact", href: "/contact", desc: "Plan een groeigesprek van 30 minuten" },
     ],
   },
 ];
@@ -96,19 +142,18 @@ export const megaNav: NavItem[] = [
 /* ── Footer sitemap ── */
 export const footerNav: MegaColumn[] = [
   {
+    /* Dezelfde diensten als het megamenu (REDIRECTS-EN-NAV §2.3), zonder
+       de korte omschrijving. */
     heading: "Diensten",
-    links: [
-      { label: "Website laten maken", href: "/diensten/website-laten-maken" },
-      { label: "Lokale SEO", href: "/diensten/lokale-seo" },
-      { label: "Branding", href: "/diensten/branding" },
-      { label: "Conversie-optimalisatie", href: "/diensten/conversie-optimalisatie" },
-      { label: "Website kosten berekenen", href: "/website-kosten-calculator" },
-    ],
+    links: dienstenGroepen
+      .flatMap((g) => g.links.map(({ label, href }) => ({ label, href })))
+      .filter((l) => l.href !== "/seo-den-haag"), // staat al onder Steden
   },
   {
+    /* De regel voor Den Haag is weg: de stadspagina verwijst met een 301
+       naar de homepage (ARCHITECTUUR besluit 1). Geen nieuwe steden erbij. */
     heading: "Steden",
     links: [
-      { label: "Website laten maken Den Haag", href: "/website-laten-maken-den-haag" },
       { label: "Website laten maken Rotterdam", href: "/website-laten-maken-rotterdam" },
       { label: "Website laten maken Eindhoven", href: "/website-laten-maken-eindhoven" },
       { label: "Website laten maken Utrecht", href: "/website-laten-maken-utrecht" },
@@ -124,6 +169,9 @@ export const footerNav: MegaColumn[] = [
       { label: "Voorbeelden", href: "/voorbeelden" },
       { label: "Voor wie", href: "/voor-wie" },
       { label: "Vakbedrijven", href: "/voor-wie/vakbedrijven" },
+      { label: "Hoveniers", href: "/voor-wie/hoveniers" },
+      { label: "Schilders", href: "/voor-wie/schilders" },
+      { label: "Gevel en restauratie", href: "/voor-wie/gevel-en-restauratie" },
       { label: "Premium & visuele bedrijven", href: "/voor-wie/premium" },
     ],
   },
