@@ -24,9 +24,9 @@
    - GOOGLEADS support.google.com/google-ads/answer/2404197 (kwaliteitsscore:
                landingspagina-ervaring, "hoe relevant en nuttig uw
                landingspagina is")
-   Open: feitenvraag F2 (geen eigen bedrag), F4 (los te koop?), F5 (geen
-   openbare campagnepagina van een klant). Daarom geen bedrag en neutrale
-   antwoorden.
+   F2: geen bedrag voor een losse pagina, "in overleg" (Luca 4 dec: "mag
+   niet genoemd worden"). F4 (Luca 4 dec 2026): teksten niet los; logo, huisstijl, landingspagina, onderhoud en technische SEO wel los; SEO-abonnement NIET op een bestaande site; merkstrategie open.
+   Open: F5 (geen openbare campagnepagina van een klant).
    ============================================================ */
 
 import type { DienstData } from "./types";
@@ -164,15 +164,21 @@ export const landingspaginaLatenMaken: DienstData = {
     ],
   },
 
-  // bron: F2 en F4 open, dus geen eigen regel of bedrag voor een losse pagina; CALC TYPE_OPTIONS voor een hele site;
+  // bron: F2 (geen bedrag, in overleg) en F4 (los: ja), Luca 4 dec; CALC TYPE_OPTIONS voor een hele site;
   // CALC included; WERKWIJZE r118-119 (vooraf weten wat het kost)
   prijs: {
     eyebrow: "Kosten",
     kop: ["Wat kost", "een landingspagina?"],
     intro:
-      "Voor een landingspagina staat nog geen vaste vanaf-prijs online, want de omvang verschilt per campagne. Vraag ernaar in de gratis groei-analyse. Voor een hele website staan de prijzen op het blad.",
+      "Voor een landingspagina noemen we geen vaste prijs, want de omvang verschilt per campagne. Een losse pagina naast je huidige website kan ook. Voor een hele website staan de prijzen op het blad.",
     bladTitel: "Indicatie",
     regels: [
+      {
+        soort: "eigen",
+        label: "Losse landingspagina, naast je huidige site",
+        toelichting: "De omvang verschilt per campagne. We bespreken eerst wat je nodig hebt.",
+        bedrag: "in overleg",
+      },
       { soort: "calculator", type: "eenvoudig" },
       { soort: "calculator", type: "vakbedrijf" },
     ],
@@ -195,14 +201,14 @@ export const landingspaginaLatenMaken: DienstData = {
         a: "Een gewone pagina is een deel van je site en wijst de bezoeker door naar andere pagina's. Een landingspagina staat op zichzelf: één dienst of campagne, één boodschap en één actie die overal binnen handbereik is. Wie erop landt, vindt daar de belofte, het bewijs en een kort formulier, zonder eerst door je hele site te hoeven zoeken.",
       },
       {
-        // bron: F4 open, dus neutraal en naar de groei-analyse (bouwbrief regel 5); groei-analyse: bouwbrief regel 6
+        // bron: F4 (Luca 4 dec: "Landingspagina wel"); groei-analyse: bouwbrief regel 6
         q: "Kan een landingspagina bij mijn bestaande website?",
-        a: "Dat hangt af van hoe je huidige site gebouwd is en wat je met de pagina wilt bereiken. Of een landingspagina naast je bestaande site past, of dat een pagina binnen een nieuwe opbouw meer oplevert, bekijken we in de gratis groei-analyse. We kijken dan naar je website en je Google-profiel, zodat je weet wat in jouw situatie het meeste oplevert.",
+        a: "Ja. Een landingspagina maken we ook los, naast je huidige website, bijvoorbeeld voor een advertentiecampagne. Of een losse pagina of een nieuwe opbouw van je site meer oplevert, bekijken we in de gratis groei-analyse van je website en je Google-profiel.",
       },
       {
-        // bron: F2 open (geen eigen bedrag); CALC TYPE_OPTIONS eenvoudig (vanaf €1.500), included; WERKWIJZE r118-119
+        // bron: F2 (Luca 4 dec: geen bedrag, in overleg); CALC TYPE_OPTIONS eenvoudig (vanaf €1.500), included; WERKWIJZE r118-119
         q: "Wat kost een landingspagina laten maken?",
-        a: "Daar staat nog geen vaste vanaf-prijs voor online, want de omvang verschilt per campagne. Of een landingspagina in jouw situatie past en wat hij kost, vraag je in de gratis groei-analyse, waarin we je website en je Google-profiel bekijken. Voor een complete website geldt onze staffel, vanaf €1.500, met de teksten en de lokale SEO-basis erin.",
+        a: "Daar noemen we geen vaste prijs voor, want de omvang verschilt per campagne. Of een landingspagina in jouw situatie past en wat hij kost, vraag je in de gratis groei-analyse, waarin we je website en je Google-profiel bekijken. Voor een complete website geldt onze staffel, vanaf €1.500, met de teksten en de lokale SEO-basis erin.",
       },
       {
         // bron: PAGINAS secties (een losse pagina voor een advertentie); GOOGLEADS (landingspagina-ervaring telt mee

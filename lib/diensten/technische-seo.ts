@@ -74,6 +74,8 @@ export const technischeSeo: DienstData = {
         "je een nieuwe website laat bouwen en de techniek meteen goed wilt hebben",
         "je je site vernieuwt en je plek in Google wilt houden",
         "je wilt dat Google precies weet wie je bent en waar je werkt",
+        // bron: F4 (Luca 4 dec: "Technische seo wel")
+        "je je huidige site houdt en de techniek wilt laten verbeteren",
       ],
     },
   },
@@ -158,14 +160,20 @@ export const technischeSeo: DienstData = {
     ],
   },
 
-  // bron: lib/calculator.ts (TYPE_OPTIONS en included: "Snelle, veilige techniek", "Lokale SEO-basis (schema, ...)"); F4 open: geen losse prijs voor een bestaande site
+  // bron: lib/calculator.ts (TYPE_OPTIONS en included: "Snelle, veilige techniek", "Lokale SEO-basis (schema, ...)"); F4 (Luca 4 dec): technische SEO wel los; geen bedrag, in overleg
   prijs: {
     eyebrow: "Kosten",
     kop: ["Techniek zit", "in elke website."],
     intro:
-      "Snelle, veilige techniek en gestructureerde data horen bij elke website die we bouwen. Ze staan dus in de prijs, net als de rest van de lokale SEO-basis. Heb je al een website, dan hoor je in de gratis groei-analyse waar de grootste lekken zitten.",
+      "Snelle, veilige techniek en gestructureerde data horen bij elke website die we bouwen. Ze staan dus in de prijs, net als de rest van de lokale SEO-basis. Heb je al een website, dan verbeteren we de techniek ook los.",
     bladTitel: "Indicatie",
     regels: [
+      {
+        soort: "eigen",
+        label: "Technische SEO op je huidige site",
+        toelichting: "Hangt af van hoe je site gebouwd is en wat er mis is. Je hoort het bedrag vooraf.",
+        bedrag: "in overleg",
+      },
       { soort: "calculator", type: "eenvoudig" },
       { soort: "calculator", type: "vakbedrijf" },
       { soort: "calculator", type: "maatwerk" },
@@ -208,9 +216,9 @@ export const technischeSeo: DienstData = {
         },
       },
       {
-        // bron: lokale-seo FAQ "Kunnen jullie ook mijn bestaande website lokaal optimaliseren?" (soms losse optimalisatie, vaak herbouw effectiever en voordeliger, eerlijk advies); F4 open, dus neutraal
+        // bron: lokale-seo FAQ "Kunnen jullie ook mijn bestaande website lokaal optimaliseren?" (soms losse optimalisatie, vaak herbouw effectiever en voordeliger, eerlijk advies); F4 (Luca 4 dec: "Technische seo wel")
         q: "Kan dit op mijn huidige website?",
-        a: "Dat hangt af van hoe je site gebouwd is en hoeveel er mis is. Soms is losse verbetering genoeg, soms is opnieuw bouwen effectiever en uiteindelijk voordeliger. Dat zeggen we eerlijk, ook als het advies is dat je bij je huidige site blijft. In de gratis groei-analyse kijken we eerst wat er staat, zodat je weet waar je aan toe bent.",
+        a: "Ja, technische SEO doen we ook los, op een site die we niet zelf gebouwd hebben. Hoeveel werk het is, hangt af van hoe je site gebouwd is en hoeveel er mis is. Soms is gerichte verbetering genoeg, soms is opnieuw bouwen effectiever en uiteindelijk voordeliger. Dat zeggen we eerlijk, ook als het advies is dat je bij je huidige site blijft. In de gratis groei-analyse kijken we eerst wat er staat, zodat je weet waar je aan toe bent.",
       },
       {
         // bron: GBP dienst "Website vernieuwen" ("houden wat in Google al werkt ... zodat je niets kwijtraakt"); VANESCH pijlers

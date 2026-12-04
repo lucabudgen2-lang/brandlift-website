@@ -35,8 +35,8 @@
    - GOOGLE    developers.google.com/search/docs/fundamentals/
                creating-helpful-content ("created to benefit people, and not
                content that's created to manipulate search engine rankings")
-   Open: F4 (teksten los, zonder nieuwe website): neutraal, naar de
-   groei-analyse.
+   F4 (Luca 4 dec 2026): teksten niet los; logo, huisstijl, landingspagina, onderhoud en technische SEO wel los; SEO-abonnement NIET op een bestaande site; merkstrategie open.
+   Dus: teksten alleen als onderdeel van een website die we bouwen.
    ============================================================ */
 
 import type { DienstData } from "./types";
@@ -181,7 +181,7 @@ export const websiteteksten: DienstData = {
   },
 
   // bron: FACTS (teksten in de bouwprijs); CALC TYPE_OPTIONS, included, kop "Geen pagina-telling";
-  // F4 open: noot neutraal (bouwbrief regel 5)
+  // F4 (Luca 4 dec): teksten niet los
   prijs: {
     eyebrow: "Kosten",
     kop: ["Wat kosten", "websiteteksten?"],
@@ -202,7 +202,7 @@ export const websiteteksten: DienstData = {
         "Ontwerp dat vertrouwen wekt",
       ],
     },
-    noot: "Dit is een indicatie. Teksten los van een nieuwe website? Vraag het in de gratis groei-analyse.",
+    noot: "Dit is een indicatie. De teksten schrijven we als onderdeel van een website die we bouwen.",
   },
 
   // bron: lib/site.ts reviews.items[11] Alessandro Stinis ("dacht goed mee over de structuur, uitstraling en teksten")
@@ -223,9 +223,9 @@ export const websiteteksten: DienstData = {
         a: "Weinig. Je vult een formulier in over je werk en je klanten, en we voeren een gesprek over je vak. Wat we al weten, staat alvast in het formulier, zodat jij vooral aanvult en verbetert. Daarna lees je de teksten en corrigeer je waar we je vak nog niet goed genoeg begrijpen. Foto's van je eigen werk helpen altijd.",
       },
       {
-        // bron: F4 open, dus neutraal en naar de groei-analyse (bouwbrief regel 5 en 6)
+        // bron: F4 (Luca 4 dec: "Website teksten niet los"); groei-analyse: bouwbrief regel 6
         q: "Schrijven jullie ook teksten voor een bestaande website?",
-        a: "Dat hangt af van je site en van wat er nodig is. Soms zit het probleem vooral in de teksten, soms in de opbouw van de pagina's, en dan lost een nieuwe tekst het niet alleen op. Dat zoeken we uit in de gratis groei-analyse: we bekijken je website en je Google-profiel en vertellen je wat het meeste oplevert.",
+        a: "Nee. We schrijven de teksten als onderdeel van een website die we bouwen. Vaak zit het probleem ook niet alleen in de teksten maar in de opbouw van de pagina's, en dan lost een nieuwe tekst het niet op. Wat er op jouw site het meeste oplevert, hoor je in de gratis groei-analyse.",
       },
       {
         // bron: SITE waarom ("Eigen AI-systemen ... nooit als vervanging van strategie"), methode.aiNote

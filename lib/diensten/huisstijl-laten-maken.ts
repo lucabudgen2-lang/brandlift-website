@@ -24,7 +24,8 @@
               papier vóór de eerste pagina); review Rudy in lib/site.ts
    - WERK     app/werkwijze/page.tsx r175 (grotendeels online, Den Haag,
               heel Nederland, op locatie als dat zinvol is)
-   F2 open: geen bedrag voor een los huisstijltraject.
+   F2: geen bedrag voor een los huisstijltraject, "in overleg" (Luca 4 dec).
+   F4 (Luca 4 dec 2026): teksten niet los; logo, huisstijl, landingspagina, onderhoud en technische SEO wel los; SEO-abonnement NIET op een bestaande site; merkstrategie open.
    ============================================================ */
 
 import type { DienstData } from "./types";
@@ -170,7 +171,7 @@ export const huisstijlLatenMaken: DienstData = {
     ],
   },
 
-  /* F2 open: geen bedrag voor een los huisstijltraject. Het websitebedrag
+  /* F2 (Luca 4 dec): geen bedrag voor een los huisstijltraject, nooit. Het websitebedrag
      en de zin over een los traject staan letterlijk op BRAND (FAQ kosten). */
   prijs: {
     eyebrow: "Kosten",
@@ -210,7 +211,7 @@ export const huisstijlLatenMaken: DienstData = {
         a: "In de merkgids staan je kleurcodes, je letters met waar je ze gebruikt, je logo met wat wel en niet mag, en de afspraken over je foto's. Soms komen er vormen, toon en voorbeelden van toepassingen bij: bij de gevelrestaurateur uit onze cases werd het een merkboek van 28 pagina's. De gids is van jou, dus je kunt hem doorgeven aan iedereen die met je merk werkt.",
       },
       {
-        // bron: BRAND FAQ "Wat kost een huisstijl laten maken?" (letterlijk: vanaf 1.500 euro binnen een websiteproject; los traject kan ook); F2 open, dus geen bedrag voor een los traject
+        // bron: BRAND FAQ "Wat kost een huisstijl laten maken?" (letterlijk: vanaf 1.500 euro binnen een websiteproject; los traject kan ook); F2 (Luca 4 dec): geen bedrag voor een los traject
         q: "Wat kost een huisstijl met merkgids?",
         a: "Meestal maken we de huisstijl als onderdeel van een websiteproject, en dat begint vanaf €1.500. Wat de huisstijl kost, hangt af van hoe ver je wilt gaan: een logo met kleurpalet, of een compleet merk met merkgids en beeldtaal. Een los traject zonder website kan ook, maar het sterkste resultaat komt uit een merk dat in je website landt. In een gratis gesprek hoor je wat het in jouw geval kost.",
       },

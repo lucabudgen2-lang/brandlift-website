@@ -182,7 +182,7 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
     eyebrow: "Kosten",
     kop: ["Inrichten zit", "in elke website."],
     intro:
-      "Bij elke website die we bouwen hoort de lokale SEO-basis, en daar valt het inrichten van je Google Bedrijfsprofiel onder. Je betaalt er dus niet apart voor. Het bijhouden daarna doen we binnen doorlopende SEO, met een bedrag per maand dat past bij je markt.",
+      "Bij elke website die we bouwen hoort de lokale SEO-basis, en daar valt het inrichten van je Google Bedrijfsprofiel onder. Je betaalt er dus niet apart voor. Het bijhouden daarna doen we binnen doorlopende SEO, vanaf €499 per maand.",
     bladTitel: "Indicatie",
     regels: [
       { soort: "calculator", type: "eenvoudig" },
@@ -191,7 +191,7 @@ export const googleBedrijfsprofielOptimaliseren: DienstData = {
         soort: "eigen",
         label: "Bijhouden na de livegang",
         toelichting: "Berichten, foto's en wijzigingen, als onderdeel van doorlopende SEO.",
-        bedrag: "per maand, op maat",
+        bedrag: "vanaf €499 per maand",
       },
     ],
     // bron: lib/calculator.ts calcPrice().included, letterlijk

@@ -41,7 +41,7 @@
    - GOOGLE    developers.google.com/search/docs/appearance/core-web-vitals
                ("We highly recommend site owners achieve good Core Web
                Vitals for success with Search")
-   Open: F4 (onderhoud van sites die we niet bouwden): neutraal.
+   F4 (Luca 4 dec 2026): teksten niet los; logo, huisstijl, landingspagina, onderhoud en technische SEO wel los; SEO-abonnement NIET op een bestaande site; merkstrategie open.
    ============================================================ */
 
 import type { DienstData } from "./types";
@@ -65,7 +65,7 @@ export const websiteOnderhoud: DienstData = {
     eyebrow: "Onderhoud en hosting",
     h1: "Website onderhoud en hosting: snel, veilig en up-to-date",
     intro:
-      "Website onderhoud en hosting regel je bij ons na de livegang, met een klein maandabonnement. Wij houden je site snel, veilig en up-to-date, en je hebt één aanspreekpunt voor wijzigingen en vragen.",
+      "Website onderhoud en hosting regel je bij ons na de livegang, met een klein maandabonnement. Ook een site die we niet zelf bouwden, kunnen we onderhouden. Wij houden je site snel, veilig en up-to-date, en je hebt één aanspreekpunt voor wijzigingen en vragen.",
     voordelen: ["Apart van de bouwprijs", "Per maand opzegbaar", "Zelf aanpassen kan ook"],
   },
 
@@ -224,10 +224,10 @@ export const websiteOnderhoud: DienstData = {
         a: "Ja. Waar dat zinvol is, bouwen we een CMS, zodat je teksten, foto's en projecten zelf kunt bijwerken. Bij de oplevering laten we zien hoe dat werkt, zodat je niet voor elke tekstwijziging hoeft te bellen. Heb je er liever geen omkijken naar, dan vraag je de wijziging aan ons en voeren wij hem door als onderdeel van het onderhoud.",
       },
       {
-        // bron: F4 open, dus neutraal en naar de groei-analyse (bouwbrief regel 5 en 6); CONVERSIE faq
+        // bron: F4 (Luca 4 dec: "Onderhoud wel"); CONVERSIE faq
         // ("eerlijk advies, ook als dat betekent dat je bij je huidige site blijft")
         q: "Onderhouden jullie ook websites die jullie niet gebouwd hebben?",
-        a: "Dat hangt af van hoe die site gebouwd is en in welke staat hij is. Of onderhoud daar zinvol is, of dat opnieuw bouwen op termijn voordeliger is, bekijken we eerst, in de gratis groei-analyse van je website en je Google-profiel. Daarna hoor je eerlijk wat er kan en wat het oplevert, ook als het advies is om niets te veranderen.",
+        a: "Ja. We kijken dan eerst hoe je site gebouwd is en in welke staat hij is, zodat je vooraf weet wat het onderhoud inhoudt. Is opnieuw bouwen op termijn voordeliger, dan zeggen we dat eerlijk.",
       },
       {
         // bron: CONVERSIE aanpak "Snelheid en mobiel" (de meeste bezoekers op hun telefoon, vaak onderweg; een

@@ -173,7 +173,7 @@ const faqs = [
   },
   {
     q: "Kunnen jullie ook mijn bestaande website lokaal optimaliseren?",
-    a: "Ja. We kijken eerst wat er staat: soms is losse optimalisatie genoeg, vaak is een herbouw met een goede lokale structuur effectiever en zelfs voordeliger. In de gratis groei-analyse kijken we naar je huidige site en je Google-profiel, en krijg je daar een eerlijk advies over. Ook als dat betekent dat je bij je huidige site blijft.",
+    a: "De techniek van je huidige site verbeteren we ook los. Doorlopende SEO doen we alleen op websites die we zelf bouwen. Vaak is een herbouw met een goede lokale structuur effectiever en zelfs voordeliger. In de gratis groei-analyse kijken we naar je huidige site en je Google-profiel, en krijg je daar een eerlijk advies over. Ook als dat betekent dat je bij je huidige site blijft.",
   },
 ];
 

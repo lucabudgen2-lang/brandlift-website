@@ -54,7 +54,7 @@ const dienstenGroepen: MegaColumn[] = [
     heading: "Vindbaarheid",
     links: [
       { label: "Lokale SEO", href: "/diensten/lokale-seo", desc: "Beter gevonden worden in je regio" },
-      { label: "SEO Den Haag", href: "/seo-den-haag", desc: "Voor Haagse bedrijven met een bestaande site" },
+      { label: "SEO Den Haag", href: "/seo-den-haag", desc: "Gevonden worden in Den Haag" },
       { label: "Google Bedrijfsprofiel", href: "/diensten/google-bedrijfsprofiel-optimaliseren", desc: "Zichtbaar in het kaartblok" },
       { label: "Technische SEO", href: "/diensten/technische-seo", desc: "Snelheid, schema en indexatie" },
       { label: "SEO uitbesteden", href: "/diensten/seo-uitbesteden", desc: "Doorlopend werk per maand" },

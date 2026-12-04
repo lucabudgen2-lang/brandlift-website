@@ -52,7 +52,7 @@ const groepen: BordGroep[] = [
     regel: "Gevonden worden op de klus die je wilt, in de regio waar je werkt.",
     diensten: [
       { label: "Lokale SEO", href: "/diensten/lokale-seo", regel: "Beter gevonden worden in je regio" },
-      { label: "SEO Den Haag", href: "/seo-den-haag", regel: "Voor Haagse bedrijven met een bestaande site" },
+      { label: "SEO Den Haag", href: "/seo-den-haag", regel: "Gevonden worden in Den Haag" },
       { label: "Google Bedrijfsprofiel", href: "/diensten/google-bedrijfsprofiel-optimaliseren", regel: "Zichtbaar in het kaartblok" },
       { label: "Technische SEO", href: "/diensten/technische-seo", regel: "Snelheid, schema en indexatie" },
       { label: "SEO uitbesteden", href: "/diensten/seo-uitbesteden", regel: "Doorlopend werk per maand" },

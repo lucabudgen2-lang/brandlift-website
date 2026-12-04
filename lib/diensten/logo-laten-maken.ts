@@ -22,7 +22,8 @@
               vastgelegd), r245 (zeven genummerde vormen)
    - WERK     app/werkwijze/page.tsx r175 (grotendeels online, Den Haag,
               heel Nederland, op locatie als dat zinvol is)
-   F2 open: geen bedrag voor een los logo.
+   F2: geen bedrag voor een los logo, "in overleg" (Luca 4 dec: "mag niet
+   genoemd worden"). F4 (Luca 4 dec 2026): teksten niet los; logo, huisstijl, landingspagina, onderhoud en technische SEO wel los; SEO-abonnement NIET op een bestaande site; merkstrategie open.
    ============================================================ */
 
 import type { DienstData } from "./types";
@@ -173,7 +174,7 @@ export const logoLatenMaken: DienstData = {
     ],
   },
 
-  /* F2 open: geen bedrag voor een los logo. Het websitebedrag en de zin
+  /* F2 (Luca 4 dec): geen bedrag voor een los logo, nooit. Het websitebedrag en de zin
      over branding staan letterlijk op BRAND (FAQ kosten). */
   prijs: {
     eyebrow: "Kosten",
@@ -187,7 +188,7 @@ export const logoLatenMaken: DienstData = {
       {
         soort: "eigen",
         label: "Los logo, zonder website",
-        toelichting: "Kan, maar we raden het zelden aan. We bespreken eerst wat je nodig hebt.",
+        toelichting: "Kan ook. We bespreken eerst wat je nodig hebt.",
         bedrag: "in overleg",
       },
     ],
@@ -202,7 +203,7 @@ export const logoLatenMaken: DienstData = {
     kop: "Vragen over een logo laten maken.",
     vragen: [
       {
-        // bron: BRAND FAQ "Wat kost een huisstijl laten maken?"; F2 open, dus geen bedrag voor een los logo
+        // bron: BRAND FAQ "Wat kost een huisstijl laten maken?"; F2 (Luca 4 dec): geen bedrag voor een los logo
         q: "Wat kost een logo laten ontwerpen?",
         a: "Een vast bedrag voor een los logo noemen we hier niet, omdat het per merk verschilt. Meestal ontwerpen we het logo als onderdeel van een websiteproject, en dat begint vanaf €1.500. Wat het logo daarin kost, hangt af van hoe ver je wilt gaan. In een gratis gesprek hoor je wat het in jouw geval kost, voordat je ergens aan vastzit.",
       },
@@ -214,7 +215,7 @@ export const logoLatenMaken: DienstData = {
       {
         // bron: BRAND FAQ "Doen jullie ook alleen een logo?" en "Kan ik branding afnemen zonder website?" (letterlijk: "Dat kan, maar we raden het zelden aan"; "een los huisstijltraject is mogelijk")
         q: "Kan ik alleen een logo laten maken, zonder website?",
-        a: "Dat kan, maar we raden het zelden aan. Een logo zonder vast kleurpalet, letters en afspraken over het gebruik lost het echte probleem niet op: dat je bedrijf overal net iets anders oogt. Een los huisstijltraject zonder website kan ook. Vertel ons wat je van plan bent, dan zeggen we eerlijk wat het meeste oplevert.",
+        a: "Ja, dat kan. Meestal raden we wel meer aan dan alleen een logo, want een logo zonder vast kleurpalet, letters en afspraken over het gebruik lost het echte probleem niet op: dat je bedrijf overal net iets anders oogt. Een los huisstijltraject zonder website kan ook. Vertel ons wat je van plan bent, dan zeggen we eerlijk wat het meeste oplevert.",
       },
       {
         // bron: BRAND FAQ "Hoe lang duurt een brandingtraject?" (3 tot 4 weken binnen een website; los merktraject korter)

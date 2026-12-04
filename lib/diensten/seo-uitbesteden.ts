@@ -9,7 +9,7 @@
               "daarna doorlopend beheren", "Meten en doorgroeien",
               optionele groei-retainer), r61-63 (lek 04 "geen eenmalige klus")
    - SDH      app/seo-den-haag/page.tsx r95 (maandelijks, omvang op markt en
-              ambitie), r100 (bestaande site: "niet per se"), r116 (sturen op
+              ambitie), r100 (bestaande site; vervangen door F4, Luca 4 dec: abonnement NIET op een bestaande site), r116 (sturen op
               telefoontjes, offerteaanvragen en formulieren; "wat we hebben
               gedaan en waarom, in gewone taal")
    - GBP      gbp/inhoud.json, dienst "Doorlopende SEO" (beschrijving)
@@ -222,9 +222,9 @@ export const seoUitbesteden: DienstData = {
         a: "Niet altijd. Bouwen wij je website, dan zit de lokale basis er al in, en voor veel bedrijven is dat genoeg. Doorlopende SEO is een los abonnement voor wie in een drukke markt werkt of op meer diensten en plaatsen gevonden wil worden. Laat de meting zien dat je goed staat, dan zeggen we dat ook gewoon, want je hoort van ons ook wanneer iets niet zinvol is.",
       },
       {
-        // bron: SDH r100 ("Niet per se. Staat je site technisch redelijk ... dan werken we daarin verder"); LSEO FAQ bestaande website
+        // bron: F4 (Luca 4 dec: "SEO abo op bestaande site NIET"; "Technische seo wel")
         q: "Kan dit ook als jullie mijn website niet hebben gebouwd?",
-        a: "Dat kan, als je site technisch redelijk staat en er structuur aan toe te voegen valt. Dan werken we in je huidige site verder, dus je hoeft niet opnieuw te beginnen. Is de basis zo verouderd dat elke maand werk erin verloren gaat, dan zeggen we dat eerlijk en raden we aan eerst de website aan te pakken. In de gratis groei-analyse hoor je eerst waar de grootste lekken zitten.",
+        a: "Nee. Het SEO-abonnement doen we alleen op websites die we zelf gebouwd hebben. Op een bestaande site kunnen we wel de techniek los verbeteren. Wat in jouw geval het meeste oplevert, een nieuwe website of eerst de techniek, hoor je in de gratis groei-analyse.",
       },
     ],
   },

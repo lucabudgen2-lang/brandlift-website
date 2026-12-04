@@ -126,7 +126,7 @@ const faqs = [
   },
   {
     q: "Doen jullie ook alleen een logo?",
-    a: "Dat kan, maar we raden het zelden aan. Een logo zonder kleurpalet, typografie en toepassing lost het echte probleem niet op: dat je merk overal net iets anders oogt. Voor hetzelfde traject leveren we liever een merk dat compleet klopt.",
+    a: "Ja, dat kan. Meestal raden we wel meer aan, want een logo zonder kleurpalet, typografie en toepassing lost het echte probleem niet op: dat je merk overal net iets anders oogt. Voor hetzelfde traject leveren we liever een merk dat compleet klopt.",
   },
   {
     q: "Kan ik branding afnemen zonder website?",

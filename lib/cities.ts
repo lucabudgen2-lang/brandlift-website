@@ -386,7 +386,7 @@ export const cities: Record<string, CityData> = {
       },
       {
         q: "Kunnen jullie ook onze bestaande site verbeteren?",
-        a: "Soms. Staat de basis technisch redelijk, dan bouwen we daarin verder. Is hij zo verouderd dat elke euro die je erin stopt verloren gaat, dan zeggen we dat eerlijk en beginnen we liever opnieuw.",
+        a: "Soms. Staat de basis technisch redelijk, dan verbeteren we de techniek los. Is hij zo verouderd dat elke euro die je erin stopt verloren gaat, dan zeggen we dat eerlijk en beginnen we liever opnieuw.",
       },
     ],
     finalCta: {

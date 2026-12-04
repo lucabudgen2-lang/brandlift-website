@@ -24,7 +24,7 @@ const UPDATED = "2026-07-17";
 export const metadata = buildPageMetadata({
   title: "SEO Den Haag: bureau en specialist in lokale SEO",
   description:
-    "SEO in Den Haag voor bedrijven die al een site hebben maar niet gevonden worden. Vindbaar per dienst en per wijk. Start met een gratis groei-analyse.",
+    "SEO in Den Haag: gevonden worden per dienst en per wijk. De lokale basis zit in elke site die we bouwen. Start met een gratis groei-analyse.",
   path: PATH,
 });
 
@@ -35,7 +35,7 @@ const crumbs = [
   { name: "SEO Den Haag", path: PATH },
 ];
 
-const heroChips = ["Gevestigd in Den Haag", "Eén vast aanspreekpunt", `${reviewScore} op Google`, "Werkt ook zonder nieuwe site"];
+const heroChips = ["Gevestigd in Den Haag", "Eén vast aanspreekpunt", `${reviewScore} op Google`, "Lokale basis in elke site"];
 
 /* ── waarom Den Haag je niet vindt · Haags, niet generiek ── */
 const oorzaken = [
@@ -95,8 +95,8 @@ const uitbesteden = {
   alineas: [
     // bron: `aanpak` hierboven (de vier onderdelen); heroChips "Eén vast aanspreekpunt"
     "Je bent er voor je klanten, niet om bij te houden wat Google deze maand wil zien. Daarom kun je je SEO aan ons uitbesteden. Wij nemen de vier dingen over waar je zelf invloed op hebt: de pagina's per dienst en per gebied, je Google Bedrijfsprofiel, de techniek met schema en je vermeldingen.",
-    // bron: sectie Kosten op deze pagina (maandelijks bedrag, geen langlopend contract, gewone taal)
-    "Je hebt één vast aanspreekpunt, en je hoort in gewone taal wat we hebben gedaan en waarom. Doorlopend werk doen we tegen een maandelijks bedrag dat past bij je markt en je ambitie, zonder langlopend contract waar je niet uit komt.",
+    // bron: sectie Kosten op deze pagina (gewone taal); €499: werkwijze/05 r34 (F2); alleen op eigen sites: F4 (Luca 4 dec); contract: algemene-voorwaarden r102
+    "Je hebt één vast aanspreekpunt, en je hoort in gewone taal wat we hebben gedaan en waarom. Doorlopend werk doen we vanaf €499 per maand, op een website die we zelf bouwen, zonder langlopend contract waar je niet uit komt.",
   ],
 };
 const seoCheck = {
@@ -119,7 +119,8 @@ const faqs = [
   },
   {
     q: "Moet ik een nieuwe website hebben om met SEO te beginnen?",
-    a: "Niet per se. Staat je site technisch redelijk en valt er structuur aan toe te voegen, dan werken we daarin verder. Is de basis zo verouderd dat elke euro aan SEO verloren gaat, dan zeggen we dat eerlijk en beginnen we liever bij de website.",
+    // bron: F4 (Luca 4 dec): SEO-abonnement niet op een bestaande site; technische SEO wel los
+    a: "Voor doorlopende SEO wel: dat doen we alleen op websites die we zelf bouwen. Op je huidige site kunnen we de techniek los verbeteren. Wat in jouw geval het meeste oplevert, hoor je in de gratis groei-analyse.",
   },
   {
     q: "Werken jullie alleen in Den Haag?",
@@ -231,7 +232,7 @@ export default function Page() {
               </Reveal>
               <Reveal delay={0.15}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-g300">
-                  Je website staat er al. Je levert goed werk. En toch bellen de Haagse klanten de
+                  Je levert goed werk. En toch bellen de Haagse klanten de
                   buurman. Wij zorgen dat je gevonden wordt op de klus die je wilt, in de wijken waar je
                   werkt, en sturen op aanvragen, niet op een rapport met groene vinkjes.
                 </p>
@@ -323,10 +324,10 @@ export default function Page() {
             </Reveal>
             <Reveal delay={0.18}>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-g600">
-                Wij zitten zelf in Den Haag. Deze pagina gaat over vindbaarheid
-                voor bedrijven die al een website hebben. Is die site verouderd of technisch zwak, dan
-                gaat elke euro aan SEO verloren -{" "}
-                begin dan liever bij een{" "}
+                {/* F4 (Luca 4 dec): doorlopende SEO alleen op sites die we bouwen; technische SEO wel los */}
+                Wij zitten zelf in Den Haag. Doorlopende SEO doen we op websites die we zelf bouwen.
+                Heb je al een site, dan verbeteren we de techniek ook los. Is die site verouderd, begin
+                dan bij een{" "}
                 <Link href="/" className="font-semibold text-blue hover:underline">
                   nieuwe website in Den Haag
                 </Link>
@@ -700,10 +701,11 @@ export default function Page() {
             />
             <Reveal delay={0.14}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
-                De lokale basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je
-                daarna doorlopend aan je vindbaarheid werken, dan doen we dat vanaf{" "}
-                <span className="font-semibold text-ink">&euro;499 per maand</span>, afgestemd op je markt en je ambitie. Bouwen we ook je website? Dan begint dat{" "}
-                <span className="font-semibold text-ink">vanaf &euro;1.500</span>.
+                De lokale basis zit standaard bij elke website die we bouwen, zonder meerprijs. Een
+                website begint{" "}
+                <span className="font-semibold text-ink">vanaf &euro;1.500</span>. Wil je daarna
+                doorlopend aan je vindbaarheid werken, dan doen we dat vanaf{" "}
+                <span className="font-semibold text-ink">&euro;499 per maand</span>, afgestemd op je markt en je ambitie.
               </p>
             </Reveal>
             <Reveal delay={0.2}>
