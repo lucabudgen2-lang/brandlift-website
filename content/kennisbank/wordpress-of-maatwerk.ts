@@ -113,9 +113,9 @@ export const wordpressOfMaatwerk: Artikel = {
     "Zoek je op een WordPress website laten maken, dan vraagt bijna geen enkel resultaat in titel of omschrijving of het wel WordPress moet zijn. Wij vinden die vraag de moeite waard. WordPress is groot geworden als systeem voor iedereen, maar een vakbedrijf heeft iets anders nodig: een snelle site die aanvragen oplevert en die je niet doorlopend hoeft bij te werken.",
   tag: "Proces",
   zoekterm: "wordpress website laten maken",
-  gepubliceerd: "2026-11-27",
+  gepubliceerd: "2026-12-04",
   bijgewerkt: "2026-12-04",
-  concept: true,
+  concept: false,
   blokken: [
     {
       type: "antwoord",
