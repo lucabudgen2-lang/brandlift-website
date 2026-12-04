@@ -11,9 +11,8 @@ import type { Artikel } from "@/lib/kennisbank/types";
      `spiegel` (3 categorieën, de pagina per categorie, de 11 diensten
      eronder), `profielStats` (20 diensten, 14 producten, 32 foto's,
      20 plaatsen), `oudeSite` (0 diensten in het profiel vooraf),
-     `rasters` (meting vooraf, oktober: gevelrestauratie 17 van 49
-     punten in de top 3, scheurherstel en knipvoeg op geen enkel punt
-     in de top 20), `onderzoekStats` (49 punten, raster 30 bij 30 km),
+     (de meting vooraf, `rasters` en `onderzoekStats`, staat er bewust
+     NIET in: geen klantresultaten in content, Luca 4 dec 2026),
      `onboardingKoppelingen` ("niet gevonden worden als voegbedrijf"),
      de tijdlijn (6 nov en 14 nov) en de lopende tekst van stap 03 en 04
      ("Google kende het bedrijf...", "Een claim die niet meer klopte",
@@ -52,8 +51,8 @@ import type { Artikel } from "@/lib/kennisbank/types";
      vertoningen op varianten van deze vraag.
 
    Bewust niet:
-   - geen resultaten van Van Esch na de livegang, geen prijzen, geen
-     andere bedrijven uit zijn kaartresultaten; alleen de meting vooraf
+   - geen resultaten of posities van Van Esch (ook niet de meting vooraf),
+     geen prijzen, geen andere bedrijven uit zijn kaartresultaten
    - geen wegingsfactoren of percentages die Google niet publiceert
      ("de hoofdcategorie telt het zwaarst" staat in het AI-overzicht,
      niet in de documentatie van Google, dus niet als eigen claim)
@@ -114,12 +113,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Dat zagen we bij R. van Esch Gevelrestauratie in Liempde. Vóór we begonnen stond er geen enkele dienst in het profiel. In oktober 2026, nog voor de nieuwe site, hebben we Google Maps doorgemeten op 49 punten rond Liempde. Dat is een raster van 30 bij 30 kilometer, en elk punt is een zoekopdracht vanaf die plek.",
-    },
-    {
-      type: "alinea",
-      tekst:
-        "Op \"gevelrestauratie\" stond het bedrijf op 17 van die 49 punten in de top 3. Op \"scheurherstel\" en \"knipvoeg\", het specialistische werk, stond het op geen enkel punt in de top 20. Google kende het bedrijf dus wel, maar wist niet wat het precies deed.",
+        "Dat zagen we bij R. van Esch Gevelrestauratie in Liempde. Vóór we begonnen stond er geen enkele dienst in het profiel. Google kende het bedrijf wel, maar het specialistische werk, zoals scheurherstel en knipvoeg, stond nergens in het profiel. Google kon dus niet weten dat het bedrijf dat werk doet.",
     },
     {
       type: "alinea",
@@ -247,7 +241,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Laat je bij ons een site bouwen, dan zit een ingericht Google Bedrijfsprofiel in de bouwprijs. Het hoort bij de lokale SEO-basis van elke website die we maken, samen met gestructureerde data en lokale vermeldingen. Wat er niet in zit, is het doorlopende werk daarna: berichten plaatsen, nieuwe foto's, blijven bijsturen. Dat is een los abonnement, als je het wilt. Wat de bouw zelf kost, reken je uit met [de calculator voor websitekosten](/website-kosten-calculator).",
+        "Laat je bij ons een site bouwen, dan zit een ingericht Google Bedrijfsprofiel in de bouwprijs. Het hoort bij de lokale SEO-basis van elke website die we maken, samen met gestructureerde data en lokale vermeldingen. Wat er niet in zit, is het doorlopende werk daarna: berichten plaatsen, nieuwe foto's, blijven bijsturen. Dat is een los abonnement, vanaf €499 per maand, als je het wilt. Wat de bouw zelf kost, reken je uit met [de calculator voor websitekosten](/website-kosten-calculator).",
     },
   ],
   faq: [
@@ -298,7 +292,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
       url: "https://support.google.com/business/answer/2911778?hl=nl",
     },
     {
-      label: "Case R. van Esch Gevelrestauratie: het profiel en de site als spiegel, en de meting vooraf",
+      label: "Case R. van Esch Gevelrestauratie: het profiel en de site als spiegel",
       url: "https://brandliftagency.nl/cases/van-esch-gevelrestauratie",
     },
     {
@@ -307,10 +301,11 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     },
   ],
   volgendeStap: {
-    label: "Plan een gratis groeigesprek",
-    href: "/contact",
+    // bron: lib/sjablonen/aanbod.ts (seo/ronde-2) en F1 (Luca 4 dec: gepresenteerd in een call)
+    label: "Vraag je gratis groei-analyse aan",
+    href: "/groei-analyse",
     tekst:
-      "Wil je weten hoe jouw profiel ervoor staat? Voor elk bedrijf dat een gesprek plant, maken we vooraf een analyse van het Google-profiel en de website. Je ziet waar je staat, voordat je ergens aan vastzit.",
+      "Wil je weten hoe jouw profiel ervoor staat? In de gratis groei-analyse bekijken we je Google-profiel en je website, en laten we je in een call van een half uur zien waar aanvragen blijven liggen. Je ziet waar je staat, voordat je ergens aan vastzit.",
   },
   gerelateerd: ["/kennisbank/wat-is-lokale-seo", "wat-kost-een-website-laten-maken"],
 };
