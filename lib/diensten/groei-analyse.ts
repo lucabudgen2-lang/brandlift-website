@@ -9,8 +9,11 @@
      (Service-schema met een Offer van 0 euro).
    - BOUWBRIEF regel 6: beloof alleen dat we website en Google-profiel
      bekijken, de grootste lekken benoemen, het samen doorlopen in een
-     gesprek van 30 minuten, en dat het gratis is. GEEN levertermijn,
-     geen omvang en geen vorm (pdf/pagina): feitenvraag F1 staat open.
+     gesprek van 30 minuten, en dat het gratis is. GEEN levertermijn en
+     geen omvang.
+   - F1 beantwoord (Luca, 4 dec 2026): "ik lever geen groeianalyse, hij
+     wordt gepresenteerd op een call". Dus geen rapport of pdf; we laten
+     de analyse zien in het gesprek.
    - app/contact/page.tsx r28-48 (stappen na een aanvraag) en r52-73 (FAQ):
      reactie binnen één werkdag, vooraf kijken naar site, profiel en wie
      erboven staat, een half uur, "ook als dat betekent dat je ons niet
@@ -58,7 +61,7 @@ export const groeiAnalyse: DienstData = {
     h1: "Gratis groei-analyse van je website en Google-profiel",
     intro:
       "Je levert goed werk, maar de telefoon gaat minder vaak dan je zou willen. In de groei-analyse bekijken we je website en je Google-profiel zoals een klant ze ziet, en leggen we ze naast de bedrijven die nu boven je staan. Daarna lopen we samen door waar aanvragen blijven liggen.",
-    voordelen: ["Website en Google-profiel bekeken", "Je ziet waar aanvragen blijven liggen", "Samen doorgelopen in een half uur"],
+    voordelen: ["Website en Google-profiel bekeken", "Je ziet waar aanvragen blijven liggen", "We laten het je zien in een call van een half uur"],
   },
 
   uitleg: {
@@ -82,7 +85,7 @@ export const groeiAnalyse: DienstData = {
       // bron: BOUWBRIEF regel 6 (de grootste lekken, gesprek van 30 minuten);
       // contact r49 ("wat wij zouden doen. Ook als dat betekent dat je ons niet
       // nodig hebt"); gbp Groei-analyse ("ook als je daarna niet met ons verdergaat")
-      "Uit al dat kijken halen we de grootste lekken: de plekken waar nu aanvragen blijven liggen. Die lopen we in een half uur met je door, met wat wij eraan zouden doen. Of je daarna met ons verdergaat, beslis je zelf.",
+      "Uit al dat kijken halen we de grootste lekken: de plekken waar nu aanvragen blijven liggen. Die laten we je zien in een call van een half uur, met wat wij eraan zouden doen. Of je daarna met ons verdergaat, beslis je zelf.",
     ],
     // bron: paginas.json sectie "voor wie wel en niet: vakbedrijven en
     // dienstverleners met een bestaand bedrijf"; formulier vraagt de website
@@ -150,8 +153,8 @@ export const groeiAnalyse: DienstData = {
   },
 
   // bron: contact r30-49 (bevestiging, binnen 1 werkdag, moment dat jou uitkomt,
-  // vooraf kijken, een half uur) en r63-64 (niets voorbereiden). Geen duur per
-  // stap: feitenvraag F1.
+  // vooraf kijken, een half uur) en r63-64 (niets voorbereiden). F1 (Luca
+  // 4 dec): gepresenteerd in een call, geen levertermijn.
   werkwijze: {
     eyebrow: "Hoe het gaat",
     kop: ["Drie stappen.", "Het meeste werk ligt bij ons."],
@@ -169,8 +172,8 @@ export const groeiAnalyse: DienstData = {
         jij: "Niets. Wat we nodig hebben, staat online.",
       },
       {
-        titel: "Samen doorlopen",
-        wij: "In een half uur laten we zien wat er goed gaat, waar aanvragen blijven liggen en wat wij eraan zouden doen.",
+        titel: "De call",
+        wij: "In een call van een half uur laten we zien wat er goed gaat, waar aanvragen blijven liggen en wat wij eraan zouden doen.",
         jij: "Een half uur, en je eigen kennis: welke klussen je het liefst doet en waar je klanten vandaan komen.",
       },
     ],
@@ -190,7 +193,7 @@ export const groeiAnalyse: DienstData = {
       {
         soort: "eigen",
         label: "Groei-analyse van je website en Google-profiel",
-        toelichting: "Inclusief het gesprek van een half uur waarin we hem samen doorlopen.",
+        toelichting: "Inclusief de call waarin we de analyse met je doorlopen.",
         bedrag: "gratis",
       },
       {
@@ -205,7 +208,6 @@ export const groeiAnalyse: DienstData = {
         "Je website: vindbaarheid, vertrouwen en de route naar contact",
         "Je Google-profiel naast de bedrijven boven je",
         "De grootste lekken, met wat wij eraan zouden doen",
-        "Een gesprek van een half uur",
       ],
     },
     noot: "De analyse is gratis en vrijblijvend. De websiteprijs is een indicatie uit onze calculator.",
@@ -215,7 +217,8 @@ export const groeiAnalyse: DienstData = {
 
   // FAQ: elk antwoord met bron. "Hoe snel heb ik de analyse?" en "Wat is het
   // verschil met een groeigesprek?" uit paginas.json staan er bewust NIET in:
-  // die wachten op het antwoord van Luca op feitenvraag F1.
+  // de analyse wordt niet geleverd maar in de call gepresenteerd (F1, Luca
+  // 4 dec), en het verschil met het groeigesprek is niet vastgelegd.
   faq: {
     kop: "Vragen over de groei-analyse.",
     vragen: [
@@ -227,7 +230,13 @@ export const groeiAnalyse: DienstData = {
       {
         // bron: BOUWBRIEF regel 6; contact r42-49
         q: "Wat krijg ik precies?",
-        a: "We bekijken je website en je Google-profiel en leggen ze naast de bedrijven die nu boven je staan. Daaruit halen we de grootste lekken: de plekken waar aanvragen blijven liggen. In een gesprek van een half uur lopen we die met je door, met wat wij eraan zouden doen.",
+        a: "We bekijken je website en je Google-profiel en leggen ze naast de bedrijven die nu boven je staan. Daaruit halen we de grootste lekken: de plekken waar aanvragen blijven liggen. In de call lopen we die met je door, met wat wij eraan zouden doen.",
+      },
+      {
+        // bron: Luca 4 dec 2026 (F1): "ik lever geen groeianalyse, hij wordt
+        // gepresenteerd op een call"
+        q: "Krijg ik de analyse als rapport?",
+        a: "Nee. We sturen geen rapport, we laten de analyse zien in een call van een half uur. Zo kun je meteen vragen stellen en hoor je per punt wat wij eraan zouden doen.",
       },
       {
         // bron: contact r63-64 ("Wat moet ik voorbereiden? Niets.")
@@ -236,7 +245,7 @@ export const groeiAnalyse: DienstData = {
       },
       {
         // bron: contact r38 en r59-60 (reactietijd, bereikbaarheid). Dit is de
-        // reactie op je aanvraag, niet de levertermijn van de analyse (F1).
+        // reactie op je aanvraag; de analyse zelf wordt in de call gepresenteerd (F1).
         q: "Hoe snel reageren jullie op mijn aanvraag?",
         a: "Binnen één werkdag, meestal sneller. We stellen dan een moment voor het gesprek voor dat jou uitkomt. Bel je liever meteen, dan zijn we van maandag tot en met zaterdag bereikbaar tussen 08:00 en 20:00.",
       },
@@ -274,6 +283,6 @@ export const groeiAnalyse: DienstData = {
   slot: {
     eyebrow: "Gratis groei-analyse",
     kop: ["Benieuwd waar jouw aanvragen", "blijven liggen?"],
-    tekst: "Laat je gegevens en je website achter. We bekijken je site en je Google-profiel en lopen in een half uur met je door wat we vonden.",
+    tekst: "Laat je gegevens en je website achter. We bekijken je site en je Google-profiel en laten je in een call zien wat we vonden.",
   },
 };

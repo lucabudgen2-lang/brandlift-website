@@ -151,8 +151,8 @@ const faqs = [
   },
   {
     q: "Wat kost lokale SEO?",
-    // bron: vanafLabel (€1.500); lib/sjablonen/aanbod.ts AANBOD_GROEI_ANALYSE (punten)
-    a: "De basis kost bij ons niets extra: die zit inbegrepen in elk websiteproject, vanaf €1.500. Wil je daarna doorlopend aan posities en aanvragen werken, dan kan dat met een optionele groei-retainer. Wat die kost, hangt af van je markt en je ambitie. In de gratis groei-analyse bekijken we je website, je Google-profiel en wie er in je regio boven je staat, en hoor je wat wij eraan zouden doen.",
+    // bron: vanafLabel (€1.500); werkwijze/05 r34 (Groei € 499, Luca F2 4 dec); lib/sjablonen/aanbod.ts AANBOD_GROEI_ANALYSE (punten)
+    a: "De basis kost bij ons niets extra: die zit inbegrepen in elk websiteproject, vanaf €1.500. Wil je daarna doorlopend aan posities en aanvragen werken, dan kan dat met een optionele groei-retainer, vanaf €499 per maand. Wat die voor jou kost, hangt af van je markt en je ambitie. In de gratis groei-analyse bekijken we je website, je Google-profiel en wie er in je regio boven je staat, en hoor je wat wij eraan zouden doen.",
     link: { label: "Lees wat een website kost", href: "/kennisbank/wat-kost-een-website-laten-maken" },
   },
   {
@@ -706,10 +706,11 @@ export default function Page() {
               <div className="h-full chamf chamf-lg border border-white/10 bg-s1/50 p-7 backdrop-blur-md md:p-8">
                 <p className="font-display text-xs font-bold uppercase tracking-[0.1em] text-blue-text">Route 2 · Doorgroeien</p>
                 <p className="mt-3 font-display text-2xl font-extrabold tracking-tight text-paper">Optionele retainer</p>
-                <p className="mt-1 text-xs font-semibold text-g500">per maand, opzegbaar</p>
+                {/* bron bedrag: vault werkwijze/05 r34 (Groei € 499, Luca F2 4 dec); opzegbaar: app/algemene-voorwaarden r102 */}
+                <p className="mt-1 text-xs font-semibold text-g500">vanaf &euro;499 per maand, opzegbaar</p>
                 <p className="mt-4 text-sm leading-relaxed text-g500">
-                  Doorlopend werken aan posities, content en je Google Bedrijfsprofiel. Wat dat kost
-                  hangt af van je markt en ambitie. Dat bespreken we eerlijk in het groeigesprek.
+                  Doorlopend werken aan posities, content en je Google Bedrijfsprofiel. Hoeveel werk
+                  er nodig is, hangt af van je markt en ambitie. Dat bespreken we eerlijk in het groeigesprek.
                 </p>
                 <Link href="/contact" className="group mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-blue-text hover:underline">
                   Plan het groeigesprek

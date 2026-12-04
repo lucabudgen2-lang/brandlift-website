@@ -17,8 +17,10 @@
               bedrijven), ref 01 (rankmap, top-3-meting, groen tellen)
    - VANESCH  lib/cases/vanesch.ts onderzoek r114-116 (49 / 661 / 189):
               alleen de werkwijze, geen resultaten uit de rasters
-   F2 open: geen bedrag, geen looptijd, geen opzegtermijn. Meten en
-   rapporteren staan alleen als onderdeel van het abonnement.
+   F2 beantwoord (Luca 4 dec 2026: vanaf-prijzen mogen online). Bedrag:
+   Groei € 499 per maand, vault werkwijze/05-livegang-en-retainer.md r34.
+   Looptijd en opzegtermijn van Groei staan nergens vast: niet noemen.
+   Meten en rapporteren staan alleen als onderdeel van het abonnement.
    ============================================================ */
 
 import type { DienstData } from "./types";
@@ -165,14 +167,15 @@ export const seoUitbesteden: DienstData = {
     ],
   },
 
-  /* F2 open: geen bedrag, looptijd of opzegtermijn. De websitebasis staat
-     erin omdat die bedragen op de site staan (lib/calculator.ts). */
+  /* F2: vanaf € 499 per maand (werkwijze/05 r34). Geen looptijd of
+     opzegtermijn. De websitebasis staat erin omdat die bedragen op de site
+     staan (lib/calculator.ts). */
   prijs: {
     eyebrow: "Kosten",
     kop: ["Een bedrag dat past", "bij je markt."],
     // bron: SDH r95 ("maandelijks retainer waarvan we de omvang afstemmen op je markt en je ambitie"); LSEO FAQ "Wat kost lokale SEO?"
     intro:
-      "Doorlopende SEO is een los abonnement. De omvang stemmen we af op je markt en je ambitie, dus het bedrag hoor je pas als we weten wat er nodig is. De lokale basis zit al in elke website die we bouwen.",
+      "Doorlopende SEO is een los abonnement, vanaf €499 per maand. Hoeveel werk er nodig is, stemmen we af op je markt en je ambitie, en het maandbedrag hoor je vooraf. De lokale basis zit al in elke website die we bouwen.",
     bladTitel: "Indicatie",
     regels: [
       { soort: "calculator", type: "eenvoudig", toelichting: "Met de lokale SEO-basis inbegrepen." },
@@ -181,7 +184,7 @@ export const seoUitbesteden: DienstData = {
         soort: "eigen",
         label: "Doorlopende SEO",
         toelichting: "Pagina's, profiel, vermeldingen en metingen, afgestemd op je markt en je ambitie.",
-        bedrag: "op maat",
+        bedrag: "vanaf €499 per maand",
       },
     ],
     // bron: lib/calculator.ts calcPrice().included, letterlijk
@@ -194,7 +197,7 @@ export const seoUitbesteden: DienstData = {
         "Snelle, veilige techniek",
       ],
     },
-    noot: "Wat doorlopende SEO voor jou kost, hangt af van je markt en je ambitie. Het maandbedrag hoor je vooraf.",
+    noot: "Wat het voor jou wordt, hangt af van je markt en je ambitie. Het maandbedrag hoor je vooraf.",
   },
 
   // bron: lib/site.ts reviews; startBij 13 = Josie Jackson (SEO)
@@ -204,9 +207,9 @@ export const seoUitbesteden: DienstData = {
     kop: "Vragen over doorlopende SEO.",
     vragen: [
       {
-        // bron: SDH r95; F2 open, dus geen bedrag
+        // bron: SDH r95; F2 (Luca 4 dec) + werkwijze/05 r34 (Groei € 499)
         q: "Wat kost SEO uitbesteden per maand?",
-        a: "Dat hangt af van je markt en je ambitie, en daarom noemen we hier geen vast bedrag. Een vakbedrijf in een rustige regio heeft minder werk nodig dan een bedrijf dat in een grote stad tegen sterke concurrenten opbokst. In de gratis groei-analyse bekijken we je website en je Google-profiel, en hoor je waar de grootste lekken zitten.",
+        a: "Bij ons begint doorlopende SEO vanaf €499 per maand. Wat het voor jou wordt, hangt af van je markt en je ambitie: een vakbedrijf in een rustige regio heeft minder werk nodig dan een bedrijf dat in een grote stad tegen sterke concurrenten opbokst. In de gratis groei-analyse bekijken we je website en je Google-profiel, en hoor je waar de grootste lekken zitten.",
       },
       {
         // bron: GBP "Doorlopende SEO"; LSEO r81-86; SDH r116

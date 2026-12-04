@@ -111,7 +111,7 @@ const seoCheck = {
 const faqs = [
   {
     q: "Wat kost SEO in Den Haag?",
-    a: "Een lokale SEO-basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je doorlopend werken aan je vindbaarheid, dan kan dat met een maandelijks retainer waarvan we de omvang afstemmen op je markt en je ambitie. In het groeigesprek hoor je meteen wat in jouw geval zinvol is, en wanneer het dat niet is.",
+    a: "Een lokale SEO-basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je doorlopend werken aan je vindbaarheid, dan kan dat met een retainer vanaf €499 per maand. De omvang stemmen we af op je markt en je ambitie. In het groeigesprek hoor je meteen wat in jouw geval zinvol is, en wanneer het dat niet is.",
   },
   {
     q: "Hoe lang duurt het voordat ik resultaat zie in Den Haag?",
@@ -701,8 +701,8 @@ export default function Page() {
             <Reveal delay={0.14}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-g600">
                 De lokale basis zit standaard bij elke website die we bouwen, zonder meerprijs. Wil je
-                daarna doorlopend aan je vindbaarheid werken, dan doen we dat met een maandelijks
-                bedrag dat past bij je markt en je ambitie. Bouwen we ook je website? Dan begint dat{" "}
+                daarna doorlopend aan je vindbaarheid werken, dan doen we dat vanaf{" "}
+                <span className="font-semibold text-ink">&euro;499 per maand</span>, afgestemd op je markt en je ambitie. Bouwen we ook je website? Dan begint dat{" "}
                 <span className="font-semibold text-ink">vanaf &euro;1.500</span>.
               </p>
             </Reveal>

@@ -20,9 +20,10 @@ import type { AanbodData } from "./types";
    - Gratis en vrijblijvend: gbp/inhoud.json, dienst "Groei-analyse van je
      website" ("ook als je daarna niet met ons verdergaat").
    - Reactie binnen één werkdag: app/contact/page.tsx r38 en r60. Dit is de
-     reactietijd op een aanvraag, geen levertermijn van de analyse (die staat
-     nergens tot Luca feitenvraag F1 beantwoordt).
+     reactietijd op een aanvraag, geen levertermijn: de analyse wordt in een
+     call gepresenteerd (Luca 4 dec, F1).
    - Geen salespitch: app/contact/page.tsx r128 en lib/site.ts hero.
+   - Gepresenteerd in een call, geen rapport: Luca 4 dec 2026 (F1).
    Geen levertermijn, geen omvang, geen schaarste (REDIRECTS-EN-NAV.md §4,
    slot). */
 export const AANBOD_GROEI_ANALYSE: AanbodData = {
@@ -32,7 +33,7 @@ export const AANBOD_GROEI_ANALYSE: AanbodData = {
   punten: [
     "We bekijken je website, je Google-profiel en wie er in je regio boven je staat",
     "Je hoort waar aanvragen blijven liggen en wat wij eraan zouden doen",
-    "We lopen het samen met je door in een gesprek van een half uur",
+    "We laten het je zien in een call van een half uur",
   ],
   formulier: {
     kop: "Laat je gegevens en je website achter, dan gaan we kijken.",
