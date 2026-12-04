@@ -4,6 +4,8 @@ Bijgehouden sinds SEO-ronde 2 (3 dec 2026). Bron: `seo-ronde-2/paginas.json` in 
 
 Regels (memory seo-internal-anchor-text-rules, ARCHITECTUUR besluit 6): elk anker staat maar één keer op de hele site, 3 tot 5 woorden, beschrijft de bestemming, staat alleen in de lopende tekst (niet in menu, footer, kop of kruimelpad), geen merknaam en geen kale exacte zoekterm. Een pagina linkt omhoog naar haar ouder en omlaag naar haar eigen kinderen, niet opzij.
 
+Kennisbankartikelen (besluit 4 dec 2026): een artikel staat buiten de dienstenboom. Naast de link omhoog naar zijn ouder mag het naar een case, de calculator en andere kennisbankartikelen linken (REGELS-SCHRIJVER vraagt minstens 3 interne links); ook die ankers staan hier, uniek.
+
 Werkwijze: voeg je een link in de tekst toe, zet hem hier eerst bij en controleer dat het anker nog niet in de tabel staat. Menu, footer, knoppen en kruimelpaden horen niet in dit register.
 
 Kolom "Al op de site": komt dezelfde tekst al voor als linktekst in `app/` of `components/` (gemeten op branch seo/r2-sitebreed, 3 dec 2026). "nee" is goed.
@@ -54,6 +56,9 @@ Kolom "Al op de site": komt dezelfde tekst al voor als linktekst in `app/` of `c
 | 42 | Bedrijfsprofiel en site van Eykelenboom | /diensten/google-bedrijfsprofiel-optimaliseren | /cases/hovenier-eykelenboom | ja | nee |
 | 43 | zelf je Bedrijfsprofiel optimaliseren | /diensten/google-bedrijfsprofiel-optimaliseren | /kennisbank/google-bedrijfsprofiel-optimaliseren | ja | nee |
 | 43b | je profiel voor je inrichten | /kennisbank/google-bedrijfsprofiel-optimaliseren | /diensten/google-bedrijfsprofiel-optimaliseren | ja | nee |
+| 43c | de case van Van Esch Gevelrestauratie | /kennisbank/google-bedrijfsprofiel-optimaliseren | /cases/van-esch-gevelrestauratie | ja | nee |
+| 43d | wat lokale SEO is | /kennisbank/google-bedrijfsprofiel-optimaliseren | /kennisbank/wat-is-lokale-seo | ja | nee |
+| 43e | de calculator voor websitekosten | /kennisbank/google-bedrijfsprofiel-optimaliseren | /website-kosten-calculator | ja | nee |
 | 44 | lokale SEO als geheel | /diensten/technische-seo | /diensten/lokale-seo | ja | nee |
 | 45 | overstap van de Van Esch-site | /diensten/technische-seo | /cases/van-esch-gevelrestauratie | ja | nee |
 | 46 | eenmalige basis voor lokale SEO | /diensten/seo-uitbesteden | /diensten/lokale-seo | ja | nee |

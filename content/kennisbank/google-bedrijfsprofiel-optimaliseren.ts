@@ -56,7 +56,9 @@ import type { Artikel } from "@/lib/kennisbank/types";
    - geen wegingsfactoren of percentages die Google niet publiceert
      ("de hoofdcategorie telt het zwaarst" staat in het AI-overzicht,
      niet in de documentatie van Google, dus niet als eigen claim)
-   - geen bedrag voor doorlopend profielbeheer (staat niet in de calculator)
+   - bedrag doorlopende SEO: vanaf €499 per maand, alleen op sites die we bouwen
+     (vault werkwijze/05 r34; Luca F2 en F4, 4 dec 2026;
+     lib/diensten/google-bedrijfsprofiel-optimaliseren.ts r185)
    - de twee Google Ads-vragen uit 'Mensen vragen ook': ander onderwerp
    - geen belofte over posities of over hoe snel je iets merkt
    ============================================================ */
@@ -113,7 +115,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Dat zagen we bij R. van Esch Gevelrestauratie in Liempde. Vóór we begonnen stond er geen enkele dienst in het profiel. Google kende het bedrijf wel, maar het specialistische werk, zoals scheurherstel en knipvoeg, stond nergens in het profiel. Google kon dus niet weten dat het bedrijf dat werk doet.",
+        "Dat zagen we bij R. van Esch Gevelrestauratie in Liempde. Voordat we begonnen stond er geen enkele dienst in het profiel. Google kende het bedrijf wel, maar het specialistische werk, zoals scheurherstel en knipvoeg, stond nergens in het profiel. Google kon dus niet weten dat het bedrijf dat werk doet.",
     },
     {
       type: "alinea",
@@ -154,7 +156,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Wat er bewust níet staat, telt net zo hard. De eigenaar wilde niet gevonden worden als voegbedrijf, omdat dat woord vooral nieuwbouw aantrekt. Dat woord staat dus nergens, niet op de site en niet in het profiel.",
+        "Wat er bewust níet staat, telt net zo zwaar. De eigenaar wilde niet gevonden worden als voegbedrijf, omdat dat woord vooral nieuwbouw aantrekt. Dat woord staat dus nergens, niet op de site en niet in het profiel.",
     },
     {
       type: "alinea",
@@ -172,7 +174,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Foto's van je eigen werk. Google zegt het zelf: laat met foto's zien wat je aanbiedt. Een stockfoto van een lachende bouwvakker vertelt hem niets. Een gevel die jij hebt hersteld wel.",
+        "Foto's van je eigen werk. Google zegt het zelf: laat met foto's zien wat je aanbiedt. Een stockfoto van een lachende bouwvakker vertelt een klant niets. Een gevel die jij hebt hersteld wel.",
     },
     {
       type: "alinea",
@@ -209,7 +211,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Daarom is je profiel bij ons een onderdeel van de lokale SEO-basis, en geen los klusje. Lees hoe we [je profiel voor je inrichten](/diensten/google-bedrijfsprofiel-optimaliseren). Wil je eerst het grotere plaatje, lees dan [wat lokale SEO is en hoe het werkt](/kennisbank/wat-is-lokale-seo).",
+        "Daarom is je profiel bij ons een onderdeel van de lokale SEO-basis, en geen los klusje. Lees hoe we [je profiel voor je inrichten](/diensten/google-bedrijfsprofiel-optimaliseren). Wil je eerst het grotere plaatje, lees dan [wat lokale SEO is](/kennisbank/wat-is-lokale-seo).",
     },
 
     { type: "kop", id: "volgorde", tekst: "In welke volgorde pak je het aan?" },
@@ -241,7 +243,7 @@ export const googleBedrijfsprofielOptimaliseren: Artikel = {
     {
       type: "alinea",
       tekst:
-        "Laat je bij ons een site bouwen, dan zit een ingericht Google Bedrijfsprofiel in de bouwprijs. Het hoort bij de lokale SEO-basis van elke website die we maken, samen met gestructureerde data en lokale vermeldingen. Wat er niet in zit, is het doorlopende werk daarna: berichten plaatsen, nieuwe foto's, blijven bijsturen. Dat is een los abonnement, vanaf €499 per maand, als je het wilt. Wat de bouw zelf kost, reken je uit met [de calculator voor websitekosten](/website-kosten-calculator).",
+        "Laat je bij ons een site bouwen, dan zit een ingericht Google Bedrijfsprofiel in de bouwprijs. Het hoort bij de lokale SEO-basis van elke website die we maken, samen met gestructureerde data en lokale vermeldingen. Wat er niet in zit, is het doorlopende werk daarna: berichten plaatsen, nieuwe foto's, blijven bijsturen. Dat is doorlopende SEO: een los abonnement voor sites die wij bouwen, vanaf €499 per maand, als je het wilt. Wat de bouw zelf kost, reken je uit met [de calculator voor websitekosten](/website-kosten-calculator).",
     },
   ],
   faq: [
