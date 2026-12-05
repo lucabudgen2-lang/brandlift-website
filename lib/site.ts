@@ -376,6 +376,17 @@ export const casesHead = {
 
 export const cases = [
   {
+    id: "wurms",
+    client: "Wurms Uitvaartzorg",
+    sector: "Uitvaartzorg / stervensbegeleiding",
+    challenge: "Bovenaan in de eigen wijk, maar daarbuiten onvindbaar, met een site zonder één pagina over een dienst.",
+    direction: "Onderzoek, Google-profiel en 38 rustige pagina's in hun bestaande merk, gebouwd rond dag en nacht bereikbaar.",
+    href: "/cases/wurms-uitvaartzorg",
+    logo: "/logos/wurms.png",
+    url: "wurmsuitvaartzorg.nl",
+    photo: "/images/cases/wurms/site-home.jpg",
+  },
+  {
     id: "van-esch",
     client: "R. van Esch Gevelrestauratie",
     sector: "Gevelrestauratie / monumenten",

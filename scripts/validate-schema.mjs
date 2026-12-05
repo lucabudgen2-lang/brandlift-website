@@ -18,7 +18,7 @@ const ROUTES = [
   "/website-laten-maken-rotterdam",
   "/website-laten-maken-eindhoven", "/website-laten-maken-utrecht",
   "/website-laten-maken-amsterdam", "/website-laten-maken-delft", "/seo-den-haag",
-  "/cases", "/cases/hovenier-eykelenboom", "/cases/giorgi-and-the-gents",
+  "/cases", "/cases/hovenier-eykelenboom", "/cases/giorgi-and-the-gents", "/cases/wurms-uitvaartzorg",
   "/voorbeelden", "/voor-wie", "/voor-wie/vakbedrijven", "/voor-wie/premium",
   "/werkwijze", "/over-brandlift", "/contact", "/kennisbank",
   "/kennisbank/wat-is-lokale-seo",

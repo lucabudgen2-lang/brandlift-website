@@ -25,6 +25,9 @@ export function Cases({
   showHeader?: boolean;
   showAllLink?: boolean;
 } = {}) {
+  /* Als getal, niet als vaste tuplelengte: anders weigert TypeScript
+     de vergelijking met 5 zodra er een case bij of af gaat. */
+  const aantal: number = cases.length;
   return (
     <section id="cases" className="on-light relative pt-20 pb-12 md:pt-28 md:pb-16">
       <Container>
@@ -53,7 +56,7 @@ export function Cases({
             (zes-koloms raster); anders twee kolommen. */}
         <div
           className={`${showHeader ? "mt-14" : ""} grid gap-6 md:grid-cols-2 lg:gap-7 ${
-            cases.length === 5 ? "lg:grid-cols-6" : cases.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-2"
+            aantal === 5 ? "lg:grid-cols-6" : aantal % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-2"
           }`}
         >
           {cases.map((c, i) => {
@@ -68,7 +71,7 @@ export function Cases({
               <Reveal
                 key={c.id}
                 delay={(i % 3) * 0.08}
-                className={`h-full ${cases.length === 5 ? (i === 0 ? "md:col-span-2 lg:col-span-3" : i === 1 ? "lg:col-span-3" : "lg:col-span-2") : ""}`}
+                className={`h-full ${aantal === 5 ? (i === 0 ? "md:col-span-2 lg:col-span-3" : i === 1 ? "lg:col-span-3" : "lg:col-span-2") : ""}`}
               >
                 <Card
                   {...cardHref}
