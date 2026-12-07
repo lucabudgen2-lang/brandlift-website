@@ -109,6 +109,7 @@ export const megaNav: NavItem[] = [
     href: "/cases",
     overview: "Alle cases",
     pages: [
+      { label: "Wurms Uitvaartzorg", href: "/cases/wurms-uitvaartzorg", desc: "Uitvaartzorg / stervensbegeleiding" },
       { label: "Van Esch Gevelrestauratie", href: "/cases/van-esch-gevelrestauratie", desc: "Gevelrestauratie / monumenten" },
       { label: "Hovenier Eykelenboom", href: "/cases/hovenier-eykelenboom", desc: "Hoveniers / groenvoorziening" },
       { label: "Giorgi & The Gents", href: "/cases/giorgi-and-the-gents", desc: "Live muziek / bruiloften en bedrijfsfeesten" },
