@@ -13,7 +13,7 @@ import { caseSchema } from "@/lib/schema";
 import {
   caseVanEsch as c, IMG, kort, opleveringen, fases, oudeSite, analysePunten, onboardingStats,
   onboardingKoppelingen, onderzoekStats, woordenWel, woordenNiet, profielStats, merkKleuren,
-  merkPaginas, eigenElementen, lighthouse, pijlers, samenwerkingStats,
+  merkPaginas, eigenElementen, lighthouse, pijlers, samenwerkingStats, rudy, videoHoofdstukken,
 } from "@/lib/cases/vanesch";
 import { BrowserFrame, PhoneFrame } from "@/components/cases/giorgi/Frames";
 import { FaseRail } from "@/components/cases/giorgi/FaseRail";
@@ -36,7 +36,7 @@ const PATH = `/cases/${c.slug}`;
 
 export const metadata = buildPageMetadata({
   title: c.metaTitle,
-  description: c.metaDescription,
+  description: rudy.video ? c.metaDescriptionMetVideo : c.metaDescription,
   path: PATH,
   type: "article",
 });
@@ -72,12 +72,33 @@ function StatGrid({ items, tone }: { items: readonly { n: string; label: string 
 export default function Page() {
   const schema = caseSchema({
     headline: c.h1,
-    description: c.metaDescription,
+    description: rudy.video ? c.metaDescriptionMetVideo : c.metaDescription,
     path: PATH,
     image: `${IMG}/site-home.jpg`,
-    datePublished: c.updated,
+    datePublished: c.published,
+    dateModified: c.updated,
     crumbs,
     clientName: c.client,
+    /* alleen als de video echt op de pagina staat (rudy.video gevuld) */
+    ...(rudy.video
+      ? {
+          video: {
+            name: rudy.video.titel,
+            description: rudy.video.beschrijving,
+            thumbnail: rudy.video.poster,
+            uploadDate: rudy.video.uploadDate,
+            duration: rudy.video.duur,
+            embedUrl: `https://www.youtube-nocookie.com/embed/${rudy.video.youtubeId}`,
+            transcript: videoHoofdstukken.map((h) => h.tekst).join(" "),
+            clips: videoHoofdstukken.map((h, i) => ({
+              name: h.naam,
+              start: h.t,
+              end: videoHoofdstukken[i + 1]?.t ?? rudy.video!.seconden,
+              url: `https://www.youtube.com/watch?v=${rudy.video!.youtubeId}&t=${h.t}s`,
+            })),
+          },
+        }
+      : {}),
   });
 
   return (

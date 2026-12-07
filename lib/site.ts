@@ -724,14 +724,14 @@ export const aboutFaqs = [
 /* ── Google-reviews (echt, verbatim overgenomen) ── */
 export const reviews = {
   /* Stand van het Google-bedrijfsprofiel, opgehaald via DataForSEO op
-     27 nov 2026: 4,7 uit 15 reviews. Hieronder alle 14 reviews met vijf
+     7 dec 2026: 4,8 uit 17 reviews. Hieronder alle 16 reviews met vijf
      sterren, letterlijk. De ene review met één ster (17 nov, over een
      ongevraagde e-mail) staat niet op de site (Luca 24 nov), maar telt
      wel mee in score en aantal: die moeten gelijk zijn aan wat Google laat
-     zien. Sebastiaan, Max, Maud en Rudy staan vooraan: klanten uit de cases. */
+     zien. Sebastiaan, Max, Maud, Rudy en Marcel staan vooraan: klanten uit de cases. */
   source: "Google",
-  rating: 4.7,
-  count: 15,
+  rating: 4.8,
+  count: 17,
   items: [
     {
       /* Van de klant uit de case zelf. Woordelijk overgenomen van het
@@ -767,6 +767,21 @@ export const reviews = {
       text: "Brandlift heeft voor mijn bedrijf R. van Esch Gevelrestauratie uit Liempde (Noord-Brabant) een nieuwe website en huisstijl gemaakt. Tevens is mijn Google bedrijfsprofiel helemaal aangepast, zodat alles optimaal samenwerkt.\nHet contact met Luca was meteen vanaf de eerste kennismaking prettig, omdat hij goed luistert wat voor mij belangrijk is en wat ik wil bereiken met de nieuwe website.\nOok nadat de website klaar is, wordt er goed naar de feedback geluisterd zodat je 100% tevreden bent.\nKortom...een topbedrijf!",
     },
     {
+      /* 4 dec 2026, klant Wurms Uitvaartzorg. Letterlijk, met zijn
+         eigen alinea's. */
+      name: "Marcel Wurms",
+      role: "Wurms Uitvaartzorg, Den Haag",
+      stars: 5,
+      text: "Luca van Brandlift heeft voor ons familiebedrijf in Den Haag een nieuwe website gemaakt en alle teksten geschreven. We wilden een website waarop families meteen voelen wie we zijn en hoe we hen begeleiden bij een afscheid. Dat heeft hij mooi vertaald naar een warme, rustige site die echt bij ons past.\n\nDe samenwerking was heel prettig: Luca luisterde goed, dacht mee en gaf ons de ruimte om aan te geven wat we belangrijk vonden. Vooral de teksten voelen eigen, alsof we zelf aan het woord zijn. We zijn blij met het resultaat en raden Luca en Brandlift van harte aan. Bedankt, Luca!",
+    },
+    {
+      /* 27 nov 2026. Letterlijk. */
+      name: "Ruben Calabrese",
+      role: "",
+      stars: 5,
+      text: "Via Brandlift een nieuwe website laten maken en het resultaat heeft echt mijn verwachtingen overtroffen. Ben zelf totaal niet thuis in dit soort dingen, maar ze hebben eigenlijk alles uit handen genomen en kwamen met ideeën waar ik zelf nooit op was gekomen. Je merkt aan alles dat ze weten wat ze doen en oog hebben voor de kleinste details. Ook het contact was gewoon heel prettig en persoonlijk. Ontzettend blij met het eindresultaat en zou ze zonder twijfel aanraden aan andere ondernemers!",
+    },
+    {
       name: "Charlotte Schuller",
       role: "Local Guide",
       stars: 5,
@@ -794,13 +809,13 @@ export const reviews = {
       name: "Steven de Oude",
       role: "",
       stars: 5,
-      text: "Wij hebben Brandlift ingeschakeld voor het vernieuwen van onze website en zijn erg tevreden met het resultaat. Vanaf het eerste contact werd er goed meegedacht over hoe we onze renovatieprojecten professioneel konden presenteren en meer aanvragen uit de regio Rotterdam konden genereren. De communicatie verliep snel en duidelijk, afspraken werden nagekomen en aanpassingen werden netjes verwerkt. De nieuwe website ziet er modern uit, werkt goed op mobiel en past veel beter bij de kwaliteit van ons werk. We merken dat potentiële klanten nu sneller vertrouwen in ons bedrijf hebben. Zeker een aanrader voor ondernemers die hun online uitstraling serieus willen verbeteren.",
+      text: "Wij hebben Brandlift ingeschakeld voor het vernieuwen van onze website en zijn erg tevreden met het resultaat. Vanaf het eerste contact werd er goed meegedacht over hoe we onze renovatieprojecten professioneel konden presenteren en meer aanvragen uit de regio Rotterdam konden genereren.\n\nDe communicatie verliep snel en duidelijk, afspraken werden nagekomen en aanpassingen werden netjes verwerkt. De nieuwe website ziet er modern uit, werkt goed op mobiel en past veel beter bij de kwaliteit van ons werk.\n\nWe merken dat potentiële klanten nu sneller vertrouwen in ons bedrijf hebben. Zeker een aanrader voor ondernemers die hun online uitstraling serieus willen verbeteren.",
     },
     {
       name: "Lo Bo",
       role: "Local Guide",
       stars: 5,
-      text: "We waren al een tijdje toe aan een nieuwe website en zijn via via bij Brandlift terechtgekomen. Vanaf het begin verliep het contact prettig en werd er goed geluisterd naar wat voor ons als dakdekkersbedrijf belangrijk is. De website is duidelijk, professioneel en vooral makkelijk voor klanten om snel contact op te nemen. Ook onze projecten komen nu veel beter naar voren dan op onze oude site. Het is erg mooi geworden. Fijne samenwerking, korte lijntjes en gewoon goed werk. We zijn erg blij met het resultaat.",
+      text: "We waren al een tijdje toe aan een nieuwe website en zijn via via bij Brandlift terechtgekomen. Vanaf het begin verliep het contact prettig en werd er goed geluisterd naar wat voor ons als dakdekkersbedrijf belangrijk is!!\n\nDe website is duidelijk, professioneel en vooral makkelijk voor klanten om snel contact op te nemen. Ook onze projecten komen nu veel beter naar voren dan op onze oude site. Het is erg mooi geworden..\n\nFijne samenwerking, korte lijntjes en gewoon goed werk. We zijn erg blij met het resultaat.",
     },
     {
       name: "Jonathan Krispijn",
@@ -831,7 +846,7 @@ export const reviews = {
 
 /* De Google-score als tekst ("4,7"), voor chips en lopende tekst. Komt
    altijd uit `reviews`, zodat er nergens een ander cijfer staat dan op
-   Google. Aantal vijfsterrenreviews erbij voor "13 van de 14". */
+   Google. Aantal vijfsterrenreviews erbij voor "16 van de 17". */
 export const reviewScore = reviews.rating.toFixed(1).replace(".", ",");
 export const reviewsVijfSterren = reviews.items.filter((r) => r.stars === 5).length;
 
