@@ -577,6 +577,7 @@ export function caseSchema(opts: {
   path: string;
   image: string;
   datePublished: string;
+  dateModified?: string;
   crumbs: Crumb[];
   clientName?: string;
   /* Alleen invullen als er echt een video op de pagina staat. Google
@@ -590,6 +591,11 @@ export function caseSchema(opts: {
     uploadDate: string;
     duration: string;
     embedUrl: string;
+    /* optioneel (Van Esch, 7 dec 2026): hoofdstukken als Clip, zodat Google
+       "belangrijke momenten" kan tonen, en de letterlijke tekst van de video */
+    contentUrl?: string;
+    clips?: { name: string; start: number; end: number; url: string }[];
+    transcript?: string;
   };
 }) {
   const graph: Record<string, unknown>[] = [
@@ -607,7 +613,7 @@ export function caseSchema(opts: {
       description: opts.description,
       image: `${site.url}${opts.image}`,
       datePublished: opts.datePublished,
-      dateModified: opts.datePublished,
+      dateModified: opts.dateModified ?? opts.datePublished,
       author: { "@id": FOUNDER },
       publisher: { "@id": ORG },
       mainEntityOfPage: { "@id": `${site.url}${opts.path}#webpage` },
@@ -630,6 +636,19 @@ export function caseSchema(opts: {
       uploadDate: opts.video.uploadDate,
       duration: opts.video.duration,
       embedUrl: opts.video.embedUrl,
+      ...(opts.video.contentUrl ? { contentUrl: opts.video.contentUrl } : {}),
+      ...(opts.video.transcript ? { transcript: opts.video.transcript } : {}),
+      ...(opts.video.clips?.length
+        ? {
+            hasPart: opts.video.clips.map((c) => ({
+              "@type": "Clip",
+              name: c.name,
+              startOffset: c.start,
+              endOffset: c.end,
+              url: c.url,
+            })),
+          }
+        : {}),
       publisher: { "@id": ORG },
       inLanguage: LANG,
       ...(opts.clientName

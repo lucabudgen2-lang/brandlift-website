@@ -6,7 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
-import { IMG, rudy } from "@/lib/cases/vanesch";
+import { IMG, rudy, videoHoofdstukken } from "@/lib/cases/vanesch";
 import { reviews } from "@/lib/site";
 import { SKYLINE_PATHS, SKYLINE_VIEWBOX as V } from "./skyline-paths";
 
@@ -20,21 +20,34 @@ import { SKYLINE_PATHS, SKYLINE_VIEWBOX as V } from "./skyline-paths";
    echte werk (de review via lib/site.ts, net als bij de andere cases).
    ============================================================ */
 
-function YouTubeFacade({ id, titel }: { id: string; titel: string }) {
-  const [aan, setAan] = useState(false);
+const mmss = (t: number) => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`;
+
+/* Klik-om-te-laden (zelfde patroon als de andere video op de site): tot de klik alleen een
+   next/image-poster, geen YouTube-scripts of cookies. `start` komt van
+   de hoofdstukknoppen eronder. */
+function YouTubeFacade({ id, titel, poster, duur, start, keer, aan, onStart }: {
+  id: string; titel: string; poster: string; duur: string; start: number; keer: number; aan: boolean; onStart: () => void;
+}) {
   return (
-    <div className="relative aspect-video overflow-hidden chamf chamf-lg border border-[var(--color-line-strong)] bg-black">
+    <div id="rudy-video" className="relative aspect-video scroll-mt-28 overflow-hidden chamf chamf-lg border border-[var(--color-line-strong)] bg-black">
       {aan ? (
         <iframe
-          src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1`}
+          key={`${start}-${keer}`}
+          src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&start=${start}`}
           title={titel}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowFullScreen
           className="absolute inset-0 h-full w-full"
         />
       ) : (
-        <button type="button" onClick={() => setAan(true)} className="group absolute inset-0" aria-label={`Speel de video af: ${titel}`}>
-          <Image src={`${IMG}/foto-rudy-portret.jpg`} alt="" fill sizes="(max-width: 1024px) 92vw, 760px" className="object-cover opacity-80" />
+        <button type="button" onClick={onStart} className="group absolute inset-0" aria-label={`Speel de video af: ${titel} (${duur})`}>
+          <Image src={poster} alt="Rudy van Esch vertelt in een videogesprek over zijn nieuwe website" fill sizes="(max-width: 1024px) 92vw, 760px" className="object-cover transition-transform duration-500 ease-[cubic-bezier(.22,.61,.36,1)] group-hover:scale-[1.02]" />
+          <span className="absolute inset-0 bg-gradient-to-t from-s0/55 via-transparent to-transparent" />
+          {/* rechtsonder: boven in de poster staan al KLANTVERHAAL en het Brandlift-logo */}
+          <span className="absolute bottom-4 right-4 inline-flex items-center gap-2 chamf-sm bg-s0/60 px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.09em] text-g100 backdrop-blur-sm">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ff4444]" />
+            Video · {duur}
+          </span>
           <span className="absolute left-1/2 top-1/2 grid h-20 w-20 -translate-x-1/2 -translate-y-1/2 place-items-center chamf chamf-sm bg-blue shadow-[0_18px_50px_-12px_rgba(1,48,253,0.9)] transition-transform duration-300 group-hover:scale-105">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden>
               <path d="M8 5v14l11-7Z" />
@@ -42,6 +55,48 @@ function YouTubeFacade({ id, titel }: { id: string; titel: string }) {
           </span>
         </button>
       )}
+    </div>
+  );
+}
+
+/* Hoofdstukken en de letterlijke tekst van de video. De tekst staat in de
+   HTML (ook dichtgeklapt): leesbaar voor wie niet kan of wil kijken, en
+   voor Google. Woord voor woord de ondertiteling, niets geredigeerd. */
+function Hoofdstukken({ onKies }: { onKies: (t: number) => void }) {
+  return (
+    <div className="mt-10">
+      <p className="text-[0.66rem] font-bold uppercase tracking-[0.14em] text-g400">Hoofdstukken</p>
+      <ol className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        {videoHoofdstukken.map((h) => (
+          <li key={h.t}>
+            <button
+              type="button"
+              onClick={() => onKies(h.t)}
+              className="group flex w-full items-baseline gap-3 chamf-sm border border-white/10 bg-white/[0.03] px-4 py-3 text-left transition-colors hover:border-blue/60 hover:bg-blue/10"
+            >
+              <span className="font-mono text-[0.8rem] font-semibold text-blue-text">{mmss(h.t)}</span>{" "}
+              <span className="text-[0.92rem] leading-snug text-g200 group-hover:text-paper">{h.naam}</span>
+            </button>
+          </li>
+        ))}
+      </ol>
+      <details className="group mt-6 chamf chamf-lg border border-white/10 bg-white/[0.03]">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-[0.95rem] font-semibold text-paper md:px-6">
+          Lees de video na: wat Rudy zegt, woord voor woord
+          <span aria-hidden className="text-blue-text transition-transform group-open:rotate-45">+</span>
+        </summary>
+        <div className="space-y-6 border-t border-white/10 px-5 py-6 md:px-6">
+          {videoHoofdstukken.map((h) => (
+            <section key={h.t}>
+              <h3 className="flex items-baseline gap-3 font-display text-base font-extrabold text-paper">
+                <span className="font-mono text-[0.78rem] font-semibold text-blue-text">{mmss(h.t)}</span>{" "}
+                {h.naam}
+              </h3>
+              <p className="mt-2 max-w-3xl text-[0.98rem] leading-relaxed text-g300">{h.tekst}</p>
+            </section>
+          ))}
+        </div>
+      </details>
     </div>
   );
 }
@@ -145,6 +200,15 @@ function ReviewEcht({ naam, datum }: { naam: string; datum: string }) {
 }
 
 export function RudyAanHetWoord() {
+  const [aan, setAan] = useState(false);
+  const [start, setStart] = useState(0);
+  const [keer, setKeer] = useState(0); // zelfde hoofdstuk nog eens kiezen laadt de speler opnieuw
+  const kies = (t: number) => {
+    setStart(t);
+    setKeer((k) => k + 1);
+    setAan(true);
+    document.getElementById("rudy-video")?.scrollIntoView({ behavior: "smooth", block: "center" });
+  };
   return (
     <section id="rudy" className="relative scroll-mt-28 overflow-hidden bg-s0 py-20 md:py-28">
       <div className="pointer-events-none absolute inset-0 grid-lines opacity-20" />
@@ -161,18 +225,28 @@ export function RudyAanHetWoord() {
           />
           <Reveal delay={0.12}>
             <p className="mt-6 text-lg leading-relaxed text-g300">
-              Wat wij over een traject zeggen, weegt minder dan wat de klant erover zegt. Hieronder Rudy&apos;s
-              eigen review op Google, woord voor woord. Zijn video volgt binnenkort.
+              Wat wij over een traject zeggen, weegt minder dan wat de klant erover zegt.{" "}
+              {rudy.video
+                ? "Hieronder vertelt Rudy in drie minuten hoe het traject voor hem ging, en zijn eigen review op Google, woord voor woord."
+                : "Hieronder Rudy's eigen review op Google, woord voor woord. Zijn video volgt binnenkort."}
             </p>
           </Reveal>
         </div>
 
         <div className="mt-12 grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-          <Reveal delay={0.1}>{rudy.video ? <YouTubeFacade id={rudy.video.youtubeId} titel={rudy.video.titel} /> : <VideoVolgt />}</Reveal>
+          <Reveal delay={0.1}>
+            {rudy.video ? (
+              <YouTubeFacade id={rudy.video.youtubeId} titel={rudy.video.titel} poster={rudy.video.poster} duur={rudy.video.duurLabel}
+                start={start} keer={keer} aan={aan} onStart={() => setAan(true)} />
+            ) : (
+              <VideoVolgt />
+            )}
+          </Reveal>
           <Reveal delay={0.16}>
             {rudy.review ? <ReviewEcht naam={rudy.review.naam} datum={rudy.review.datum} /> : <ReviewVolgt />}
           </Reveal>
         </div>
+        {rudy.video && <Hoofdstukken onKies={kies} />}
       </Container>
     </section>
   );

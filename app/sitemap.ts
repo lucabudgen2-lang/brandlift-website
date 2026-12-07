@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/metadata";
 import { liveArtikelen } from "@/content/kennisbank";
+import { rudy } from "@/lib/cases/vanesch";
 
 /* Alle indexeerbare routes.
 
@@ -50,7 +51,7 @@ const DATES: Record<string, string> = {
   "/cases": "2026-11-24",
   "/cases/hovenier-eykelenboom": "2026-07-10",
   "/cases/giorgi-and-the-gents": "2026-09-29",
-  "/cases/van-esch-gevelrestauratie": "2026-11-24",
+  "/cases/van-esch-gevelrestauratie": "2026-12-07",
   "/voorbeelden": "2026-07-13",
   "/voor-wie": "2026-07-17",
   "/voor-wie/vakbedrijven": "2026-12-03",
@@ -113,7 +114,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/cases", 0.7),
     entry("/cases/hovenier-eykelenboom", 0.7),
     entry("/cases/giorgi-and-the-gents", 0.7),
-    entry("/cases/van-esch-gevelrestauratie", 0.7),
+    {
+      ...entry("/cases/van-esch-gevelrestauratie", 0.7),
+      /* videositemap: alleen als de video echt op de pagina staat */
+      ...(rudy.video
+        ? {
+            videos: [
+              {
+                title: rudy.video.titel,
+                description: rudy.video.beschrijving,
+                thumbnail_loc: absoluteUrl(rudy.video.poster),
+                player_loc: `https://www.youtube-nocookie.com/embed/${rudy.video.youtubeId}`,
+                duration: rudy.video.seconden,
+                publication_date: rudy.video.uploadDate,
+              },
+            ],
+          }
+        : {}),
+    },
     entry("/voorbeelden", 0.7),
     entry("/voor-wie", 0.7),
     entry("/voor-wie/vakbedrijven", 0.8),
