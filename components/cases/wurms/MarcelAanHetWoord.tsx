@@ -21,6 +21,38 @@ const STERREN = [
   [55, 64, 1], [63, 22, 1.5], [71, 84, 1.2], [82, 44, 1], [91, 12, 1.6], [95, 70, 1.1],
 ] as const;
 
+/* De videotestimonial komt nog (Luca 7 dec: "mag staan als komt binnenkort").
+   Eerlijk leeg: geen nepspeler, geen poster met een gezicht, niets in het schema. */
+function VideoKomt() {
+  return (
+    <div
+      className="relative mt-10 aspect-video max-w-md overflow-hidden chamf chamf-lg border"
+      style={{ background: NACHT_DIEP, borderColor: "rgba(243,227,211,0.14)" }}
+    >
+      <svg viewBox="-70 -60 140 120" className="absolute -right-4 bottom-2 h-[62%] w-auto opacity-25" aria-hidden>
+        <path d={vlinderPad()} fill="none" stroke={OUDROZE} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+      <div className="relative flex h-full flex-col justify-center p-6 sm:p-8">
+        <span
+          className="grid h-12 w-12 place-items-center chamf chamf-sm border"
+          style={{ borderColor: "rgba(243,227,211,0.3)", color: "rgba(243,227,211,0.6)" }}
+          aria-hidden
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7Z" />
+          </svg>
+        </span>
+        <p className="mt-4 text-[0.66rem] font-bold uppercase tracking-[0.14em]" style={{ color: OUDROZE }}>
+          Video · komt binnenkort
+        </p>
+        <p className="mt-2 max-w-xs font-display text-lg font-extrabold leading-tight" style={{ color: STERLICHT }}>
+          Het traject, in hun eigen woorden.
+        </p>
+      </div>
+    </div>
+  );
+}
+
 export function MarcelAanHetWoord() {
   const r = reviews.items.find((x) => x.name === marcel.review.naam);
   if (!r) return null;
@@ -52,8 +84,11 @@ export function MarcelAanHetWoord() {
             <Reveal delay={0.12}>
               <p className="mt-6 max-w-md text-lg leading-relaxed" style={{ color: "#E4D8D1" }}>
                 Dat schreef Marcel over de teksten, op {marcel.review.datum}, de dag dat de site live ging. Zijn hele
-                review staat erbij, woord voor woord zoals hij op Google staat.
+                review staat erbij, woord voor woord zoals hij op Google staat. Een video volgt binnenkort.
               </p>
+            </Reveal>
+            <Reveal delay={0.18}>
+              <VideoKomt />
             </Reveal>
           </div>
 
