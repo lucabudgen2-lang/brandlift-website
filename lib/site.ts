@@ -5,6 +5,7 @@
    ============================================================ */
 
 import { SPECTRUM } from "@/lib/calculator";
+import googleStand from "./google-stand.json";
 
 export const site = {
   name: "Brandlift",
@@ -722,16 +723,19 @@ export const aboutFaqs = [
 ] as const;
 
 /* ── Google-reviews (echt, verbatim overgenomen) ── */
+/* Score en aantal komen uit lib/google-stand.json. Dat bestand werkt de
+   wekelijkse reviewcheck op de server bij (systeem/server/reviews-ophalen.py,
+   maandag 07:00) via een PR. Nooit hier hard coderen. */
 export const reviews = {
-  /* Stand van het Google-bedrijfsprofiel, opgehaald via DataForSEO op
-     7 dec 2026: 4,8 uit 17 reviews. Hieronder alle 16 reviews met vijf
-     sterren, letterlijk. De ene review met één ster (17 nov, over een
+  /* Stand 7 dec 2026: 4,8 uit 17 reviews (DataForSEO). Hieronder alle 16
+     reviews met vijf sterren, letterlijk. Nieuwe reviewteksten komen niet
+     vanzelf: de server zet ze in vault klanten/brandlift-website/reviews. De ene review met één ster (17 nov, over een
      ongevraagde e-mail) staat niet op de site (Luca 24 nov), maar telt
      wel mee in score en aantal: die moeten gelijk zijn aan wat Google laat
      zien. Sebastiaan, Max, Maud, Rudy en Marcel staan vooraan: klanten uit de cases. */
   source: "Google",
-  rating: 4.8,
-  count: 17,
+  rating: googleStand.score,
+  count: googleStand.aantal,
   items: [
     {
       /* Van de klant uit de case zelf. Woordelijk overgenomen van het
