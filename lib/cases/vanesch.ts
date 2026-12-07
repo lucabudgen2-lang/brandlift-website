@@ -29,10 +29,13 @@ export const caseVanEsch = {
   kortNaam: "Van Esch Gevelrestauratie",
   contact: "Rudy van Esch",
   url: "vaneschgevelrestauratie.nl",
-  updated: "2026-11-24",
+  published: "2026-11-24",
+  updated: "2026-12-07",   // video van Rudy toegevoegd
   metaTitle: "Case Van Esch Gevelrestauratie: website, merk en SEO",
   metaDescription:
     "Onderzoek, merkboek, Google-profiel en een website van 20 pagina's voor gevelrestaurateur Rudy van Esch uit Liempde. Het hele traject, stap voor stap.",
+  metaDescriptionMetVideo:
+    "Onderzoek, merkboek, Google-profiel en een website van 20 pagina's voor gevelrestaurateur Rudy van Esch uit Liempde. Met Rudy zelf aan het woord op video.",
   h1: "R. van Esch Gevelrestauratie: een website voor onzichtbaar vakwerk",
 } as const;
 
@@ -328,12 +331,55 @@ export const samenwerkingStats = [
    niets in de reviewdata of het schema. Vul in zodra ze binnen zijn:
    - review: de letterlijke Google-review van Rudy (en zet hem ook in
      lib/site.ts → reviews, dan pakt GoogleReview hem op)
-   - video: YouTube-id + echte duur en uploaddatum (voor caseSchema) */
+   - video: YouTube-id + echte uploaddatum (voor caseSchema)
+
+   Video (7 dec 2026): de 16:9-testimonial (3:06,6; YouTube toont 3:06), door Luca goedgekeurd
+   op 7 dec; toestemming van Rudy bevestigd door Luca (7 dec). Titel = YouTube-titel. Bron: brandlift-reels,
+   public/vanesch/ruw.json. Hoofdstukken = die van de YouTube-beschrijving
+   (out/vanesch-youtube/YOUTUBE.txt); de tekst per hoofdstuk is woord voor
+   woord de ondertiteling van de video, per fragment, zonder ingrepen. */
+const YOUTUBE_ID = "hvwl-xztc2w";          // https://youtu.be/hvwl-xztc2w (kanaal @brandliftnl)
+const YOUTUBE_UPLOAD = "2026-12-07";      // publicatiedatum op YouTube, JJJJ-MM-DD
+
+export const videoHoofdstukken = [
+  { t: 0, naam: "Voorproef", tekst: "Ik vind het sowieso lastig om dingen uit handen te geven. Maar ik vond het heel erg meevallen, moet ik zeggen. Ik denk dat Brandlift vooral heel goed kijkt naar wat de klant wil. Ik zou niet zo graag een concurrent bij jou aanbevelen." },
+  { t: 21, naam: "Wie is Rudy van Esch", tekst: "Ik ben Rudy van Esch, ik ben gevelrestaurateur en ik woon in Liempde, Noord-Brabant. Ik probeer mijn werk eigenlijk altijd zo uit te voeren dat mijn werk onzichtbaar is. Dus kleine herstellingen onzichtbaar restaureren." },
+  { t: 37, naam: "Waarom een nieuwe website", tekst: "Tegenwoordig heb je brede beeldschermen. Mijn website was voornamelijk smal. En aan de zijkant opgevuld met de foto. En alleen in het midden kun je dan je tekst en je foto's kwijt." },
+  { t: 52, naam: "Waarom Brandlift", tekst: "En jouw verhaal sprak me wel aan. Ook met de vindbaarheid beter maken, goed bedrijfsprofiel, al die zaken." },
+  { t: 62, naam: "Het traject", tekst: "Ik vind het sowieso lastig om dingen uit handen te geven. Dus ik vind het ook niet erg om dingen zelf te doen. Maar ik vond het heel erg meevallen, moet ik zeggen. Dus ik heb het gewoon op me af laten komen. En dat was gewoon goed bevallen." },
+  { t: 76, naam: "Feedback geven op de testversie", tekst: "Het feedback geven was eigenlijk heel makkelijk. Je krijgt gewoon je website te zien. En je kunt op elk gewenst vlak feedback geven. Dus op een foto, op een stukje tekst. Bij de eerste versie van de website had ik al gelijk van, nou ja, dit ziet er wel gewoon goed uit. Ik vind de tijdslijn die erop staat, die vind ik wel erg mooi." },
+  { t: 100, naam: "Google-profiel en NFC-kaartje", tekst: "Leuke toevoeging nog is het NFC-kaartje die ik eigenlijk meteen erbij heb gekregen. Dus na oplevering van een werk, het NFC-kaartje tegen de telefoon van de klant te houden. En zo komen ze gelijk op de reviewscherm." },
+  { t: 117, naam: "Offerte aanvragen, WhatsApp en zelf aanpassen", tekst: "Dus meteen een offerte aanvragen met knoppen om bij de juiste werkzaamheden te komen. En zo krijg ik al meteen een goed beeld van wat de mensen willen. Ik heb nu dus ook een WhatsApp-knop op de website staan. Dus mensen die kunnen gelijk op de WhatsApp-knop klikken en mijn bericht sturen. Ik vind het wel fijn dat ik zelf ook aanpassingen kan doen. En volgens mij werkt het vrij makkelijk. Ik moet het nog eventjes gaan bekijken natuurlijk." },
+  { t: 148, naam: "Zou hij Brandlift aanraden?", tekst: "Ik denk dat Brandlift vooral heel goed kijkt naar wat de klant wil. Wat hij wil bereiken. En hoe daar te komen. Dus ook goed luisteren naar wat ik dan wil. Ik zou niet zo graag een concurrent bij jou aanbevelen. Op het moment als er mensen een website willen laten bouwen of vernieuwen, dan zal ik jou zeker aanbevelen." },
+  { t: 176, naam: "Tot slot", tekst: "Ik neem aan dat ik nu voor de komende tien jaar wel weer gebakken zit, zeg maar." },
+] as const;
+
 export const rudy: {
   review: { naam: string; datum: string } | null;
-  video: { youtubeId: string; titel: string; duur: string; uploadDate: string } | null;
+  video: {
+    youtubeId: string;
+    titel: string;
+    beschrijving: string;
+    duur: string;        // ISO 8601
+    duurLabel: string;   // zoals op het scherm
+    seconden: number;
+    uploadDate: string;
+    poster: string;
+  } | null;
 } = {
   /* geplaatst op Google op 26 nov 2026; de tekst staat in lib/site.ts */
   review: { naam: "Rudy van Esch", datum: "26 november 2026" },
-  video: null,
+  video: YOUTUBE_ID && YOUTUBE_UPLOAD
+    ? {
+        youtubeId: YOUTUBE_ID,
+        titel: "Liever geen concurrent aanbevelen - Rudy, R. van Esch Gevelrestauratie | Brandlift",
+        beschrijving:
+          "Rudy van Esch restaureert gevels van monumentale panden, vanuit Liempde. Hij vertelt hoe het traject met Brandlift voor hem ging: van zijn oude, smalle website naar een nieuwe site, feedback geven op de testversie, zijn Google-bedrijfsprofiel en het NFC-kaartje voor reviews, en het offerteformulier met knoppen en WhatsApp.",
+        duur: "PT3M6S",
+        duurLabel: "3:06",
+        seconden: 186,
+        uploadDate: YOUTUBE_UPLOAD,
+        poster: `${IMG}/rudy-van-esch-video.jpg`,
+      }
+    : null,
 };
