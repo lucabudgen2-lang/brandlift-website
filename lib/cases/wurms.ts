@@ -29,6 +29,13 @@
 
 export const IMG = "/images/cases/wurms";
 
+/* Marcel aan het woord: zijn eigen Google-review op het Brandlift-profiel,
+   geplaatst 4 dec 2026 (DataForSEO-stand 7 dec). De tekst staat letterlijk
+   in lib/site.ts `reviews`; hier alleen naam en datum. */
+export const marcel = {
+  review: { naam: "Marcel Wurms", datum: "4 december 2026" },
+} as const;
+
 export const caseWurms = {
   slug: "wurms-uitvaartzorg",
   client: "Wurms Uitvaartzorg",

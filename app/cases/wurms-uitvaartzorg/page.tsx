@@ -25,6 +25,7 @@ import { KustRaster } from "@/components/cases/wurms/KustRaster";
 import { NachtTijdlijn } from "@/components/cases/wurms/NachtTijdlijn";
 import { LogoBlijftHeel } from "@/components/cases/wurms/LogoBlijftHeel";
 import { DagEnNachtKlok } from "@/components/cases/wurms/DagEnNachtKlok";
+import { MarcelAanHetWoord } from "@/components/cases/wurms/MarcelAanHetWoord";
 
 /* Kop van elke fase: stapnummer + titel uit lib/cases/wurms.ts, zodat
    de rail, het overzicht en de secties dezelfde namen gebruiken. */
@@ -852,6 +853,8 @@ export default function Page() {
           </div>
         </Container>
       </section>
+
+      <MarcelAanHetWoord />
 
       {/* de tijdlijn, van nacht naar ochtend */}
       <section className="relative overflow-hidden bg-s0 py-20 md:py-28">
