@@ -49,6 +49,19 @@ export const showcaseKop = {
   },
 } as const;
 
+/* De galerijversie van dezelfde sectie (components/sections/
+   ProjectenGalerij.tsx): alle bedrijven naast elkaar. Deelt eyebrow en
+   slot met showcaseKop; alleen wat anders is staat hier. */
+export const galerijKop = {
+  regels: ["Onze klanten op een rij.", "Elk met een eigen site."],
+  intro:
+    "Elke site hieronder staat live. Je ziet hem zoals een klant hem ziet: op laptop en op telefoon.",
+  /* naast de intro, alleen op een scherm met muis */
+  hint: "Wijs een telefoon aan. De laptop klapt open en de site scrolt.",
+  vorige: "Vorig bedrijf",
+  volgende: "Volgend bedrijf",
+} as const;
+
 export const showcase: readonly ShowcaseProject[] = [
   {
     id: "rotorswing",

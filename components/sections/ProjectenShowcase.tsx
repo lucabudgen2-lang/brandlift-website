@@ -52,16 +52,16 @@ const TELEFOON_SCHERM = 2.06;
 /* Hoeveel procent van de eigen hoogte een opname hooguit omhoog schuift:
    nooit verder dan zijn onderkant, en nooit zo ver dat het beeld sneller
    gaat dan je kunt volgen. */
-function reisLaptop(p: ShowcaseProject) {
+export function reisLaptop(p: ShowcaseProject) {
   const verhouding = p.desktopHoogte / 1440;
   return Math.min(52 * (3000 / p.desktopHoogte), (1 - LAPTOP_SCHERM / verhouding) * 100 - 1);
 }
-const REIS_TELEFOON = Math.min(40, (1 - TELEFOON_SCHERM / (MOBIEL.hoogte / MOBIEL.breedte)) * 100 - 1);
+export const REIS_TELEFOON = Math.min(40, (1 - TELEFOON_SCHERM / (MOBIEL.hoogte / MOBIEL.breedte)) * 100 - 1);
 
-function altLaptop(p: ShowcaseProject) {
+export function altLaptop(p: ShowcaseProject) {
   return `Homepage van ${p.klant} op een laptop, de website die Brandlift bouwde`;
 }
-function altTelefoon(p: ShowcaseProject) {
+export function altTelefoon(p: ShowcaseProject) {
   return `Dezelfde website van ${p.klant} op een telefoon`;
 }
 
@@ -69,7 +69,7 @@ function altTelefoon(p: ShowcaseProject) {
    clientrender gaan allebei uit van "beweging aan"; pas na het mounten
    lezen we de voorkeur. framer's eigen hook leest hem al tijdens de
    eerste render en geeft dan andere style-attributen dan de server. */
-function useMinderBeweging() {
+export function useMinderBeweging() {
   const [minder, setMinder] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -83,7 +83,7 @@ function useMinderBeweging() {
 
 /* ── de toestellen ─────────────────────────────────────────── */
 
-function Laptop({
+export function Laptop({
   domein,
   children,
   className = "",
@@ -118,7 +118,7 @@ function Laptop({
   );
 }
 
-function Telefoon({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+export function Telefoon({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return (
     <div
       className={`rounded-[15%/7.2%] bg-[#0b0c11] p-[4.2%] shadow-[0_0_0_1px_rgba(255,255,255,0.1)_inset,0_34px_60px_-24px_rgba(0,0,0,0.6),0_18px_40px_-18px_rgba(1,26,138,0.5)] ${className}`}
@@ -213,7 +213,7 @@ function LogoPlaat({ p }: { p: ShowcaseProject }) {
   );
 }
 
-function PijlUit() {
+export function PijlUit() {
   return (
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden className="transition-transform duration-150 group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5">
       <path d="M7 17 17 7M8 7h9v9" />
@@ -317,7 +317,7 @@ type Staat = "actief" | "vorige" | "uit";
 /* Hoe lang de site erover doet om naar beneden te scrollen: een vijfde
    seconde per procent reis, zodat je kunt lezen wat er langskomt, en
    nooit korter dan zeven seconden, zodat een korte site niet wegschiet. */
-function ritDuur(reis: number) {
+export function ritDuur(reis: number) {
   return Math.max(7, reis * 0.2);
 }
 
