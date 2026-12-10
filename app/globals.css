@@ -456,6 +456,30 @@ body {
   }
 }
 
+/* projectenshowcase: de wissel tussen twee klantsites is een schuine snede
+   vanuit de rechterbovenhoek, de afgesneden hoek uit het logo. De eindstand
+   is "volledig zichtbaar", dus zonder animatie staat het beeld er gewoon. */
+@keyframes showcase-snede {
+  from {
+    clip-path: polygon(100% 0, 100% 0, 100% 0);
+  }
+  to {
+    clip-path: polygon(100% 0, -130% 0, 100% 230%);
+  }
+}
+.showcase-snede {
+  animation: showcase-snede 0.75s cubic-bezier(0.22, 0.61, 0.36, 1) 0.07s both;
+}
+span.showcase-snede {
+  animation-delay: 0s;
+}
+.showcase-snede-laat {
+  animation-delay: 0.19s;
+}
+span.showcase-snede-laat {
+  animation-delay: 0.12s;
+}
+
 /* client logos normalized to white silhouettes on dark */
 .logo-white {
   filter: brightness(0) invert(1);

@@ -1,6 +1,7 @@
 import { buildPageMetadata } from "@/lib/metadata";
 import { Hero } from "@/components/sections/Hero";
 import { TrustStrip } from "@/components/sections/TrustStrip";
+import { ProjectenShowcase } from "@/components/sections/ProjectenShowcase";
 import { Problem } from "@/components/sections/Problem";
 import { VoorWie } from "@/components/sections/VoorWie";
 import { LiftSchacht } from "@/components/sections/LiftSchacht";
@@ -54,6 +55,8 @@ export default function Home() {
       />
       <Hero />
       <TrustStrip />
+      {/* het werk zelf, direct onder "wij laten het zien" (showcase/CONCEPT.md) */}
+      <ProjectenShowcase />
       <Problem />
       <BenefitMarquee />
       <LiftSchacht
