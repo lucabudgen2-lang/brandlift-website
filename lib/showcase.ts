@@ -4,7 +4,7 @@
    Alleen echte klanten met een site die live staat. Elke schermopname
    is van de live site zelf, vastgelegd op 10 dec 2026 (desktop 1440
    breed, mobiel 390 breed op dubbele dichtheid). In de desktopopnames
-   van Eykelenboom, De Reizende Kwast en ACG is het reviewblok eruit
+   van Eykelenboom en De Reizende Kwast is het reviewblok eruit
    geknipt, en Giorgi stopt voor de testimonials: geen namen van
    reviewers op onze site.
 
@@ -53,7 +53,7 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "Party Trick",
     kort: "Party Trick",
     meta: ["Utrecht", "Coverband"],
-    regel: "Zes muzikanten, tweetalig. Of je datum nog vrij is, check je al op de eerste pagina.",
+    regel: "Zes muzikanten, tweetalig. Je feestdatum vul je al in op de eerste pagina.",
     domein: "partytrick.nl",
     url: "https://partytrick.nl",
     logo: { src: "/logos/partytrick.svg", breedte: 3665, hoogte: 490, plaat: "donker" },
@@ -64,7 +64,7 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "R. van Esch Gevelrestauratie",
     kort: "Van Esch",
     meta: ["Liempde", "Gevelrestauratie"],
-    regel: "Twintig pagina's die het vak uitleggen, met zijn eigen foto's. De offerte vraag je aan in drie stappen.",
+    regel: "Zijn eigen foto's van monumenten, met voor en na naast elkaar. De offerte vraag je aan in drie stappen.",
     domein: "vaneschgevelrestauratie.nl",
     url: "https://www.vaneschgevelrestauratie.nl",
     logo: { src: "/logos/vanesch.png", breedte: 2382, hoogte: 636, plaat: "licht" },
@@ -76,7 +76,7 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "RotorSwing Holland",
     kort: "RotorSwing",
     meta: ["Jachttechniek", "Engelstalig"],
-    regel: "Elektrische jachtstabilisatoren, met een adviestool die je naar het juiste type leidt.",
+    regel: "Elektrische stabilisatoren voor motorjachten van 12 tot 40 meter, helder uitgelegd.",
     domein: "rotorswing.com",
     url: "https://rotorswing.com",
     logo: { src: "/logos/rotorswing.png", breedte: 509, hoogte: 294, plaat: "donker" },
@@ -87,7 +87,7 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "Hovenier Eykelenboom",
     kort: "Eykelenboom",
     meta: ["Den Haag", "Hovenier"],
-    regel: "Een eigen pagina per dienst en per werkgebied. Het offerteformulier staat direct bovenaan.",
+    regel: "Een eigen pagina per dienst. Het offerteformulier staat direct bovenaan.",
     domein: "hoveniereykelenboom.nl",
     url: "https://hoveniereykelenboom.nl",
     logo: { src: "/logos/eykelenboom.png", breedte: 2100, hoogte: 900, plaat: "licht" },
@@ -99,10 +99,10 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "Wurms Uitvaartzorg",
     kort: "Wurms",
     meta: ["Den Haag", "Uitvaartzorg"],
-    regel: "38 rustige pagina's in hun eigen merk. Het nummer voor dag en nacht staat voorop.",
+    regel: "Rustig en warm, in hun eigen merk. Het nummer voor dag en nacht staat direct bovenaan.",
     domein: "wurmsuitvaartzorg.nl",
     url: "https://wurmsuitvaartzorg.nl",
-    logo: { src: "/logos/wurms.png", breedte: 600, hoogte: 399, plaat: "donker" },
+    logo: { src: "/logos/wurms.png", breedte: 600, hoogte: 399, plaat: "licht" },
     desktopHoogte: 3000,
     case: { href: "/cases/wurms-uitvaartzorg", ankertekst: "Zo ontstond deze uitvaartsite" },
   },
@@ -111,7 +111,7 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "Giorgi & The Gents",
     kort: "Giorgi",
     meta: ["Live band", "Bruiloften en bedrijfsfeesten"],
-    regel: "Een snelle tweetalige site waarop je de band hoort voordat je boekt.",
+    regel: "De band zie en hoor je al in de eerste video. In het Nederlands en het Engels.",
     domein: "giorgiandthegents.nl",
     url: "https://www.giorgiandthegents.nl",
     logo: { src: "/logos/giorgi.png", breedte: 628, hoogte: 704, plaat: "donker" },
@@ -128,16 +128,5 @@ export const showcase: readonly ShowcaseProject[] = [
     url: "https://dereizendekwast-schilders.nl",
     logo: { src: "/logos/reizende-kwast.png", breedte: 612, hoogte: 408, plaat: "donker" },
     desktopHoogte: 2009,
-  },
-  {
-    id: "acg",
-    klant: "Climatisation ACG",
-    kort: "ACG",
-    meta: ["Montréal", "Klimaattechniek"],
-    regel: "Tweetalig, Engels en Frans, voor een markt waar klanten in beide talen zoeken.",
-    domein: "climatisationacg.com",
-    url: "https://climatisationacg.com",
-    logo: { src: "/logos/acg.webp", breedte: 1378, hoogte: 1366, plaat: "donker" },
-    desktopHoogte: 1837,
   },
 ];

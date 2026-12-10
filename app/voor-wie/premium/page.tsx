@@ -517,11 +517,11 @@ export default function Page() {
                 </div>
               </Reveal>
               <Reveal delay={0.26}>
-                {/* Geen link naar een casepagina: dit traject loopt nog en
-                    de uitgebreide case volgt zodra de site live is. */}
+                {/* Geen link naar een casepagina: de site staat live op
+                    rotorswing.com, de uitgebreide case volgt nog. */}
                 <p className="mt-7 inline-flex items-center gap-2.5 chamf-sm border border-[var(--color-line-strong)] bg-s1 px-4 py-2.5 text-sm text-g300">
                   <span className="h-1.5 w-1.5 chamf-sm bg-blue" />
-                  {rotorswing.comingSoonLabel} - de uitgebreide case volgt daarna
+                  Live op {rotorswing.url}. De uitgebreide case volgt nog.
                 </p>
               </Reveal>
             </div>

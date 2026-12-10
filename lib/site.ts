@@ -403,7 +403,7 @@ export const cases = [
     client: "Hovenier Eykelenboom",
     sector: "Hoveniers / groenvoorziening",
     challenge: "Vakwerk dat lokaal te weinig werd gevonden en te weinig aanvragen opleverde.",
-    direction: "Complete website met lokale SEO-structuur per dienst en werkgebied, gebouwd op vindbaarheid.",
+    direction: "Complete website met een lokale SEO-structuur per dienst, gebouwd op vindbaarheid.",
     href: "/cases/hovenier-eykelenboom",
     logo: "/logos/eykelenboom.png",
     url: "hoveniereykelenboom.nl",
@@ -419,11 +419,9 @@ export const cases = [
        opnieuw opgebouwd. RotorSwing blijft wel een echte klant, dus de
        kaart blijft staan - alleen niet meer klikbaar. */
     logo: "/logos/rotorswing.png",
-    url: "rotorswing.nl",
-    /* De site staat nog niet live - toon dat overal waar deze case verschijnt
-       in plaats van een resultaat te suggereren dat er nog niet is. */
-    comingSoon: true,
-    comingSoonLabel: "Website binnenkort live",
+    /* Live op rotorswing.com (Engelstalig) sinds de lancering; de NL- en
+       DE-versie volgen. Geen "binnenkort live" meer (showcase 10 dec). */
+    url: "rotorswing.com",
   },
   {
     id: "giorgi",

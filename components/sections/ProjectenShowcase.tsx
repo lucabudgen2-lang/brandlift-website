@@ -21,7 +21,7 @@ import { cta } from "@/lib/site";
 import { MOBIEL, showcase, showcaseKop, type ShowcaseProject } from "@/lib/showcase";
 
 /* ============================================================
-   PROJECTENSHOWCASE · één scherm, acht zaken.
+   PROJECTENSHOWCASE · één scherm, alle zaken.
 
    Eén laptop en één telefoon blijven staan terwijl je links door de
    klantenlijst scrolt. Per klant wisselt de inhoud van beide toestellen,
@@ -30,7 +30,7 @@ import { MOBIEL, showcase, showcaseKop, type ShowcaseProject } from "@/lib/showc
    rechterbovenhoek: de afgesneden hoek uit het Brandlift-logo.
 
    Opbouw, zodat er zonder JavaScript of animatie niets ontbreekt:
-   - De acht blokken staan in de gewone paginastroom, elk met zijn eigen
+   - De blokken staan in de gewone paginastroom, elk met zijn eigen
      toestellen (onder lg zichtbaar), tekst en link. Dat is de basis.
    - Vanaf lg komt het sticky toneel erbij en gaan de toestellen per
      blok uit. Het toneel is een toevoeging; een <noscript>-regel zet
@@ -176,7 +176,7 @@ function LogoPlaat({ p }: { p: ShowcaseProject }) {
     >
       <Image
         src={p.logo.src}
-        alt={`${p.klant} logo`}
+        alt=""
         width={p.logo.breedte}
         height={p.logo.hoogte}
         sizes="140px"
@@ -285,7 +285,7 @@ function ProjectBlok({ p, actief, reduce }: { p: ShowcaseProject; actief: boolea
   );
 }
 
-/* ── het toneel: één laptop, één telefoon, acht lagen ──────── */
+/* ── het toneel: één laptop, één telefoon, een laag per zaak ──────── */
 
 type Staat = "actief" | "vorige" | "uit";
 
