@@ -3,7 +3,10 @@
 
    Alleen echte klanten met een site die live staat. Elke schermopname
    is van de live site zelf, vastgelegd op 10 dec 2026 (desktop 1440
-   breed, mobiel 390 breed op dubbele dichtheid).
+   breed, mobiel 390 breed op dubbele dichtheid). In de desktopopnames
+   van Eykelenboom, De Reizende Kwast en ACG is het reviewblok eruit
+   geknipt, en Giorgi stopt voor de testimonials: geen namen van
+   reviewers op onze site.
 
    Regels voor wie hier iets toevoegt:
    - `regel` zegt wat er op de site te zien is. Geen klantresultaten,
@@ -11,7 +14,7 @@
      en de richting staan in `cases` (lib/site.ts), niet hier.
    - `case` alleen als de casepagina af is. Zonder casepagina linkt het
      blok naar de live site.
-   - `ankertekst` is site-breed uniek.
+   - `ankertekst` komt site-breed maar één keer voor.
    - `plaat`: de kleur van de plaat waarop het logo leesbaar is.
    ============================================================ */
 
@@ -88,7 +91,7 @@ export const showcase: readonly ShowcaseProject[] = [
     domein: "hoveniereykelenboom.nl",
     url: "https://hoveniereykelenboom.nl",
     logo: { src: "/logos/eykelenboom.png", breedte: 2100, hoogte: 900, plaat: "licht" },
-    desktopHoogte: 3000,
+    desktopHoogte: 2048,
     case: { href: "/cases/hovenier-eykelenboom", ankertekst: "Bekijk het hele hovenierstraject" },
   },
   {
@@ -112,7 +115,7 @@ export const showcase: readonly ShowcaseProject[] = [
     domein: "giorgiandthegents.nl",
     url: "https://www.giorgiandthegents.nl",
     logo: { src: "/logos/giorgi.png", breedte: 628, hoogte: 704, plaat: "donker" },
-    desktopHoogte: 3000,
+    desktopHoogte: 2690,
     case: { href: "/cases/giorgi-and-the-gents", ankertekst: "Lees hoe de bandsite ontstond" },
   },
   {
@@ -124,7 +127,7 @@ export const showcase: readonly ShowcaseProject[] = [
     domein: "dereizendekwast-schilders.nl",
     url: "https://dereizendekwast-schilders.nl",
     logo: { src: "/logos/reizende-kwast.png", breedte: 612, hoogte: 408, plaat: "donker" },
-    desktopHoogte: 3000,
+    desktopHoogte: 2009,
   },
   {
     id: "acg",
@@ -135,6 +138,6 @@ export const showcase: readonly ShowcaseProject[] = [
     domein: "climatisationacg.com",
     url: "https://climatisationacg.com",
     logo: { src: "/logos/acg.webp", breedte: 1378, hoogte: 1366, plaat: "donker" },
-    desktopHoogte: 3000,
+    desktopHoogte: 1837,
   },
 ];
