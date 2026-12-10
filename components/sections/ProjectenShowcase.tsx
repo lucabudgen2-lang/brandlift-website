@@ -24,10 +24,11 @@ import { MOBIEL, showcase, showcaseKop, type ShowcaseProject } from "@/lib/showc
    PROJECTENSHOWCASE · één scherm, alle zaken.
 
    Eén laptop en één telefoon blijven staan terwijl je links door de
-   klantenlijst scrolt. Per klant wisselt de inhoud van beide toestellen,
-   en zolang die klant actief is scrolt zijn site in de toestellen mee
-   met jouw scrollen. De wissel is een schuine snede vanuit de
-   rechterbovenhoek: de afgesneden hoek uit het Brandlift-logo.
+   klantenlijst scrolt. Per klant vloeit de inhoud van beide toestellen
+   over: de nieuwe site komt rustig boven de oude op, de oude blijft
+   eronder staan tot de overgang klaar is. Elke site staat stil op zijn
+   bovenkant. Houd je de muis op het toneel, dan scrolt de actieve site
+   vanzelf langzaam naar beneden; haal je hem weg, dan gaat hij terug.
 
    Opbouw, zodat er zonder JavaScript of animatie niets ontbreekt:
    - De blokken staan in de gewone paginastroom, elk met zijn eigen
@@ -35,8 +36,8 @@ import { MOBIEL, showcase, showcaseKop, type ShowcaseProject } from "@/lib/showc
    - Vanaf lg komt het sticky toneel erbij en gaan de toestellen per
      blok uit. Het toneel is een toevoeging; een <noscript>-regel zet
      de basis terug als er geen script draait.
-   - Niets staat op onzichtbaar tot een script het aanzet. De snede is
-     een CSS-animatie met eindstand "volledig zichtbaar".
+   - Niets staat op onzichtbaar tot een script het aanzet. De eerste
+     site staat zonder overgang direct in beeld.
 
    Concept en afwegingen: brandlift-vault/klanten/brandlift-website/
    showcase/CONCEPT.md. Data: lib/showcase.ts.
@@ -141,6 +142,7 @@ function Opname({
   hoogte,
   sizes,
   y,
+  scrolt,
 }: {
   src: string;
   alt: string;
@@ -148,7 +150,30 @@ function Opname({
   hoogte: number;
   sizes: string;
   y?: MotionValue<string>;
+  /* zonder y: hoe ver de opname nu omlaag staat (0 = bovenkant) en hoe lang de rit duurt */
+  scrolt?: { reis: number; duur: number };
 }) {
+  if (!y && scrolt) {
+    return (
+      <div
+        className="will-change-transform"
+        style={{
+          transform: `translateY(-${scrolt.reis}%)`,
+          transition: `transform ${scrolt.duur}s cubic-bezier(0.45, 0.05, 0.35, 1)`,
+        }}
+      >
+        <Image
+          src={src}
+          alt={alt}
+          width={breedte}
+          height={hoogte}
+          sizes={sizes}
+          loading="lazy"
+          className="block h-auto w-full"
+        />
+      </div>
+    );
+  }
   return (
     <motion.div style={y ? { y } : undefined} className="will-change-transform">
       <Image
@@ -289,6 +314,13 @@ function ProjectBlok({ p, actief, reduce }: { p: ShowcaseProject; actief: boolea
 
 type Staat = "actief" | "vorige" | "uit";
 
+/* Hoe lang de site erover doet om naar beneden te scrollen: een vijfde
+   seconde per procent reis, zodat je kunt lezen wat er langskomt, en
+   nooit korter dan zeven seconden, zodat een korte site niet wegschiet. */
+function ritDuur(reis: number) {
+  return Math.max(7, reis * 0.2);
+}
+
 function Laag({
   p,
   staat,
@@ -296,6 +328,8 @@ function Laag({
   index,
   toestel,
   reduce,
+  muisErop,
+  meeScrollen,
 }: {
   p: ShowcaseProject;
   staat: Staat;
@@ -303,20 +337,39 @@ function Laag({
   index: number;
   toestel: "laptop" | "telefoon";
   reduce: boolean;
+  muisErop: boolean;
+  meeScrollen: boolean;
 }) {
   const lokaal = useTransform(voortgang, [index / N, (index + 1) / N], [0, 1], { clamp: true });
   const reis = toestel === "laptop" ? reisLaptop(p) : REIS_TELEFOON;
   const y = useTransform(lokaal, [0.04, 0.96], ["0%", `-${reis}%`]);
+  /* ook de vorige laag loopt door, anders schuift hij tijdens de
+     overgang zichtbaar terug onder de nieuwe */
+  const omlaag = staat !== "uit" && muisErop && !reduce;
+  /* De actieve laag komt boven de vorige op; de vorige blijft volledig
+     staan tot de overgang klaar is, zodat er nooit wit doorschemert. De
+     telefoon volgt een fractie later, alsof het tweede scherm reageert. */
+  const laat = toestel === "telefoon" ? 0.09 : 0;
+  const overgang =
+    staat === "actief"
+      ? reduce
+        ? `opacity 0.25s linear ${laat}s`
+        : `opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) ${laat}s, transform 1.1s cubic-bezier(0.16, 1, 0.3, 1) ${laat}s`
+      : staat === "vorige"
+        ? "none"
+        : "opacity 0s linear 0.9s, visibility 0s linear 0.9s";
   return (
     <div
       aria-hidden={staat === "actief" ? undefined : true}
       className={`absolute inset-0 ${
-        staat === "actief"
-          ? `z-[3] showcase-snede ${toestel === "telefoon" ? "showcase-snede-laat" : ""}`
-          : staat === "vorige"
-            ? "z-[1]"
-            : "invisible z-0"
+        staat === "actief" ? "z-[3]" : staat === "vorige" ? "z-[2]" : "invisible z-[1]"
       }`}
+      style={{
+        opacity: staat === "uit" ? 0 : 1,
+        transform: staat === "uit" && !reduce ? "scale(1.035)" : "none",
+        transformOrigin: "50% 0%",
+        transition: overgang,
+      }}
     >
       {toestel === "laptop" ? (
         <Opname
@@ -325,7 +378,8 @@ function Laag({
           breedte={1440}
           hoogte={p.desktopHoogte}
           sizes="(min-width: 1440px) 760px, 56vw"
-          y={reduce ? undefined : y}
+          y={meeScrollen && !reduce ? y : undefined}
+          scrolt={{ reis: omlaag ? reis : 0, duur: omlaag ? ritDuur(reis) : 1.2 }}
         />
       ) : (
         <Opname
@@ -334,7 +388,8 @@ function Laag({
           breedte={MOBIEL.breedte}
           hoogte={MOBIEL.hoogte}
           sizes="170px"
-          y={reduce ? undefined : y}
+          y={meeScrollen && !reduce ? y : undefined}
+          scrolt={{ reis: omlaag ? reis : 0, duur: omlaag ? ritDuur(reisLaptop(p)) : 1.2 }}
         />
       )}
     </div>
@@ -347,13 +402,16 @@ function Toneel({
   gezien,
   voortgang,
   reduce,
+  meeScrollen,
 }: {
   actief: number;
   vorige: number;
   gezien: ReadonlySet<number>;
   voortgang: MotionValue<number>;
   reduce: boolean;
+  meeScrollen: boolean;
 }) {
+  const [muisErop, setMuisErop] = useState(false);
   /* kantelt een paar graden mee met de cursor en met het scrollen */
   const mx = useMotionValue(0);
   const my = useMotionValue(0);
@@ -375,6 +433,9 @@ function Toneel({
   return (
     <div
       className="showcase-toneel relative hidden lg:block"
+      onPointerEnter={(e) => {
+        if (e.pointerType === "mouse") setMuisErop(true);
+      }}
       onPointerMove={(e) => {
         if (reduce) return;
         const r = e.currentTarget.getBoundingClientRect();
@@ -384,6 +445,7 @@ function Toneel({
       onPointerLeave={() => {
         mx.set(0);
         my.set(0);
+        setMuisErop(false);
       }}
     >
       {/* de naam van de klant, groot en omlijnd, als achterwand */}
@@ -408,10 +470,18 @@ function Toneel({
         >
           <Laptop domein={nu.domein} className="mx-[6%]">
             {zichtbaar.map(({ p, i, staat }) => (
-              <Laag key={p.id} p={p} index={i} staat={staat} voortgang={voortgang} toestel="laptop" reduce={reduce} />
+              <Laag
+                key={p.id}
+                p={p}
+                index={i}
+                staat={staat}
+                voortgang={voortgang}
+                toestel="laptop"
+                reduce={reduce}
+                muisErop={muisErop}
+                meeScrollen={meeScrollen}
+              />
             ))}
-            {/* de blauwe rand die voor de snede uit loopt */}
-            <span key={`snede-${actief}`} aria-hidden className="showcase-snede absolute inset-0 z-[2] bg-blue" />
           </Laptop>
 
           <motion.div
@@ -420,17 +490,34 @@ function Toneel({
           >
             <Telefoon>
               {zichtbaar.map(({ p, i, staat }) => (
-                <Laag key={p.id} p={p} index={i} staat={staat} voortgang={voortgang} toestel="telefoon" reduce={reduce} />
+                <Laag
+                  key={p.id}
+                  p={p}
+                  index={i}
+                  staat={staat}
+                  voortgang={voortgang}
+                  toestel="telefoon"
+                  reduce={reduce}
+                  muisErop={muisErop}
+                  meeScrollen={meeScrollen}
+                />
               ))}
-              <span
-                key={`snede-${actief}`}
-                aria-hidden
-                className="showcase-snede showcase-snede-laat absolute inset-0 z-[2] bg-blue"
-              />
             </Telefoon>
           </motion.div>
         </motion.div>
       </div>
+
+      {/* uitleg voor wie een muis heeft; bij meescrollen of minder beweging niet nodig */}
+      {!meeScrollen && !reduce && (
+        <p
+          aria-hidden
+          className={`mt-[clamp(3.5rem,6vw,5rem)] pl-[16%] font-mono text-[0.7rem] uppercase tracking-[0.14em] transition-colors duration-300 [@media(hover:none)]:hidden ${
+            muisErop ? "text-blue" : "text-g500"
+          }`}
+        >
+          {showcaseKop.hint}
+        </p>
+      )}
     </div>
   );
 }
@@ -439,6 +526,12 @@ function Toneel({
 
 export function ProjectenShowcase() {
   const reduce = useMinderBeweging();
+  /* TIJDELIJK, om te vergelijken: ?scroll=mee zet het oude gedrag terug
+     (site scrolt mee met de pagina). Weg zodra Luca gekozen heeft. */
+  const [meeScrollen, setMeeScrollen] = useState(false);
+  useEffect(() => {
+    setMeeScrollen(new URLSearchParams(window.location.search).get("scroll") === "mee");
+  }, []);
   const lijst = useRef<HTMLOListElement>(null);
   const [actief, setActief] = useState(0);
   const [vorige, setVorige] = useState(0);
@@ -516,7 +609,7 @@ export function ProjectenShowcase() {
 
           <div className="relative">
             <div className="lg:sticky lg:top-[max(6.5rem,calc(50vh-19rem))]">
-              <Toneel actief={actief} vorige={vorige} gezien={gezien} voortgang={scrollYProgress} reduce={reduce} />
+              <Toneel actief={actief} vorige={vorige} gezien={gezien} voortgang={scrollYProgress} reduce={reduce} meeScrollen={meeScrollen} />
             </div>
           </div>
         </div>

@@ -41,6 +41,8 @@ export const showcaseKop = {
   regels: ["Elk bedrijf een eigen site.", "Scrol er zelf doorheen."],
   intro:
     "Geen ontwerpen uit een map. Elke site hieronder staat live. Scrol, en je ziet hem zoals een klant hem ziet: op laptop en op telefoon.",
+  /* onder de toestellen, alleen op een scherm met muis */
+  hint: "Muis op het scherm? Dan scrolt de site.",
   slot: {
     kop: "Staat jouw bedrijf hier straks tussen?",
     tekst: "In de groei-analyse zie je wat jouw site nu laat liggen en wat wij ervan zouden maken.",
