@@ -324,25 +324,17 @@ function ritDuur(reis: number) {
 function Laag({
   p,
   staat,
-  voortgang,
-  index,
   toestel,
   reduce,
   muisErop,
-  meeScrollen,
 }: {
   p: ShowcaseProject;
   staat: Staat;
-  voortgang: MotionValue<number>;
-  index: number;
   toestel: "laptop" | "telefoon";
   reduce: boolean;
   muisErop: boolean;
-  meeScrollen: boolean;
 }) {
-  const lokaal = useTransform(voortgang, [index / N, (index + 1) / N], [0, 1], { clamp: true });
   const reis = toestel === "laptop" ? reisLaptop(p) : REIS_TELEFOON;
-  const y = useTransform(lokaal, [0.04, 0.96], ["0%", `-${reis}%`]);
   /* ook de vorige laag loopt door, anders schuift hij tijdens de
      overgang zichtbaar terug onder de nieuwe */
   const omlaag = staat !== "uit" && muisErop && !reduce;
@@ -378,7 +370,6 @@ function Laag({
           breedte={1440}
           hoogte={p.desktopHoogte}
           sizes="(min-width: 1440px) 760px, 56vw"
-          y={meeScrollen && !reduce ? y : undefined}
           scrolt={{ reis: omlaag ? reis : 0, duur: omlaag ? ritDuur(reis) : 1.2 }}
         />
       ) : (
@@ -388,7 +379,6 @@ function Laag({
           breedte={MOBIEL.breedte}
           hoogte={MOBIEL.hoogte}
           sizes="170px"
-          y={meeScrollen && !reduce ? y : undefined}
           scrolt={{ reis: omlaag ? reis : 0, duur: omlaag ? ritDuur(reisLaptop(p)) : 1.2 }}
         />
       )}
@@ -402,14 +392,12 @@ function Toneel({
   gezien,
   voortgang,
   reduce,
-  meeScrollen,
 }: {
   actief: number;
   vorige: number;
   gezien: ReadonlySet<number>;
   voortgang: MotionValue<number>;
   reduce: boolean;
-  meeScrollen: boolean;
 }) {
   const [muisErop, setMuisErop] = useState(false);
   /* kantelt een paar graden mee met de cursor en met het scrollen */
@@ -473,13 +461,10 @@ function Toneel({
               <Laag
                 key={p.id}
                 p={p}
-                index={i}
                 staat={staat}
-                voortgang={voortgang}
                 toestel="laptop"
                 reduce={reduce}
                 muisErop={muisErop}
-                meeScrollen={meeScrollen}
               />
             ))}
           </Laptop>
@@ -493,13 +478,10 @@ function Toneel({
                 <Laag
                   key={p.id}
                   p={p}
-                  index={i}
                   staat={staat}
-                  voortgang={voortgang}
                   toestel="telefoon"
                   reduce={reduce}
                   muisErop={muisErop}
-                  meeScrollen={meeScrollen}
                 />
               ))}
             </Telefoon>
@@ -507,8 +489,8 @@ function Toneel({
         </motion.div>
       </div>
 
-      {/* uitleg voor wie een muis heeft; bij meescrollen of minder beweging niet nodig */}
-      {!meeScrollen && !reduce && (
+      {/* uitleg voor wie een muis heeft; bij minder beweging scrolt er niets */}
+      {!reduce && (
         <p
           aria-hidden
           className={`mt-[clamp(3.5rem,6vw,5rem)] pl-[16%] font-mono text-[0.7rem] uppercase tracking-[0.14em] transition-colors duration-300 [@media(hover:none)]:hidden ${
@@ -526,12 +508,6 @@ function Toneel({
 
 export function ProjectenShowcase() {
   const reduce = useMinderBeweging();
-  /* TIJDELIJK, om te vergelijken: ?scroll=mee zet het oude gedrag terug
-     (site scrolt mee met de pagina). Weg zodra Luca gekozen heeft. */
-  const [meeScrollen, setMeeScrollen] = useState(false);
-  useEffect(() => {
-    setMeeScrollen(new URLSearchParams(window.location.search).get("scroll") === "mee");
-  }, []);
   const lijst = useRef<HTMLOListElement>(null);
   const [actief, setActief] = useState(0);
   const [vorige, setVorige] = useState(0);
@@ -609,7 +585,7 @@ export function ProjectenShowcase() {
 
           <div className="relative">
             <div className="lg:sticky lg:top-[max(6.5rem,calc(50vh-19rem))]">
-              <Toneel actief={actief} vorige={vorige} gezien={gezien} voortgang={scrollYProgress} reduce={reduce} meeScrollen={meeScrollen} />
+              <Toneel actief={actief} vorige={vorige} gezien={gezien} voortgang={scrollYProgress} reduce={reduce} />
             </div>
           </div>
         </div>
