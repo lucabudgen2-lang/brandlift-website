@@ -1,7 +1,6 @@
 import { buildPageMetadata } from "@/lib/metadata";
 import { Hero } from "@/components/sections/Hero";
-import { TrustStrip } from "@/components/sections/TrustStrip";
-import { ProjectenShowcase } from "@/components/sections/ProjectenShowcase";
+import { ProjectenRij } from "@/components/sections/ProjectenRij";
 import { Problem } from "@/components/sections/Problem";
 import { VoorWie } from "@/components/sections/VoorWie";
 import { LiftSchacht } from "@/components/sections/LiftSchacht";
@@ -9,7 +8,6 @@ import { CategorieHubs } from "@/components/sections/CategorieHubs";
 import { PrijsDenHaag } from "@/components/sections/PrijsDenHaag";
 import { Waarom } from "@/components/sections/Waarom";
 import { Methode } from "@/components/sections/Methode";
-import { Cases } from "@/components/sections/Cases";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { Founder } from "@/components/sections/Founder";
 import { LocalDenHaag } from "@/components/sections/LocalDenHaag";
@@ -54,9 +52,9 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema()) }}
       />
       <Hero />
-      <TrustStrip />
-      {/* het werk zelf, direct onder "wij laten het zien" (showcase/CONCEPT.md) */}
-      <ProjectenShowcase />
+      {/* het werk zelf, direct onder de hero; vervangt de logoband en de
+          casesgrid (homepage-audit-2026-12, besluit 3) */}
+      <ProjectenRij />
       <Problem />
       <BenefitMarquee />
       <LiftSchacht
@@ -77,7 +75,6 @@ export default function Home() {
         intro="Van bedrijven die hetzelfde zochten als jij: een website die opvalt, gevonden wordt en klanten oplevert."
       />
       <Methode />
-      <Cases />
       <CtaBand />
       <PrijsDenHaag />
       <Founder />

@@ -36,30 +36,23 @@ export type ShowcaseProject = {
 
 export const MOBIEL = { breedte: 780, hoogte: 3000 } as const;
 
+/* Teksten van de projectenrij op de homepage (components/sections/
+   ProjectenRij.tsx). */
 export const showcaseKop = {
   eyebrow: "Werk dat live staat",
-  regels: ["Elk bedrijf een eigen site.", "Scrol er zelf doorheen."],
+  regels: ["Dit bouwden we.", "Voor deze bedrijven."],
   intro:
-    "Geen ontwerpen uit een map. Elke site hieronder staat live. Scrol, en je ziet hem zoals een klant hem ziet: op laptop en op telefoon.",
-  /* onder de toestellen, alleen op een scherm met muis */
-  hint: "Muis op het scherm? Dan scrolt de site.",
+    "Per bedrijf zie je de site op laptop en telefoon. De link eronder gaat naar de case of naar de site zelf.",
+  /* onder de intro, alleen op een scherm met muis */
+  hint: "Muis op een bedrijf? Dan scrolt de site.",
+  /* naam van de rij voor schermlezers */
+  label: "Websites die Brandlift bouwde, naast elkaar",
+  vorige: "Vorige bedrijven",
+  volgende: "Volgende bedrijven",
   slot: {
     kop: "Staat jouw bedrijf hier straks tussen?",
     tekst: "In de groei-analyse zie je wat jouw site nu laat liggen en wat wij ervan zouden maken.",
   },
-} as const;
-
-/* De galerijversie van dezelfde sectie (components/sections/
-   ProjectenGalerij.tsx): alle bedrijven naast elkaar. Deelt eyebrow en
-   slot met showcaseKop; alleen wat anders is staat hier. */
-export const galerijKop = {
-  regels: ["Onze klanten op een rij.", "Elk met een eigen site."],
-  intro:
-    "Elke site hieronder staat live. Je ziet hem zoals een klant hem ziet: op laptop en op telefoon.",
-  /* naast de intro, alleen op een scherm met muis */
-  hint: "Wijs een telefoon aan. De laptop klapt open en de site scrolt.",
-  vorige: "Vorig bedrijf",
-  volgende: "Volgend bedrijf",
 } as const;
 
 export const showcase: readonly ShowcaseProject[] = [
@@ -79,7 +72,7 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "R. van Esch Gevelrestauratie",
     kort: "Van Esch",
     meta: ["Liempde", "Gevelrestauratie"],
-    regel: "Zijn eigen foto's van monumenten, met voor en na naast elkaar. De offerte vraag je aan in drie stappen.",
+    regel: "Zijn eigen foto's van het werk, met voor en na onder een schuif. De offerte vraag je aan in drie stappen.",
     domein: "vaneschgevelrestauratie.nl",
     url: "https://www.vaneschgevelrestauratie.nl",
     logo: { src: "/logos/vanesch.png", breedte: 2382, hoogte: 636, plaat: "licht" },
@@ -137,7 +130,7 @@ export const showcase: readonly ShowcaseProject[] = [
     klant: "Giorgi & The Gents",
     kort: "Giorgi",
     meta: ["Live band", "Bruiloften en bedrijfsfeesten"],
-    regel: "De band zie en hoor je al in de eerste video. In het Nederlands en het Engels.",
+    regel: "De band zie en hoor je in de video bovenaan. In het Nederlands en het Engels.",
     domein: "giorgiandthegents.nl",
     url: "https://www.giorgiandthegents.nl",
     logo: { src: "/logos/giorgi.png", breedte: 628, hoogte: 704, plaat: "donker" },
