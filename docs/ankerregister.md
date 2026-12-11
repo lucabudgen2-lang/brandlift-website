@@ -86,6 +86,17 @@ Kolom "Al op de site": komt dezelfde tekst al voor als linktekst in `app/` of `c
 | 61 | richten we een Google-profiel in | /cases/van-esch-gevelrestauratie | /diensten/google-bedrijfsprofiel-optimaliseren | ja | nee |
 | 62 | wat we voor restaurateurs bouwen | /cases/van-esch-gevelrestauratie | /voor-wie/gevel-en-restauratie | ja | nee |
 
+## Projectenrij op de homepage (11 dec 2026)
+
+Linktekst onder elke kaart in `components/sections/ProjectenRij.tsx` (data `lib/showcase.ts`). Geen lopende tekst maar een kaartlink; wel uniek gehouden. Klanten zonder casepagina krijgen geen link, alleen "Live op <domein>" (Luca 10 dec: "door kunnen klikken naar de projectpaginas, enkel waar die af zijn").
+
+| # | Anker | Van (bron) | Naar (doel) | Uniek in plan | Al op de site |
+|---|---|---|---|---|---|
+| R1 | Lees de case over gevelrestauratie | / | /cases/van-esch-gevelrestauratie | ja | nee |
+| R2 | Zo ontstond deze uitvaartsite | / | /cases/wurms-uitvaartzorg | ja | nee |
+| R3 | Bekijk het hele hovenierstraject | / | /cases/hovenier-eykelenboom | ja | nee |
+| R4 | Lees hoe de bandsite ontstond | / | /cases/giorgi-and-the-gents | ja | nee |
+
 ## Afwijkingen bij de bouw
 
 - `/groei-analyse` naar `/cases/hovenier-eykelenboom`, anker "van 2 naar 24 aanvragen": dit anker is gebouwd als de vaste bewijsregel van het sjabloon (EykelenboomCijfer, tekst "Hovenier Eykelenboom: van 2 naar 24 aanvragen per maand"), omdat het cijfer volgens de bouwbrief (regel 2) niet los in een datafile getypt mag worden. Die bewijsregel staat bij elke hoofdknop op de site en valt daarmee onder knoppen, niet onder dit register.
