@@ -1,10 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
-import { Button } from "@/components/ui/Button";
 import { HeroWand } from "@/components/sections/HeroWand";
-import { EykelenboomCijfer } from "@/components/templates/delen/Aanbod";
-import { hero, cta, reviews } from "@/lib/site";
+import { HoofdKnop } from "@/components/sections/home/HoofdKnop";
+import { hero, reviews } from "@/lib/site";
 
 function Sterren() {
   return (
@@ -26,10 +25,14 @@ export function Hero() {
   const rating = reviews.rating.toFixed(1).replace(".", ",");
 
   return (
-    <section className="relative isolate flex min-h-[min(100svh,1000px)] flex-col overflow-hidden bg-s0">
+    /* Hoogte: het scherm min de menubalk (6rem op een telefoon, 8rem op een
+       tablet; vanaf lg ligt de balk over de hero en telt alleen zijn
+       bovenmarge van 1.5rem). Zo staat de onderbalk met Luca en de score
+       boven de vouw (homepage-audit-2026-12). */
+    <section className="relative isolate flex min-h-[calc(100svh-6rem)] flex-col overflow-hidden bg-s0 md:min-h-[calc(100svh-8rem)] lg:min-h-[min(calc(100svh-1.5rem),1000px)]">
       <HeroWand />
 
-      <Container className="relative flex flex-1 flex-col items-center justify-start pb-12 pt-16 text-center md:pb-14 md:pt-20">
+      <Container className="relative flex flex-1 flex-col items-center justify-start pb-8 pt-9 text-center sm:pb-12 sm:pt-16 md:pb-14 md:pt-20 lg:pb-9 lg:pt-14">
         {/* De H1 is de zoekregel; de slogan eronder is visueel de kop maar een <p>.
             data-small: bewust klein, zodat ontwerp_scan hem niet afkeurt. */}
         <div className="hero-op" style={{ "--d": "0s" } as React.CSSProperties}>
@@ -43,13 +46,13 @@ export function Hero() {
         </div>
 
         {/* de slogan: elke regel schuift uit een masker omhoog, de laatste
-            krijgt de blauwe marker - zelfde ontwerp als HeroHeadline, in CSS */}
+            krijgt de blauwe marker. Recht gezet, niet schuin (audit besluit 4). */}
         <p className="mt-7 font-display text-[clamp(1.95rem,8.2vw,5.2rem)] font-extrabold leading-[1.08] tracking-tight text-paper">
           {hero.sloganLines.map((t, i) => {
             const laatste = i === hero.sloganLines.length - 1;
             const vertraging = { "--d": `${0.08 + i * 0.09}s` } as React.CSSProperties;
             return laatste ? (
-              <span key={i} className="relative mx-auto block w-fit whitespace-nowrap italic">
+              <span key={i} className="relative mx-auto block w-fit whitespace-nowrap">
                 <span aria-hidden className="hero-marker pointer-events-none absolute bottom-[0.24em] left-0 right-0 h-[0.3em] origin-left rounded-[2px] bg-blue" />
                 <span className="relative block overflow-hidden pb-[0.14em]">
                   <span className="hero-regel block" style={vertraging}>{t}</span>
@@ -67,19 +70,14 @@ export function Hero() {
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-g200 [text-shadow:0_1px_12px_rgba(0,0,0,0.8)] md:text-xl">{hero.sub}</p>
         </div>
 
+        {/* één knop (homepage-audit-2026-12): bewijsregel en microcopy eronder,
+            het groeigesprek als tekstlink (seo-ronde-2 besluit 7) */}
         <div className="hero-op" style={{ "--d": "0.38s" } as React.CSSProperties}>
-          <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
-            <Button href={cta.primaryHome.href} variant="primary" className="group">
-              {cta.primaryHome.label}
-            </Button>
-            <Button href={cta.secondary.href} variant="secondary" className="group">
-              {cta.secondary.label}
-            </Button>
-          </div>
-          {/* bewijsregel bij de hoofdknop (seo-ronde-2 besluit 7): het enige klantresultaat, uit lib/site.ts */}
-          <div className="mt-4 flex justify-center">
-            <EykelenboomCijfer className="justify-center text-center [text-shadow:0_1px_12px_rgba(0,0,0,0.8)]" />
-          </div>
+          <HoofdKnop
+            uitlijning="midden"
+            tweede
+            className="mt-7 [text-shadow:0_1px_12px_rgba(0,0,0,0.8)] md:mt-8"
+          />
         </div>
 
       </Container>

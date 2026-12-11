@@ -1,20 +1,17 @@
 import { buildPageMetadata } from "@/lib/metadata";
 import { Hero } from "@/components/sections/Hero";
 import { ProjectenRij } from "@/components/sections/ProjectenRij";
+import { Bewijs } from "@/components/sections/Bewijs";
 import { Problem } from "@/components/sections/Problem";
-import { VoorWie } from "@/components/sections/VoorWie";
 import { LiftSchacht } from "@/components/sections/LiftSchacht";
 import { CategorieHubs } from "@/components/sections/CategorieHubs";
-import { PrijsDenHaag } from "@/components/sections/PrijsDenHaag";
-import { Waarom } from "@/components/sections/Waarom";
-import { Methode } from "@/components/sections/Methode";
-import { CtaBand } from "@/components/sections/CtaBand";
+import { VoorWie } from "@/components/sections/VoorWie";
 import { Founder } from "@/components/sections/Founder";
+import { MethodeCompact } from "@/components/sections/MethodeCompact";
+import { PrijsDenHaag } from "@/components/sections/PrijsDenHaag";
 import { LocalDenHaag } from "@/components/sections/LocalDenHaag";
-import { BenefitMarquee } from "@/components/sections/BenefitMarquee";
-import { Reviews } from "@/components/sections/Reviews";
 import { Faq } from "@/components/sections/Faq";
-import { FinalCta } from "@/components/sections/FinalCta";
+import { ContactHome } from "@/components/sections/ContactHome";
 import { faqs, webdesignHub } from "@/lib/site";
 
 /* Let op: het title-template ("%s | Brandlift") uit app/layout.tsx geldt
@@ -41,9 +38,34 @@ function faqSchema() {
 }
 
 /* Homepage · sinds SEO ronde 2 ook hub van de hoofdcategorie Webdesign en
-   eigenaar van Den Haag (seo-ronde-2/ARCHITECTUUR.md besluit 1). De
-   volgorde volgt paginas.json: de liftschacht met de vijf webdesign-diensten
-   en de drie andere categorieën staan direct na het probleem. */
+   eigenaar van Den Haag (seo-ronde-2/ARCHITECTUUR.md besluit 1).
+
+   Volgorde sinds de herbouw van 11 dec 2026 (homepage-audit-2026-12, vault
+   klanten/brandlift-website): de vragen van een prospect, in de volgorde
+   waarin hij ze stelt. Licht en donker wisselen; nooit meer dan twee van
+   dezelfde achter elkaar.
+
+     1  Hero            donker   ben ik hier goed?
+     2  Projectenrij    licht    kunnen ze het?
+     3  Bewijs          donker   werkt het echt?
+     4  Probleem        licht    snappen ze mij?
+     5  Wat we doen     licht, dan donker   wat krijg ik? (SEO-hub)
+     6  Voor wie        licht    is dit voor mij?
+     7  Luca            licht    wie zijn ze?
+     8  Methode         donker   hoe gaat het?
+     9  Wat kost het    licht    wat kost het?
+     10 Den Haag        donker   zitten ze dichtbij? (SEO)
+     11 FAQ             licht    laatste twijfels (schema)
+     12 Contact         donker   actie
+
+   SEO-contract dat hier niet mag schuiven: title en H1; de liftschacht
+   (één H2, vijf H3's) met direct daaronder de drie categorie-H2's, zonder
+   overkoepelende kop erboven; prijsblok, Bomenbuurt-alinea (in Founder),
+   Den Haag-blok en de Haagse FAQ met het schema hieronder.
+
+   Van de homepage af (besluit 3): BenefitMarquee, Waarom, de lange
+   Reviews-sectie (nu Bewijs) en CtaBand. De componenten bestaan nog; andere
+   pagina's gebruiken ze. */
 export default function Home() {
   return (
     <main>
@@ -52,11 +74,9 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema()) }}
       />
       <Hero />
-      {/* het werk zelf, direct onder de hero; vervangt de logoband en de
-          casesgrid (homepage-audit-2026-12, besluit 3) */}
       <ProjectenRij />
+      <Bewijs />
       <Problem />
-      <BenefitMarquee />
       <LiftSchacht
         id="diensten"
         eyebrow={webdesignHub.eyebrow}
@@ -67,20 +87,12 @@ export default function Home() {
       />
       <CategorieHubs />
       <VoorWie />
-      <Waarom />
-      <Reviews
-        id="reviews"
-        tone="dark"
-        heading={["Klanten aan het woord.", "Woord voor woord van Google."]}
-        intro="Van bedrijven die hetzelfde zochten als jij: een website die opvalt, gevonden wordt en klanten oplevert."
-      />
-      <Methode />
-      <CtaBand />
+      <Founder home />
+      <MethodeCompact />
       <PrijsDenHaag />
-      <Founder />
       <LocalDenHaag />
       <Faq />
-      <FinalCta />
+      <ContactHome />
     </main>
   );
 }
