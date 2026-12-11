@@ -56,7 +56,7 @@ function VignetteSerp() {
       ))}
       <div className="flex items-center justify-between rounded-lg border border-dashed border-[var(--color-line)] px-3.5 py-2 opacity-60">
         <div className="h-1.5 w-1/3 rounded-full bg-g600" />
-        <span className="text-[0.65rem] italic text-g600">pagina 4 ↓</span>
+        <span className="text-[0.65rem] text-g600">pagina 4 ↓</span>
       </div>
     </div>
   );
@@ -136,18 +136,19 @@ function VignetteMismatch() {
           />
         </div>
       </div>
-      <p className="text-center text-[0.7rem] italic text-g600">dat gat kost je aanvragen</p>
+      <p className="text-center text-[0.7rem] text-g600">dat gat kost je aanvragen</p>
     </div>
   );
 }
 
 const vignettes = [VignettePhone, VignetteSerp, VignetteVague, VignetteMismatch];
 
-/* BL-03 · PROBLEEM — diagnostic cards: each pain made visible in a small
-   vignette, so the right visitor sees their own situation on screen. */
+/* BL-03 · PROBLEEM: diagnostic cards, each pain made visible in a small
+   vignette, so the right visitor sees their own situation on screen.
+   Zonder nummering op de kaarten (homepage-audit-2026-12). */
 export function Problem() {
   return (
-    <section id="probleem" className="on-light relative py-20 md:py-28">
+    <section id="probleem" className="on-light relative py-16 md:py-24">
       <Container>
         {/* header */}
         <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
@@ -172,7 +173,7 @@ export function Problem() {
         </div>
 
         {/* diagnostic cards */}
-        <div className="mt-12 grid gap-5 md:grid-cols-2">
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
           {problem.items.map((item, i) => {
             const Vignette = vignettes[i];
             return (
@@ -185,14 +186,8 @@ export function Problem() {
                     <Vignette />
                   </div>
                   {/* copy */}
-                  <div className="relative p-6 md:p-7">
-                    <span
-                      aria-hidden
-                      className="text-stroke-dark pointer-events-none absolute right-5 top-4 font-display text-4xl font-extrabold leading-none opacity-20 transition-opacity duration-300 group-hover:opacity-40"
-                    >
-                      0{i + 1}
-                    </span>
-                    <h3 className="pr-12 text-lg font-bold leading-snug text-ink md:text-xl">
+                  <div className="p-6 md:px-7 md:py-6">
+                    <h3 className="text-lg font-bold leading-snug text-ink md:text-xl">
                       {item.title}
                     </h3>
                     <p className="mt-2 max-w-md text-sm leading-relaxed text-g600 md:text-base">
@@ -207,9 +202,9 @@ export function Problem() {
 
         {/* bridge */}
         <Reveal delay={0.1}>
-          <div className="mt-12 flex items-center justify-center gap-5">
+          <div className="mt-10 flex items-center justify-center gap-5">
             <span className="hidden h-px w-16 bg-black/15 sm:block" />
-            <p className="text-center text-base font-semibold italic text-ink md:text-lg">
+            <p className="text-center text-base font-semibold text-ink md:text-lg">
               {problem.outro}
             </p>
             <span className="hidden h-px w-16 bg-black/15 sm:block" />

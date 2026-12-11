@@ -61,6 +61,9 @@ export const cta = {
   short: { label: "Gratis groei-analyse", href: "/groei-analyse" },
   secondaryContact: { label: "Of plan een groeigesprek van 30 minuten", href: "/contact" },
   secondary: { label: "Ontdek De Brandlift Methode", href: "#methode" },
+  /* Eén regel onder elke hoofdknop op de homepage (homepage-audit-2026-12).
+     Bestaande tekst: ctaBand.microcopy + finalCta.body. */
+  microcopy: "Gratis en vrijblijvend. Geen salespitch.",
 } as const;
 
 /* ── 01 Hero ── */
@@ -952,6 +955,60 @@ export const caseEykelenboom = {
   ],
 } as const;
 
+/* ── Homepage-herbouw (homepage-audit-2026-12) ─────────────────────────
+   Teksten van de nieuwe en samengevoegde secties. Alles komt uit bestaande
+   bronnen; waar een regel nieuw is, staat dat erbij. */
+
+/* BEWIJS · de Haagse case, de score en de reviews in één blok.
+   - kop: titel van het caseblok op de vervallen stadspagina
+     (ARCHITECTUUR besluit 1, tabel "Wat verhuist").
+   - tekst: caseEykelenboom.intro. Het cijfer komt uit caseEykelenboom.stat.
+   - anker: nieuw, staat in docs/ankerregister.md (H1).
+   - uitgelicht: fragmenten worden NIET overgetypt. `van` en `tot` zijn het
+     begin en het eind van het stuk; components/sections/Bewijs.tsx knipt
+     het letterlijk uit de review en weigert te bouwen als het er niet in
+     staat. Geen resultaatzinnen als fragment (Luca 11 dec). */
+export const bewijs = {
+  eyebrow: "Bewijs uit Den Haag",
+  kop: ["Gebouwd voor een hovenier in Den Haag."],
+  eenheid: "aanvragen per maand",
+  link: { anker: "hoe deze Haagse hovenier groeide", voor: "Lees ", href: "/cases/hovenier-eykelenboom" },
+  reviewsKop: "Klanten aan het woord. Woord voor woord van Google.",
+  volledig: "Sebastiaan Eykelenboom",
+  uitgelicht: [
+    {
+      naam: "Rudy van Esch",
+      van: "Het contact met Luca was meteen",
+      tot: "zodat je 100% tevreden bent.",
+    },
+    {
+      naam: "Marcel Wurms",
+      van: "De samenwerking was heel prettig:",
+      tot: "alsof we zelf aan het woord zijn.",
+    },
+  ],
+  meer: "Toon meer reviews",
+  minder: "Toon minder",
+} as const;
+
+/* LUCA · de drie punten die een angst wegnemen (uit Waarom en het
+   prijsblok), in de ik-vorm omdat deze sectie Luca zelf is (review 11 dec,
+   MOET 1: kop en zin moesten dezelfde stem hebben). Inhoud gelijk aan
+   waarom.benefits[3], prijsDenHaag.garantie en waarom.benefits[5]. */
+export const founderZekerheden = [
+  { titel: "Je spreekt mij direct", tekst: "Je werkt direct met mij, de persoon achter de strategie. Kort lijntje, echt meedenken." },
+  { titel: "Ik werk door tot je tevreden bent", tekst: "Zonder extra kosten, tot de site staat zoals jij hem wilt." },
+  { titel: "Ik ken vakbedrijven", tekst: "Ik weet wat jouw klant zoekt en wat hem over de streep trekt." },
+] as const;
+
+/* CONTACT · de ene plek waar de groei-analyse helemaal wordt uitgelegd.
+   Stappen: lib/sjablonen/aanbod.ts (AANBOD_GROEI_ANALYSE.punten). */
+export const contactHome = {
+  spreekt: "Je spreekt mij",
+  spreektTekst: "Je spreekt geen accountmanager maar de bouwer zelf.",
+  stappenKop: "Zo werkt de groei-analyse",
+} as const;
+
 /* ── 12 FAQ homepage ──
    De zes bestaande vragen plus de vier Haagse vragen van de vervallen
    stadspagina; dubbele (kosten, alleen Den Haag) zijn samengevoegd.
@@ -978,7 +1035,7 @@ export const faqs = [
   {
     // bron: bestaande vraag + vervallen stadspagina; company-facts (heel Nederland)
     q: "Werken jullie alleen voor bedrijven in Den Haag?",
-    a: "Nee. Ons team zit in Den Haag, maar we bouwen voor bedrijven door heel Nederland, en uiteraard in de hele regio: van Delft en Rijswijk tot Zoetermeer en het Westland. De meeste samenwerking verloopt online, dus afstand speelt zelden een rol.",
+    a: "Nee. We zitten in Den Haag, maar we bouwen voor bedrijven door heel Nederland, en uiteraard in de hele regio: van Delft en Rijswijk tot Zoetermeer en het Westland. De meeste samenwerking verloopt online, dus afstand speelt zelden een rol.",
   },
   {
     // bron: company-facts (meestal 3 tot 4 weken)

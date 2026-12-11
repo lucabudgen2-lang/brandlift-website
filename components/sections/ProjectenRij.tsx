@@ -8,8 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
-import { Button } from "@/components/ui/Button";
-import { cta } from "@/lib/site";
+import { HoofdKnop } from "@/components/sections/home/HoofdKnop";
 import { MOBIEL, showcase, showcaseKop, type ShowcaseProject } from "@/lib/showcase";
 import {
   Laptop,
@@ -364,9 +363,8 @@ export function ProjectenRij() {
             </p>
             <p className="mt-3 max-w-[30rem] text-[1.02rem] leading-relaxed text-g700">{showcaseKop.slot.tekst}</p>
           </div>
-          <Button href={cta.primaryHome.href} variant="primary" className="group w-fit shrink-0">
-            {cta.primaryHome.label}
-          </Button>
+          {/* bewijsregel en microcopy bij de knop (homepage-audit-2026-12) */}
+          <HoofdKnop tone="light" className="shrink-0 lg:items-end lg:text-right" />
         </div>
       </Container>
     </section>
