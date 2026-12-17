@@ -97,6 +97,16 @@ Linktekst onder elke kaart in `components/sections/ProjectenRij.tsx` (data `lib/
 | R3 | Bekijk het hele hovenierstraject | / | /cases/hovenier-eykelenboom | ja | nee |
 | R4 | Lees hoe de bandsite ontstond | / | /cases/giorgi-and-the-gents | ja | nee |
 
+## Herbouw homepage (11 dec 2026)
+
+Bron: `homepage-audit-2026-12/AUDIT.md` en `BOUW.md` in de vault. Eén nieuw anker in de lopende tekst van het bewijsblok (`components/sections/Bewijs.tsx`, data `bewijs.link` in `lib/site.ts`). Getoetst: 5 woorden, beschrijft de bestemming, geen merknaam, komt nergens anders in `app/`, `components/` of `lib/` voor.
+
+| # | Anker | Van (bron) | Naar (doel) | Uniek in plan | Al op de site |
+|---|---|---|---|---|---|
+| H1 | hoe deze Haagse hovenier groeide | / | /cases/hovenier-eykelenboom | ja | nee |
+
+Ongewijzigd gebleven op `/`: nr. 1 t/m 10 en R1 t/m R4. Nr. 6 ("onze aanpak voor vakbedrijven") staat nu in de smalle Voor wie-band (`components/sections/VoorWie.tsx`), met dezelfde tekst en hetzelfde doel. De knoplinks van de vervallen secties (Waarom, CtaBand, de lange Reviews-sectie) stonden niet in dit register.
+
 ## Afwijkingen bij de bouw
 
 - `/groei-analyse` naar `/cases/hovenier-eykelenboom`, anker "van 2 naar 24 aanvragen": dit anker is gebouwd als de vaste bewijsregel van het sjabloon (EykelenboomCijfer, tekst "Hovenier Eykelenboom: van 2 naar 24 aanvragen per maand"), omdat het cijfer volgens de bouwbrief (regel 2) niet los in een datafile getypt mag worden. Die bewijsregel staat bij elke hoofdknop op de site en valt daarmee onder knoppen, niet onder dit register.

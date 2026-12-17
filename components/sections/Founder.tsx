@@ -18,7 +18,9 @@ function Check() {
 /* BL-10 · ACHTER BRANDLIFT · "het dossier": one dark monolith holds the whole
    story. Portrait fills the left flank edge-to-edge, the story sits beside it,
    a credentials rail runs underneath, and the section closes with the signed
-   promise set over the office. One object, zero loose parts. */
+   promise set over the office. One object, zero loose parts.
+
+   De homepage heeft een eigen versie: FounderHome.tsx. */
 export function Founder() {
   return (
     <section id="over" className="on-light relative py-20 md:py-28">
@@ -91,11 +93,11 @@ export function Founder() {
                 </div>
               </Reveal>
               <Reveal delay={0.22}>
-                <p className="mt-6 max-w-xl border-l-2 border-blue/50 pl-4 text-sm italic leading-relaxed text-g500">
+                <p className="mt-6 max-w-xl border-l-2 border-blue/50 pl-4 text-sm leading-relaxed text-g500">
                   Zo bouwden we onder meer de nieuwe site voor{" "}
                   <Link
                     href="/cases/hovenier-eykelenboom"
-                    className="font-semibold not-italic text-blue-text hover:underline"
+                    className="font-semibold text-blue-text hover:underline"
                   >
                     Hovenier Eykelenboom
                   </Link>{" "}
@@ -112,7 +114,7 @@ export function Founder() {
             </div>
           </div>
 
-          {/* ── 2 · credentials rail · lighter plate so it reads as its own band ── */}
+          {/* ── 2 · de credentials rail ── */}
           <div className="relative grid border-t border-[var(--color-line)] bg-s2 sm:grid-cols-2 lg:grid-cols-4">
             {founder.points.map((p, i) => (
               <Reveal key={p} delay={0.05 + i * 0.05}>
@@ -165,7 +167,7 @@ export function Founder() {
               {/* location chip */}
               <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 chamf-sm bg-s0/60 px-3 py-1.5 text-xs font-medium text-g100 backdrop-blur-sm">
                 <span className="h-1.5 w-1.5 chamf-sm bg-blue" />
-                Ons team in Den Haag
+                Gevestigd in Den Haag
               </span>
             </div>
           </div>

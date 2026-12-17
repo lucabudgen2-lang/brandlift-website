@@ -71,8 +71,13 @@ export function PrijsDenHaag() {
               </ul>
             </div>
 
-            <p className="mx-6 mt-7 border-l-2 border-blue pl-4 font-semibold leading-snug text-ink sm:mx-10">{p.garantie}</p>
-            <p className="px-6 pb-8 pt-5 text-sm leading-relaxed text-g600 sm:px-10">{p.noot}</p>
+            <p className="px-6 pb-7 pt-6 text-sm leading-relaxed text-g600 sm:px-10">{p.noot}</p>
+
+            {/* de garantie: groot en als slot van het blad, niet meer als kleine
+                regel tussen de noten (homepage-audit-2026-12) */}
+            <p className="bg-blue px-6 py-6 font-display text-[1.35rem] font-extrabold leading-[1.2] tracking-tight text-white [text-wrap:balance] sm:px-10 sm:py-7 sm:text-[1.6rem]">
+              {p.garantie}
+            </p>
           </div>
         </Reveal>
       </Container>
