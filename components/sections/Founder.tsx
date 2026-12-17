@@ -4,8 +4,7 @@ import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { LineReveal } from "@/components/ui/LineReveal";
-import { site, founder, founderZekerheden } from "@/lib/site";
-import { HoofdKnop } from "@/components/sections/home/HoofdKnop";
+import { site, founder } from "@/lib/site";
 import { heel } from "@/components/templates/delen/heel";
 
 function Check() {
@@ -21,11 +20,8 @@ function Check() {
    a credentials rail runs underneath, and the section closes with the signed
    promise set over the office. One object, zero loose parts.
 
-   `home`: de homepage-variant (homepage-audit-2026-12). De rail met vier
-   vinkjes maakt plaats voor de drie punten die een angst wegnemen (uit de
-   vervallen sectie Waarom), en onder de knop staan de bewijsregel en de
-   microcopy. Andere pagina's laten de prop weg en blijven zoals ze waren. */
-export function Founder({ home = false }: { home?: boolean } = {}) {
+   De homepage heeft een eigen versie: FounderHome.tsx. */
+export function Founder() {
   return (
     <section id="over" className="on-light relative py-20 md:py-28">
       {/* wider than the site container · the dossier gets extra breathing room */}
@@ -110,49 +106,31 @@ export function Founder({ home = false }: { home?: boolean } = {}) {
               </Reveal>
               <Reveal delay={0.28}>
                 <div className="mt-8">
-                  {home ? (
-                    <HoofdKnop />
-                  ) : (
-                    <Button href="#contact" variant="primary" className="group">
-                      {heel(founder.ctaLabel)}
-                    </Button>
-                  )}
+                  <Button href="#contact" variant="primary" className="group">
+                    {heel(founder.ctaLabel)}
+                  </Button>
                 </div>
               </Reveal>
             </div>
           </div>
 
-          {/* ── 2 · home: drie zekerheden · elders: de credentials rail ── */}
-          {home ? (
-            <div className="relative grid border-t border-[var(--color-line)] bg-s2 md:grid-cols-3">
-              {founderZekerheden.map((z, i) => (
-                <Reveal key={z.titel} delay={0.05 + i * 0.05}>
-                  <div className={`h-full px-7 py-7 sm:px-10 lg:px-9 lg:py-8 ${i > 0 ? "border-t border-[var(--color-line)] md:border-l md:border-t-0" : ""}`}>
-                    <span aria-hidden className="block h-[3px] w-10 bg-blue" />
-                    <p className="mt-4 font-display text-lg font-extrabold leading-snug tracking-tight text-paper">{z.titel}</p>
-                    <p className="mt-2 max-w-sm text-[0.95rem] leading-relaxed text-g300">{z.tekst}</p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          ) : (
-            <div className="relative grid border-t border-[var(--color-line)] bg-s2 sm:grid-cols-2 lg:grid-cols-4">
-              {founder.points.map((p, i) => (
-                <Reveal key={p} delay={0.05 + i * 0.05}>
-                  <div
-                    className={`flex h-full items-center gap-3 px-6 py-5 ${
-                      i > 0 ? "border-t border-[var(--color-line)] sm:border-t-0 lg:border-l" : ""
-                    } ${i === 1 ? "sm:border-l lg:border-l" : ""} ${i === 2 ? "sm:border-t lg:border-t-0" : ""} ${i === 3 ? "sm:border-l sm:border-t lg:border-t-0" : ""}`}
-                  >
-                    <span className="grid h-7 w-7 shrink-0 place-items-center chamf-sm bg-blue/15 text-blue-text">
-                      <Check />
-                    </span>
-                    <span className="text-sm font-medium leading-tight text-g100">{p}</span>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          )}
+          {/* ── 2 · de credentials rail ── */}
+          <div className="relative grid border-t border-[var(--color-line)] bg-s2 sm:grid-cols-2 lg:grid-cols-4">
+            {founder.points.map((p, i) => (
+              <Reveal key={p} delay={0.05 + i * 0.05}>
+                <div
+                  className={`flex h-full items-center gap-3 px-6 py-5 ${
+                    i > 0 ? "border-t border-[var(--color-line)] sm:border-t-0 lg:border-l" : ""
+                  } ${i === 1 ? "sm:border-l lg:border-l" : ""} ${i === 2 ? "sm:border-t lg:border-t-0" : ""} ${i === 3 ? "sm:border-l sm:border-t lg:border-t-0" : ""}`}
+                >
+                  <span className="grid h-7 w-7 shrink-0 place-items-center chamf-sm bg-blue/15 text-blue-text">
+                    <Check />
+                  </span>
+                  <span className="text-sm font-medium leading-tight text-g100">{p}</span>
+                </div>
+              </Reveal>
+            ))}
+          </div>
 
           {/* ── 3 · the signed promise, set over the office ── */}
           <div className="relative border-t border-[var(--color-line)]">

@@ -6,7 +6,7 @@ import { Problem } from "@/components/sections/Problem";
 import { LiftSchacht } from "@/components/sections/LiftSchacht";
 import { CategorieHubs } from "@/components/sections/CategorieHubs";
 import { VoorWie } from "@/components/sections/VoorWie";
-import { Founder } from "@/components/sections/Founder";
+import { FounderHome } from "@/components/sections/FounderHome";
 import { MethodeCompact } from "@/components/sections/MethodeCompact";
 import { PrijsDenHaag } from "@/components/sections/PrijsDenHaag";
 import { LocalDenHaag } from "@/components/sections/LocalDenHaag";
@@ -87,7 +87,7 @@ export default function Home() {
       />
       <CategorieHubs />
       <VoorWie />
-      <Founder home />
+      <FounderHome />
       <MethodeCompact />
       <PrijsDenHaag />
       <LocalDenHaag />
